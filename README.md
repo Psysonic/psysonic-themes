@@ -74,6 +74,40 @@ kills both arrows. Use the `--rail-shadow-room` token (see
 room instead, and leave `overflow` alone. More recurring gotchas like this are
 collected on the wiki's **[FAQ](https://github.com/Psysonic/psysonic-themes/wiki/FAQ)**.
 
+### Spectrum analyzer in the hero (optional, app ≥ 1.58.0)
+
+The Mainstage hero has an empty slot for a live spectrum analyzer. It is hidden
+until your theme displays it, so a theme that does nothing looks as before. The
+slot does not depend on the hero backdrop and also works with it turned off.
+
+```css
+[data-theme='<id>'] .hero > .hero-spectrum {
+  display: block;
+  inset: 15% 5% 15% auto;
+  width: 30%;
+}
+/* Optional: leave room for a frame or a label. */
+[data-theme='<id>'] .hero-spectrum > .hero-spectrum-display {
+  inset: 8px;
+}
+```
+
+- `.hero-spectrum` is the frame: position, size, border, label. The app sets
+  `position: absolute` and `pointer-events: none`; keep both.
+- `.hero-spectrum-display` is the drawing area inside it and fills the slot by
+  default. It exists only while the slot is on screen.
+- The bars use your theme's `--accent`, `--accent-dim` and `--bg-app` and follow
+  the user's visualizer settings.
+- When playback pauses, and while the fullscreen player is open, the canvas is
+  removed and the frame stays. Style the idle state on the display itself and
+  the running state with `.hero-spectrum-display:has(canvas)`.
+- The hero gets narrow in small windows. Hide the slot there with a media or
+  container query; hiding it also stops the analysis.
+- Older app versions have no slot. Set `minAppVersion` only if your theme does
+  not work without it.
+- `filter` and `mix-blend-mode` on the canvas are redrawn with every frame. Use
+  them sparingly and test on Linux.
+
 ### Changelog (optional)
 
 Every version bump signals an update to installed clients, but users can't see
