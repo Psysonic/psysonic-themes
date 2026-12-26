@@ -1,0 +1,271 @@
+/* Dadada: a flat, minimalist dark theme inspired by the Bauhaus.
+   Red does the work, yellow marks ratings, blue is the counterweight.
+   Surfaces are square, controls are round, and nothing casts a shadow. */
+
+[data-theme='dadada'] {
+  color-scheme: dark;
+
+  --accent: #f65c47;
+  --accent-dim: rgba(240, 235, 224, 0.08);
+  --accent-glow: transparent;
+  --accent-2: #5b8def;
+
+  --bg-app: #141412;
+  --bg-sidebar: #0e0e0d;
+  --bg-card: #1c1c19;
+  --bg-hover: #282824;
+  --bg-elevated: #35352f;
+  --bg-player: #0e0e0d;
+  --bg-deep: #090908;
+  --bg-glass: rgba(20, 20, 18, 0.92);
+
+  --border: #3a3a34;
+  --border-subtle: #282824;
+  --border-dropdown: #4a4a43;
+  --shadow-dropdown: transparent;
+
+  --text-primary: #f0ebe0;
+  --text-secondary: #c4beb1;
+  --text-muted: #9c968a;
+  --text-on-accent: #0e0e0d;
+
+  --danger: #ff7a66;
+  --positive: #7fb68a;
+  --warning: #f2b92c;
+  --highlight: #f2b92c;
+  --color-star-active: #f2b92c;
+
+  --select-arrow: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22M6%209h12l-6%207z%22%20fill%3D%22%23c4beb1%22%2F%3E%3C%2Fsvg%3E");
+
+  --logo-color-start: #f0ebe0;
+  --logo-color-end: #f0ebe0;
+
+  --volume-accent: #f0ebe0;
+  --waveform-played: #f65c47;
+  --waveform-buffered: #7d7d72;
+  --waveform-unplayed: #57574f;
+
+  --sidebar-item-hover: #1c1c19;
+  --sidebar-item-active-bg: #1c1c19;
+  --sidebar-item-active-text: #f0ebe0;
+  --sidebar-trigger-bg: transparent;
+  --player-control: #c4beb1;
+  --row-hover: #1c1c19;
+  --modal-scrim: rgba(9, 9, 8, 0.88);
+  --slider-thumb-hover: #f0ebe0;
+  --button-ghost-bg: transparent;
+  --button-ghost-border: #3a3a34;
+
+  /* Red on red would hide the ring on primary buttons. */
+  --focus-ring-color: #f0ebe0;
+
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
+
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: none;
+  --shadow-glow: none;
+}
+
+/* Outfit ships with the app. OpenDyslexic is an accessibility choice, so it
+   keeps the headings too. */
+[data-theme='dadada']:not([data-font='opendyslexic']) {
+  --font-display: 'Outfit Variable', system-ui, sans-serif;
+}
+
+/* ── Type ──────────────────────────────────────────────────────────────────
+   Lowercase for the interface only. Page titles and playlist links can hold
+   the user's own names, so those keep their case. */
+
+[data-theme='dadada'] .nav-link:not(.sidebar-playlist-item),
+[data-theme='dadada'] .nav-section-label,
+[data-theme='dadada'] .nav-library-scope-title,
+[data-theme='dadada'] .section-title-link,
+[data-theme='dadada'] .hero-eyebrow,
+[data-theme='dadada'] .hero-play-btn,
+[data-theme='dadada'] .btn,
+[data-theme='dadada'] .tracklist-header {
+  text-transform: lowercase;
+}
+
+[data-theme='dadada'] .nav-section-label,
+[data-theme='dadada'] .nav-library-scope-title,
+[data-theme='dadada'] .hero-eyebrow,
+[data-theme='dadada'] .tracklist-header {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+[data-theme='dadada'] .section-title,
+[data-theme='dadada'] .section-title-link,
+[data-theme='dadada'] .page-title,
+[data-theme='dadada'] .hero-title {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+/* ── Sidebar ───────────────────────────────────────────────────────────── */
+
+[data-theme='dadada'] .nav-link.active::before {
+  width: 4px;
+  height: 100%;
+  border-radius: 0;
+  background: var(--accent);
+}
+
+[data-theme='dadada'] .settings-tab.active {
+  background: var(--accent-dim);
+}
+
+[data-theme='dadada'] .whats-new-banner {
+  border-radius: 0;
+}
+
+/* ── Player ────────────────────────────────────────────────────────────── */
+
+[data-theme='dadada'] .player-btn:hover {
+  transform: none;
+}
+
+[data-theme='dadada'] .player-btn-primary,
+[data-theme='dadada'] .mp-ctrl-play {
+  box-shadow: none;
+}
+
+[data-theme='dadada'] .player-btn-primary:hover,
+[data-theme='dadada'] .mp-ctrl-play:hover,
+[data-theme='dadada'] .hero-play-btn:hover,
+[data-theme='dadada'] .btn-primary:hover {
+  background: var(--text-primary);
+  color: var(--text-on-accent);
+  filter: none;
+  transform: none;
+  box-shadow: none;
+}
+
+/* ── Cards: square for albums, circle for artists ──────────────────────── */
+
+[data-theme='dadada'] :is(.album-card, .artist-card, .song-card),
+[data-theme='dadada'] :is(.album-card, .artist-card, .song-card):hover {
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+}
+
+[data-theme='dadada'] .album-card-info {
+  padding-inline: 0;
+}
+
+[data-theme='dadada'] .artist-card-avatar {
+  border-radius: 50%;
+}
+
+[data-theme='dadada'] :is(.album-card, .song-card):hover .album-card-title,
+[data-theme='dadada'] .artist-card:hover .artist-card-name {
+  color: var(--accent);
+}
+
+/* ── Hero: flat panel with the three shapes at its right edge ──────────── */
+
+[data-theme='dadada'] .hero {
+  background: var(--bg-card);
+  container: dadada-hero / inline-size;
+}
+
+[data-theme='dadada'] :is(.hero-bg-image, .hero-overlay) {
+  display: none;
+}
+
+[data-theme='dadada'] .hero-nav-arrow,
+[data-theme='dadada'] .hero-nav-arrow:hover {
+  background: var(--bg-app);
+  border-color: transparent;
+  color: var(--text-primary);
+  transform: none;
+}
+
+/* Three 120px cells fill the 360px hero exactly, and the "next" arrow lands
+   in the middle of the square. Below 760px the title needs the room. */
+@container dadada-hero (min-width: 760px) {
+  [data-theme='dadada'] .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0 0 0 auto;
+    width: 120px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 360'%3E%3Ccircle cx='60' cy='60' r='60' fill='%23f65c47'/%3E%3Cpath d='M0 120h120v120H0z' fill='%232f62c9'/%3E%3Cpath d='M0 360h120V240z' fill='%23f2b92c'/%3E%3C/svg%3E") right top / 120px 360px no-repeat;
+    pointer-events: none;
+  }
+
+  [data-theme='dadada'] .hero-content {
+    padding-left: 72px;
+    padding-right: 152px;
+  }
+
+  [data-theme='dadada'] .hero-nav {
+    padding-right: 38px;
+  }
+
+  [data-theme='dadada'] .hero-nav-arrow,
+  [data-theme='dadada'] .hero-nav-arrow:hover {
+    background: transparent;
+  }
+}
+
+[data-theme='dadada'] .hero-cover {
+  border: 0;
+  box-shadow: none;
+}
+
+[data-theme='dadada'] .hero-title {
+  color: var(--text-primary);
+  text-shadow: none;
+}
+
+[data-theme='dadada'] .hero-artist {
+  color: var(--text-secondary);
+}
+
+[data-theme='dadada'] .hero .badge {
+  background: transparent;
+  color: var(--text-secondary);
+  padding-inline: 0;
+  margin-right: var(--space-2);
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+[data-theme='dadada'] .hero-dot {
+  background: var(--text-muted);
+  box-shadow: none;
+}
+
+[data-theme='dadada'] .hero-dot-active {
+  width: 8px;
+  background: var(--accent);
+}
+
+/* ── Track rows: one red mark, on the track that is playing ─────────────── */
+
+[data-theme='dadada'] .playlist-suggestion-play-btn {
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  opacity: 1;
+}
+
+[data-theme='dadada'] .playlist-suggestion-play-btn:hover,
+[data-theme='dadada'] .track-row.active .playlist-suggestion-play-btn {
+  background: var(--accent);
+  color: var(--text-on-accent);
+  transform: none;
+}
+
+/* ── Queue and Now Playing covers ─────────────────────────────────────────────────────────────── */
+
+[data-theme='dadada'] :is(.queue-current-cover, .np-dash-hero-cover, .np-cover) {
+  border-radius: 0;
+  box-shadow: none;
+}
