@@ -147,6 +147,28 @@
   box-shadow: none;
 }
 
+/* The floating bar is a pill with blur and a drop shadow by default. `html` is
+   needed to match the app's own per-platform selector. */
+html[data-theme='dadada'] .player-bar.floating {
+  padding: 0 14px 0 18px;
+  border: 1px solid var(--border-dropdown);
+  border-radius: 0;
+  background: var(--bg-player);
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+/* The app's "square corners" setting forces this cover round with !important. */
+html[data-theme='dadada'] .player-bar.floating .player-album-art-wrap {
+  border-radius: 0 !important;
+}
+
+[data-theme='dadada'] .hub-playing-on-strip--floating {
+  border-radius: 0;
+  box-shadow: none;
+}
+
 /* ── Cards: square for albums, circle for artists ──────────────────────── */
 
 [data-theme='dadada'] :is(.album-card, .artist-card, .song-card),
@@ -167,6 +189,14 @@
 [data-theme='dadada'] :is(.album-card, .song-card):hover .album-card-title,
 [data-theme='dadada'] .artist-card:hover .artist-card-name {
   color: var(--accent);
+}
+
+[data-theme='dadada'] .album-card-details-btn {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: 50%;
+  box-shadow: none;
 }
 
 /* ── Hero: flat panel with the three shapes at its right edge ──────────── */
