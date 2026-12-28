@@ -1,0 +1,16 @@
+{
+  "id": "psyamp",
+  "name": "PsyAmp",
+  "author": "Psychotoxical",
+  "version": "1.0.3",
+  "description": "Inspired by the classic Winamp look: indigo panels, green pixel displays, silver transport keys and a spectrum analyzer on the Mainstage.",
+  "mode": "dark",
+  "tags": [
+    "retro",
+    "classic",
+    "green",
+    "indigo",
+    "dark"
+  ],
+  "minAppVersion": "1.51.0"
+}
