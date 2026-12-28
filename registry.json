@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T15:36:34.881Z",
+  "generatedAt": "2026-12-28T16:11:35.899Z",
   "themes": [
     {
       "id": "aero-glass",
@@ -611,6 +611,32 @@
       "css": "themes/fruitger-aero/theme.css",
       "thumbnail": "themes/fruitger-aero/thumbnail.webp",
       "updatedAt": "2026-10-01T14:26:32+02:00"
+    },
+    {
+      "id": "frutiger-aqua",
+      "name": "Frutiger Aqua",
+      "author": "Psychotoxical",
+      "version": "1.0.0",
+      "description": "Inspired by the Frutiger Aero look of the 2000s: deep ocean blues, translucent glass panels, delicate soap bubbles and glossy lime playback controls.",
+      "mode": "dark",
+      "tags": [
+        "aqua",
+        "aero",
+        "frutiger",
+        "glass",
+        "blue",
+        "water",
+        "glossy",
+        "dark"
+      ],
+      "changelog": {
+        "1.0.0": [
+          "Initial release with ocean blue glass panels and glossy lime playback controls."
+        ]
+      },
+      "css": "themes/frutiger-aqua/theme.css",
+      "thumbnail": "themes/frutiger-aqua/thumbnail.webp",
+      "updatedAt": "2026-12-28T17:11:12+01:00"
     },
     {
       "id": "graceful-ember",
