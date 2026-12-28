@@ -1,0 +1,825 @@
+/* Frutiger Aqua
+   Ocean blue glass, sunlight and lime. */
+
+[data-theme='frutiger-aqua'] {
+  color-scheme: dark;
+
+  /* Semantic palette */
+
+  --accent: #87edff;
+  --accent-dim: rgba(100, 222, 255, 0.16);
+  --accent-glow: rgba(68, 220, 255, 0.32);
+  --accent-2: #b5f878;
+
+  --bg-app: #092e43;
+  --bg-sidebar: #0c344b;
+  --bg-card: #103f58;
+  --bg-hover: #205976;
+  --bg-elevated: #29546a;
+  --bg-player: #105063;
+  --bg-deep: #061f30;
+  --bg-glass: rgba(9, 45, 65, 0.94);
+
+  --border: rgba(179, 231, 248, 0.25);
+  --border-subtle: rgba(172, 225, 246, 0.13);
+  --border-dropdown: rgba(183, 235, 255, 0.38);
+
+  --text-primary: #f7fdff;
+  --text-secondary: #c4e2f1;
+  --text-muted: #a7cadc;
+  --text-on-accent: #062b36;
+
+  --danger: #ff9aab;
+  --positive: #b0f87c;
+  --warning: #ffdb8a;
+  --highlight: #fff193;
+
+  --select-arrow: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='16'%20height='16'%20viewBox='0%200%2016%2016'%3E%3Cpath%20d='M3%206L8%2011L13%206'%20fill='none'%20stroke='%23c4e2f1'%20stroke-width='1.7'%20stroke-linecap='round'%20stroke-linejoin='round'/%3E%3C/svg%3E");
+
+  /* Playback */
+
+  --volume-accent: #71edcf;
+  --waveform-played: #79efd5;
+  --waveform-unplayed: #537988;
+  --waveform-buffered: #82a6b0;
+
+  --player-title: #ffffff;
+  --player-artist: #c2e6ef;
+  --player-control: #c7e9f4;
+  --player-control-hover: #ffffff;
+  --player-control-hover-bg: rgba(192, 242, 255, 0.15);
+  --player-time-toggle-hover: #ffffff;
+  --player-time-toggle-active: #b9f99a;
+  --player-border: rgba(205, 255, 249, 0.44);
+
+  /* Navigation */
+
+  --sidebar-item-hover: rgba(125, 219, 255, 0.13);
+  --sidebar-item-active-bg: rgba(112, 211, 255, 0.24);
+  --sidebar-item-active-text: #ffffff;
+  --sidebar-text: #d3edf8;
+  --sidebar-trigger-bg: rgba(4, 33, 54, 0.40);
+  --sidebar-border: rgba(188, 236, 255, 0.23);
+
+  /* Library */
+
+  --row-hover: rgba(135, 222, 255, 0.11);
+  --row-playing-bg: rgba(105, 212, 255, 0.21);
+  --row-playing-text: #c3ffa0;
+  --row-divider: rgba(182, 232, 250, 0.12);
+  --row-text: #f5fcff;
+  --row-text-secondary: #c3e1ee;
+  --row-text-muted: #a7cadc;
+  --col-header-text: #bfdfee;
+  --col-resize-active: #90ecff;
+
+  --card-hover-border: rgba(173, 235, 255, 0.50);
+  --card-title: #ffffff;
+  --card-subtitle: #beddec;
+  --card-placeholder-bg: #164b65;
+
+  /* Menus and dialogs */
+
+  --menu-bg: #10394f;
+  --menu-item-hover: #215b76;
+  --menu-item-active-text: #b7f4ff;
+  --menu-divider: rgba(194, 238, 255, 0.17);
+  --shadow-dropdown: rgba(0, 15, 27, 0.58);
+  --modal-bg: #0d344a;
+  --modal-scrim: rgba(2, 15, 26, 0.66);
+
+  --input-bg: #082c42;
+  --input-border: rgba(173, 226, 248, 0.31);
+  --input-focus-border: #8beaff;
+  --button-hover: rgba(157, 231, 255, 0.15);
+
+  --slider-track: #456b7d;
+  --slider-thumb: #d9fbff;
+  --slider-thumb-hover: #ffffff;
+
+  --scrollbar-thumb: rgba(180, 229, 248, 0.32);
+  --scrollbar-thumb-hover: rgba(199, 242, 255, 0.56);
+  --scrollbar-track: transparent;
+
+  /* Shared materials */
+
+  --aqua-gap: 4px;
+  --aqua-radius: 12px;
+  --aqua-cover-radius: 5px;
+
+  --aqua-edge: rgba(193, 239, 255, 0.29);
+  --aqua-edge-top: rgba(225, 250, 255, 0.38);
+
+  --aqua-panel-shadow:
+    inset 0 0 0 1px var(--aqua-edge),
+    inset 0 2px 0 rgba(230, 250, 255, 0.08),
+    0 2px 5px rgba(0, 20, 33, 0.19);
+
+  --aqua-selected:
+    linear-gradient(
+      180deg,
+      rgba(152, 227, 255, 0.24) 0%,
+      rgba(102, 202, 249, 0.18) 48%,
+      rgba(76, 182, 232, 0.16) 52%,
+      rgba(102, 204, 246, 0.21) 100%
+    );
+
+  --aqua-progress:
+    linear-gradient(
+      90deg,
+      #3ed7e4 0%,
+      #54e6cf 42%,
+      #86ed99 74%,
+      #b3f36d 100%
+    );
+
+  --aqua-play:
+    radial-gradient(
+      ellipse 70% 40% at 45% 7%,
+      rgba(255, 255, 255, 0.87),
+      rgba(255, 255, 255, 0) 100%
+    ),
+    linear-gradient(
+      180deg,
+      #eaffbc 0%,
+      #c8fa89 25%,
+      #a9ed58 47%,
+      #6fc51c 50%,
+      #80d52d 76%,
+      #b5f564 100%
+    );
+
+  --aqua-play-shadow:
+    inset 0 0 0 1px rgba(239, 255, 197, 0.88),
+    inset 0 2px 2px rgba(255, 255, 255, 0.50),
+    inset 0 -2px 3px rgba(65, 124, 9, 0.32),
+    0 1px 3px rgba(2, 37, 27, 0.53),
+    0 0 12px rgba(159, 241, 72, 0.27);
+
+  --aqua-toolbar:
+    linear-gradient(
+      180deg,
+      rgba(170, 231, 255, 0.18) 0%,
+      rgba(113, 207, 249, 0.07) 47%,
+      rgba(4, 52, 81, 0.14) 50%,
+      rgba(4, 45, 70, 0.05) 100%
+    );
+}
+
+/* Window */
+
+[data-theme='frutiger-aqua'] .app-shell {
+  background:
+    radial-gradient(
+      ellipse 82% 50% at 50% -9%,
+      rgba(133, 230, 255, 0.64),
+      transparent 76%
+    ),
+    radial-gradient(
+      ellipse 72% 29% at 52% 108%,
+      rgba(83, 204, 109, 0.31),
+      transparent 85%
+    ),
+    linear-gradient(
+      180deg,
+      #429fcb 0%,
+      #1d7fa9 13%,
+      #115476 36%,
+      #092f45 62%,
+      #082e3d 82%,
+      #0d493e 100%
+    );
+}
+
+/* Native window controls retain their original hit areas. */
+
+[data-theme='frutiger-aqua'] .titlebar {
+  background:
+    linear-gradient(
+      180deg,
+      #50a4cc 0%,
+      #378bb5 27%,
+      #236d97 48%,
+      #0b3958 51%,
+      #0b4364 75%,
+      #115273 100%
+    );
+  border-bottom-color: rgba(177, 231, 255, 0.26);
+  box-shadow:
+    inset 0 1px 0 rgba(235, 253, 255, 0.36),
+    inset 0 -1px 0 rgba(0, 26, 46, 0.30);
+  color: #ffffff;
+}
+
+/* Desktop panel spacing stays inside the existing grid tracks. */
+
+@media (min-width: 769px) {
+  [data-theme='frutiger-aqua'] .sidebar {
+    margin: var(--aqua-gap);
+    border-radius: var(--aqua-radius);
+    border-right-color: transparent;
+  }
+
+  [data-theme='frutiger-aqua'] .main-content {
+    margin: var(--aqua-gap);
+    border-radius: var(--aqua-radius);
+  }
+
+  [data-theme='frutiger-aqua'] .queue-panel {
+    margin: var(--aqua-gap);
+    border-radius: var(--aqua-radius);
+    border-left-color: transparent;
+  }
+
+  [data-theme='frutiger-aqua'] .player-bar:not(.floating) {
+    margin: var(--aqua-gap);
+    height: calc(var(--player-height) - 2 * var(--aqua-gap));
+    border-radius: var(--aqua-radius);
+  }
+}
+
+/* Side glass */
+
+[data-theme='frutiger-aqua'] .sidebar,
+[data-theme='frutiger-aqua'] .queue-panel {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(226, 249, 255, 0.12) 0%,
+      rgba(129, 220, 255, 0.03) 7%,
+      transparent 19%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(14, 78, 115, 0.85) 0%,
+      rgba(10, 52, 79, 0.91) 24%,
+      rgba(9, 43, 66, 0.94) 56%,
+      rgba(7, 42, 57, 0.91) 83%,
+      rgba(8, 52, 58, 0.88) 100%
+    );
+  box-shadow: var(--aqua-panel-shadow);
+}
+
+[data-theme='frutiger-aqua'] .sidebar-brand {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(191, 238, 255, 0.08),
+      transparent
+    );
+  border-bottom-color: var(--border-subtle);
+  border-radius: var(--aqua-radius) var(--aqua-radius) 0 0;
+}
+
+[data-theme='frutiger-aqua'] .nav-library-scope-trigger {
+  border-color: var(--border);
+  border-radius: 9px;
+  box-shadow:
+    inset 0 1px 2px rgba(0, 23, 40, 0.28),
+    0 1px 0 rgba(223, 249, 255, 0.10);
+}
+
+[data-theme='frutiger-aqua'] .nav-link {
+  border-radius: 7px;
+}
+
+[data-theme='frutiger-aqua'] .nav-link:hover {
+  background: var(--sidebar-item-hover);
+}
+
+[data-theme='frutiger-aqua'] .nav-link.active,
+[data-theme='frutiger-aqua'] .nav-link.active:hover {
+  background: var(--aqua-selected);
+  color: var(--sidebar-item-active-text);
+  box-shadow:
+    inset 0 0 0 1px rgba(183, 232, 255, 0.19),
+    inset 0 1px 0 rgba(225, 249, 255, 0.13);
+}
+
+[data-theme='frutiger-aqua'][data-sidebar-collapsed='true'] .nav-link {
+  border-radius: 10px;
+}
+
+[data-theme='frutiger-aqua'][data-sidebar-collapsed='true'] .sidebar {
+  --sidebar-item-active-bg: rgba(145, 226, 255, 0.28);
+}
+
+[data-theme='frutiger-aqua'] .collapse-btn {
+  background:
+    linear-gradient(180deg, #276a8a, #103f5a);
+  border-color: var(--aqua-edge);
+  color: #e4f7ff;
+  border-radius: 50%;
+  box-shadow:
+    inset 0 1px 0 rgba(217, 248, 255, 0.26),
+    0 2px 4px rgba(0, 22, 38, 0.30);
+}
+
+/* Main glass.
+   Each bubble is painted behind the content using concentric
+   gradients and a small reflected highlight. */
+
+[data-theme='frutiger-aqua'] .main-content {
+  background:
+    radial-gradient(
+      ellipse 8px 4px at calc(82% - 23px) calc(48% - 34px),
+      rgba(235, 254, 255, 0.289),
+      transparent 100%
+    ),
+    radial-gradient(
+      circle 59px at 82% 48%,
+      transparent 70%,
+      rgba(159, 229, 250, 0.043) 83%,
+      rgba(178, 240, 255, 0.128) 93%,
+      rgba(220, 253, 255, 0.204) 96%,
+      rgba(156, 229, 255, 0.068) 98%,
+      transparent 100%
+    ),
+    radial-gradient(
+      ellipse 7px 3px at calc(15% - 20px) calc(78% - 37px),
+      rgba(243, 254, 255, 0.255),
+      transparent 100%
+    ),
+    radial-gradient(
+      circle 66px at 15% 78%,
+      transparent 72%,
+      rgba(124, 222, 255, 0.043) 85%,
+      rgba(212, 246, 255, 0.145) 94%,
+      rgba(180, 238, 255, 0.178) 97%,
+      transparent 100%
+    ),
+    radial-gradient(
+      ellipse 5px 3px at calc(58% - 13px) calc(89% - 21px),
+      rgba(233, 255, 250, 0.221),
+      transparent 100%
+    ),
+    radial-gradient(
+      circle 39px at 58% 89%,
+      transparent 77%,
+      rgba(146, 242, 241, 0.06) 87%,
+      rgba(207, 255, 249, 0.17) 95%,
+      transparent 100%
+    ),
+    radial-gradient(
+      circle 25px at 95% 66%,
+      transparent 74%,
+      rgba(186, 239, 255, 0.076) 88%,
+      rgba(210, 250, 255, 0.17) 95%,
+      transparent 100%
+    ),
+    radial-gradient(
+      circle 31px at 31% 57%,
+      transparent 72%,
+      rgba(156, 223, 255, 0.06) 87%,
+      rgba(214, 249, 255, 0.153) 95%,
+      transparent 100%
+    ),
+    radial-gradient(
+      ellipse 95% 37% at 47% -9%,
+      rgba(117, 226, 255, 0.27),
+      transparent 86%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(15, 108, 151, 0.87) 0%,
+      rgba(14, 84, 121, 0.92) 18%,
+      rgba(10, 61, 91, 0.95) 39%,
+      rgba(8, 43, 65, 0.96) 62%,
+      rgba(7, 40, 57, 0.96) 80%,
+      rgba(8, 52, 57, 0.93) 100%
+    );
+  box-shadow: var(--aqua-panel-shadow);
+}
+
+/* Main navigation and sticky headers */
+
+[data-theme='frutiger-aqua'] .content-header {
+  background:
+    var(--aqua-toolbar),
+    linear-gradient(180deg, #226e96, #104565);
+  border-bottom-color: rgba(194, 237, 255, 0.20);
+  box-shadow:
+    inset 0 1px 0 rgba(220, 249, 255, 0.24),
+    0 1px 3px rgba(1, 25, 44, 0.16);
+}
+
+[data-theme='frutiger-aqua'] .page-sticky-header {
+  background:
+    linear-gradient(180deg, #154f70, #103e59);
+  border-bottom-color: var(--border);
+}
+
+[data-theme='frutiger-aqua'] .history-nav-btn,
+[data-theme='frutiger-aqua'] .queue-action-btn,
+[data-theme='frutiger-aqua'] .queue-round-btn {
+  border-radius: 50%;
+}
+
+[data-theme='frutiger-aqua'] .history-nav-btn:hover,
+[data-theme='frutiger-aqua'] .queue-action-btn:hover {
+  background: var(--sidebar-item-hover);
+}
+
+/* Mainstage and albums */
+
+[data-theme='frutiger-aqua'] .mainstage-inpage-toolbar-row,
+[data-theme='frutiger-aqua'] .mainstage-inpage-toolbar-alpha-row {
+  border-color: var(--border-subtle);
+}
+
+[data-theme='frutiger-aqua'] .album-card {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(98, 182, 221, 0.10),
+      rgba(7, 39, 59, 0.31)
+    );
+  border-color: rgba(183, 231, 250, 0.10);
+  border-radius: 9px;
+}
+
+[data-theme='frutiger-aqua'] .album-card:hover {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(118, 209, 250, 0.20),
+      rgba(56, 144, 186, 0.14)
+    );
+  border-color: var(--card-hover-border);
+  box-shadow:
+    inset 0 1px 0 rgba(216, 248, 255, 0.14),
+    0 3px 9px rgba(1, 22, 37, 0.18);
+}
+
+[data-theme='frutiger-aqua'] .album-card--selected {
+  background: var(--aqua-selected);
+  border-color: var(--accent);
+}
+
+[data-theme='frutiger-aqua'] .album-card-cover,
+[data-theme='frutiger-aqua'] .album-card-cover-placeholder,
+[data-theme='frutiger-aqua'] .album-detail-cover,
+[data-theme='frutiger-aqua'] .album-detail-cover-btn,
+[data-theme='frutiger-aqua'] .album-table__cover,
+[data-theme='frutiger-aqua'] .queue-current-cover,
+[data-theme='frutiger-aqua'] .player-album-art,
+[data-theme='frutiger-aqua'] .player-album-art-placeholder {
+  border-radius: var(--aqua-cover-radius);
+}
+
+[data-theme='frutiger-aqua'] .album-card-cover,
+[data-theme='frutiger-aqua'] .album-detail-cover,
+[data-theme='frutiger-aqua'] .queue-current-cover {
+  box-shadow:
+    0 1px 2px rgba(0, 20, 34, 0.30),
+    0 5px 13px rgba(0, 21, 35, 0.21);
+}
+
+[data-theme='frutiger-aqua'] .album-detail-header {
+  background:
+    radial-gradient(
+      ellipse 80% 130% at 40% -36%,
+      rgba(126, 229, 255, 0.37),
+      transparent 82%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(30, 147, 195, 0.55),
+      rgba(11, 77, 111, 0.46) 54%,
+      rgba(7, 42, 62, 0.55)
+    );
+}
+
+[data-theme='frutiger-aqua'] .album-card-play-overlay {
+  background: rgba(3, 29, 46, 0.38);
+}
+
+/* Current selection */
+
+[data-theme='frutiger-aqua'] .track-row.active,
+[data-theme='frutiger-aqua'] .track-row.active:hover,
+[data-theme='frutiger-aqua'] .song-list-row.is-current,
+[data-theme='frutiger-aqua'] .queue-item.active {
+  background: var(--aqua-selected);
+  box-shadow:
+    inset 0 1px 0 rgba(202, 244, 255, 0.16),
+    inset 0 -1px 0 rgba(156, 225, 253, 0.10);
+  border-radius: 6px;
+}
+
+/* Queue */
+
+[data-theme='frutiger-aqua'] .queue-header {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(105, 201, 242, 0.15),
+      rgba(44, 133, 178, 0.05)
+    );
+  border-bottom-color: var(--border-subtle);
+}
+
+[data-theme='frutiger-aqua'] .queue-toolbar {
+  background: rgba(6, 40, 62, 0.22);
+  border-color: var(--border-subtle);
+}
+
+[data-theme='frutiger-aqua'] .queue-current-track {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(97, 197, 241, 0.10),
+      rgba(4, 35, 55, 0.10)
+    );
+  border-color: var(--border-subtle);
+}
+
+[data-theme='frutiger-aqua'] .queue-divider {
+  background: var(--border-subtle);
+}
+
+/* Player glass */
+
+[data-theme='frutiger-aqua'] .player-bar,
+[data-theme='frutiger-aqua'] .player-bar.floating {
+  background:
+    radial-gradient(
+      ellipse 68% 130% at 47% -77%,
+      rgba(181, 255, 247, 0.21),
+      transparent 92%
+    ),
+    linear-gradient(
+      180deg,
+      #3e929c 0%,
+      #327f8b 15%,
+      #246c7d 42%,
+      #216677 48%,
+      #0a3b4a 51%,
+      #0a4250 67%,
+      #105461 89%,
+      #176671 100%
+    );
+  border-top-color: transparent;
+  box-shadow:
+    inset 0 0 0 1px rgba(189, 249, 249, 0.44),
+    inset 0 2px 0 rgba(230, 255, 255, 0.17),
+    inset 0 -2px 3px rgba(57, 191, 176, 0.13),
+    0 2px 7px rgba(0, 26, 34, 0.33);
+}
+
+[data-theme='frutiger-aqua'] .player-bar.floating {
+  border-radius: 50px;
+}
+
+[data-theme='frutiger-aqua'] .player-track-name {
+  color: var(--player-title);
+  text-shadow: 0 1px 2px rgba(0, 28, 42, 0.42);
+}
+
+[data-theme='frutiger-aqua'] .player-track-artist,
+[data-theme='frutiger-aqua'] .player-track-album {
+  color: var(--player-artist);
+}
+
+[data-theme='frutiger-aqua'] .player-time {
+  color: #d4eff5;
+}
+
+[data-theme='frutiger-aqua'] .player-btn,
+[data-theme='frutiger-aqua'] .mp-ctrl-btn {
+  border-radius: 50%;
+}
+
+[data-theme='frutiger-aqua'] .player-btn:not(.player-btn-primary):hover {
+  background: rgba(175, 239, 255, 0.15);
+}
+
+/* Lime transport buttons */
+
+[data-theme='frutiger-aqua'] .player-btn-primary,
+[data-theme='frutiger-aqua'] .album-icon-btn--play,
+[data-theme='frutiger-aqua'] .mp-ctrl-play,
+[data-theme='frutiger-aqua'] .fs-btn-play,
+[data-theme='frutiger-aqua'] .fsp .fs-btn-play {
+  background: var(--aqua-play);
+  color: #183b09;
+  border-color: transparent;
+  border-radius: 50%;
+  box-shadow: var(--aqua-play-shadow);
+}
+
+[data-theme='frutiger-aqua'] .player-btn-primary:hover,
+[data-theme='frutiger-aqua'] .album-icon-btn--play:hover,
+[data-theme='frutiger-aqua'] .mp-ctrl-play:hover,
+[data-theme='frutiger-aqua'] .fs-btn-play:hover,
+[data-theme='frutiger-aqua'] .fsp .fs-btn-play:hover {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.17),
+      rgba(255, 255, 255, 0.04)
+    ),
+    var(--aqua-play);
+  color: #102f05;
+  box-shadow:
+    var(--aqua-play-shadow),
+    0 0 16px rgba(173, 255, 94, 0.34);
+}
+
+[data-theme='frutiger-aqua'] .player-btn-primary:active,
+[data-theme='frutiger-aqua'] .album-icon-btn--play:active,
+[data-theme='frutiger-aqua'] .fs-btn-play:active {
+  box-shadow:
+    inset 0 0 0 1px rgba(230, 255, 182, 0.79),
+    inset 0 3px 6px rgba(57, 110, 13, 0.42),
+    0 1px 2px rgba(0, 26, 30, 0.25);
+}
+
+/* The hero action includes a text label. */
+
+[data-theme='frutiger-aqua'] .hero-play-btn,
+[data-theme='frutiger-aqua'] .hero-play-btn:hover {
+  background: var(--aqua-play);
+  color: #183b09;
+  border-radius: 999px;
+  box-shadow: var(--aqua-play-shadow);
+}
+
+/* Main play action in album, playlist and artist headers. */
+
+[data-theme='frutiger-aqua'] .album-detail-actions .btn-primary,
+[data-theme='frutiger-aqua'] .album-detail-actions .btn-primary:hover {
+  background: var(--aqua-play);
+  color: #183b09;
+  border-color: transparent;
+  box-shadow: var(--aqua-play-shadow);
+}
+
+/* Seek bars */
+
+[data-theme='frutiger-aqua'] .fs-seekbar-played,
+[data-theme='frutiger-aqua'] .fsp2-progress-played,
+[data-theme='frutiger-aqua'] .mp-scrubber-fill,
+[data-theme='frutiger-aqua'] .mini-player__progress-fill,
+[data-theme='frutiger-aqua'] .radio-progress-fill,
+[data-theme='frutiger-aqua'] .np-radio-progress-fill,
+[data-theme='frutiger-aqua'] .resume-card-progress-fill {
+  background: var(--aqua-progress);
+  border-radius: 999px;
+  box-shadow: 0 0 5px rgba(80, 233, 202, 0.23);
+}
+
+[data-theme='frutiger-aqua'] .fs-seekbar-bg,
+[data-theme='frutiger-aqua'] .mp-scrubber-bg {
+  background: rgba(191, 234, 247, 0.24);
+  border-radius: 999px;
+}
+
+[data-theme='frutiger-aqua'] .mp-scrubber-thumb {
+  background: #d8ffac;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.72),
+    0 1px 4px rgba(0, 32, 38, 0.35);
+}
+
+/* The player constructs its volume gradient inline and appends
+   the live volume position to the final accent colour stop. */
+
+[data-theme='frutiger-aqua'] .player-volume-slider {
+  --volume-accent: #3ed7e4 0%, #b3f36d;
+  --bg-elevated: #527985;
+  border-radius: 999px;
+  box-shadow:
+    inset 0 1px 2px rgba(0, 26, 40, 0.28),
+    0 1px 0 rgba(211, 249, 255, 0.14);
+}
+
+[data-theme='frutiger-aqua'] .player-volume-slider::-webkit-slider-thumb {
+  background:
+    linear-gradient(180deg, #f8ffff, #bce7e9);
+  box-shadow:
+    inset 0 0 0 1px rgba(235, 255, 255, 0.75),
+    0 1px 3px rgba(0, 28, 40, 0.45);
+}
+
+[data-theme='frutiger-aqua'] .player-volume-slider::-moz-range-thumb {
+  background:
+    linear-gradient(180deg, #f8ffff, #bce7e9);
+  border: 1px solid rgba(235, 255, 255, 0.75);
+  box-shadow: 0 1px 3px rgba(0, 28, 40, 0.45);
+}
+
+/* Settings */
+
+[data-theme='frutiger-aqua'] .settings-section {
+  border-color: var(--border-subtle);
+}
+
+[data-theme='frutiger-aqua'] .settings-section-header {
+  color: var(--text-primary);
+}
+
+[data-theme='frutiger-aqua'] .settings-section-divider {
+  background: var(--border-subtle);
+}
+
+[data-theme='frutiger-aqua'] .settings-card {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(116, 204, 243, 0.10),
+      transparent 80px
+    ),
+    rgba(11, 51, 74, 0.86);
+  border-color: rgba(182, 233, 255, 0.20);
+  border-radius: 11px;
+  box-shadow:
+    inset 0 1px 0 rgba(224, 249, 255, 0.10),
+    0 2px 5px rgba(0, 23, 40, 0.15);
+}
+
+/* Menus and popovers */
+
+[data-theme='frutiger-aqua'] .context-menu,
+[data-theme='frutiger-aqua'] .queue-menu,
+[data-theme='frutiger-aqua'] .player-overflow-menu,
+[data-theme='frutiger-aqua'] .nav-library-dropdown-panel,
+[data-theme='frutiger-aqua'] .crossfade-popover {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(87, 181, 225, 0.18),
+      transparent 72px
+    ),
+    #0d354c;
+  border-color: var(--border-dropdown);
+  border-radius: 11px;
+  box-shadow:
+    inset 0 1px 0 rgba(231, 252, 255, 0.19),
+    0 7px 22px rgba(0, 18, 30, 0.44),
+    0 2px 5px rgba(0, 18, 30, 0.25);
+}
+
+[data-theme='frutiger-aqua'] .context-menu-item,
+[data-theme='frutiger-aqua'] .queue-menu-item {
+  border-radius: 6px;
+}
+
+[data-theme='frutiger-aqua'] .context-menu-item:hover,
+[data-theme='frutiger-aqua'] .context-menu-item.context-menu-keyboard-active,
+[data-theme='frutiger-aqua'] .queue-menu-item:hover {
+  background: var(--aqua-selected);
+}
+
+/* Dialog glass remains opaque enough for dense content. */
+
+[data-theme='frutiger-aqua'] .modal-overlay {
+  background: var(--modal-scrim);
+}
+
+[data-theme='frutiger-aqua'] .modal-content {
+  background:
+    radial-gradient(
+      ellipse 100% 160px at 50% -55px,
+      rgba(94, 200, 247, 0.23),
+      transparent 100%
+    ),
+    linear-gradient(
+      180deg,
+      #124561,
+      #0d344a 130px,
+      #0b3045 100%
+    );
+  border-color: var(--border-dropdown);
+  border-radius: 14px;
+  box-shadow:
+    inset 0 1px 0 rgba(224, 250, 255, 0.24),
+    0 12px 40px rgba(0, 15, 29, 0.46),
+    0 3px 9px rgba(0, 15, 29, 0.25);
+}
+
+[data-theme='frutiger-aqua'] .modal-title {
+  color: #ffffff;
+}
+
+/* Fullscreen playback keeps the artwork and artist backdrops. */
+
+[data-theme='frutiger-aqua'] .fs-player,
+[data-theme='frutiger-aqua'] .fsp2-player {
+  --player-control: #e1f6ff;
+  --player-control-hover: #ffffff;
+  --player-control-hover-bg: rgba(188, 239, 255, 0.15);
+  --waveform-played: #86efcf;
+  --waveform-buffered: #84a8b6;
+  --waveform-unplayed: #4b6877;
+}
+
+[data-theme='frutiger-aqua'] .fs-seekbar-times {
+  color: #d9eff8;
+}
+
+/* Preserve the application focus behaviour and user typography. */
+
+[data-theme='frutiger-aqua'] :focus-visible {
+  outline-color: #b1f4ff;
+}
