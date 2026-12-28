@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="11" height="21" viewBox="0 0 11 21" shape-rendering="crispEdges">
+  <!-- Outer silhouette -->
+  <path fill="#0a0a0a" d="M0 0H11V16H10V17H9V18H8V19H7V20H6V21H5V20H4V19H3V18H2V17H1V16H0Z"/>
+  <!-- Outer highlight -->
+  <path fill="#ffffff" d="M0 0H10V1H1V16H0ZM1 16H2V17H1ZM2 17H3V18H2ZM3 18H4V19H3ZM4 19H5V20H4Z"/>
+  <!-- Inner shadow -->
+  <path fill="#808080" d="M1 1H10V15H9V16H8V17H7V18H6V19H5V18H4V17H3V16H2V15H1Z"/>
+  <!-- Handle face -->
+  <path fill="#c0c0c0" d="M1 1H9V15H8V16H7V17H6V18H5V17H4V16H3V15H2V14H1Z"/>
+  <!-- Inner highlight -->
+  <path fill="#dfdfdf" d="M1 1H9V2H2V14H1ZM2 14H3V15H2ZM3 15H4V16H3ZM4 16H5V17H4Z"/>
+  <!-- Grip -->
+  <path fill="#808080" d="M3 5H4V11H3ZM6 5H7V11H6Z"/>
+  <path fill="#ffffff" d="M4 5H5V11H4ZM7 5H8V11H7Z"/>
+</svg>

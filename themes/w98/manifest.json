@@ -1,11 +1,22 @@
 {
   "id": "w98",
   "name": "Windows 98",
-  "author": "Psysonic",
-  "version": "1.0.0",
-  "description": "Teal-desktop nostalgia, inspired by Windows 98.",
+  "author": "Psychotoxical",
+  "version": "2.0.0",
+  "description": "Inspired by Windows 98: teal desktop, beveled windows, hand-drawn pixel icons, classic controls and a media-player style fullscreen view.",
   "mode": "light",
   "tags": [
-    "operating-systems"
-  ]
+    "operating-systems",
+    "retro",
+    "classic",
+    "teal"
+  ],
+  "minAppVersion": "1.51.0",
+  "changelog": {
+    "2.0.0": [
+      "Completely redrawn: beveled windows, title bars, classic buttons and scrollbars throughout the app.",
+      "New hand-drawn pixel icons for navigation, playback, albums and settings.",
+      "New fullscreen player in the style of a classic media player window."
+    ]
+  }
 }
