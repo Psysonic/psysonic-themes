@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:11:35.899Z",
+  "generatedAt": "2026-12-28T16:48:28.970Z",
   "themes": [
     {
       "id": "aero-glass",
@@ -294,6 +294,24 @@
       "css": "themes/cybersonic-2077/theme.css",
       "thumbnail": "themes/cybersonic-2077/thumbnail.webp",
       "updatedAt": "2026-11-06T08:06:22+01:00"
+    },
+    {
+      "id": "dadada",
+      "name": "Dadada",
+      "author": "circle3451",
+      "version": "1.0.0",
+      "description": "Minimalist dark theme inspired by the Bauhaus school: flat near-black surfaces, square edges, and circle, square and triangle in primary colours.",
+      "mode": "dark",
+      "tags": [
+        "bauhaus",
+        "minimal",
+        "geometric",
+        "flat",
+        "dark"
+      ],
+      "css": "themes/dadada/theme.css",
+      "thumbnail": "themes/dadada/thumbnail.webp",
+      "updatedAt": "2026-12-28T17:48:08+01:00"
     },
     {
       "id": "dark-side-of-the-moon",
@@ -636,7 +654,7 @@
       },
       "css": "themes/frutiger-aqua/theme.css",
       "thumbnail": "themes/frutiger-aqua/thumbnail.webp",
-      "updatedAt": "2026-12-28T17:11:12+01:00"
+      "updatedAt": "2026-12-28T16:11:35Z"
     },
     {
       "id": "graceful-ember",
