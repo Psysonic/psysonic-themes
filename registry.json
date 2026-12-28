@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T16:48:28.970Z",
+  "generatedAt": "2026-12-28T17:38:18.176Z",
   "themes": [
     {
       "id": "aero-glass",
@@ -311,7 +311,7 @@
       ],
       "css": "themes/dadada/theme.css",
       "thumbnail": "themes/dadada/thumbnail.webp",
-      "updatedAt": "2026-12-28T17:48:08+01:00"
+      "updatedAt": "2026-12-28T16:48:29Z"
     },
     {
       "id": "dark-side-of-the-moon",
@@ -2287,16 +2287,105 @@
     {
       "id": "w98",
       "name": "Windows 98",
-      "author": "Psysonic",
-      "version": "1.0.0",
-      "description": "Teal-desktop nostalgia, inspired by Windows 98.",
+      "author": "Psychotoxical",
+      "version": "2.0.0",
+      "description": "Inspired by Windows 98: teal desktop, beveled windows, hand-drawn pixel icons, classic controls and a media-player style fullscreen view.",
       "mode": "light",
       "tags": [
-        "operating-systems"
+        "operating-systems",
+        "retro",
+        "classic",
+        "teal"
+      ],
+      "minAppVersion": "1.51.0",
+      "changelog": {
+        "2.0.0": [
+          "Completely redrawn: beveled windows, title bars, classic buttons and scrollbars throughout the app.",
+          "New hand-drawn pixel icons for navigation, playback, albums and settings.",
+          "New fullscreen player in the style of a classic media player window."
+        ]
+      },
+      "assets": [
+        {
+          "path": "themes/w98/assets/arrow-down.svg",
+          "bytes": 197
+        },
+        {
+          "path": "themes/w98/assets/arrow-left.svg",
+          "bytes": 197
+        },
+        {
+          "path": "themes/w98/assets/arrow-right.svg",
+          "bytes": 197
+        },
+        {
+          "path": "themes/w98/assets/arrow-up.svg",
+          "bytes": 197
+        },
+        {
+          "path": "themes/w98/assets/check-bold.svg",
+          "bytes": 242
+        },
+        {
+          "path": "themes/w98/assets/check-disabled.svg",
+          "bytes": 310
+        },
+        {
+          "path": "themes/w98/assets/check.svg",
+          "bytes": 213
+        },
+        {
+          "path": "themes/w98/assets/checker.svg",
+          "bytes": 209
+        },
+        {
+          "path": "themes/w98/assets/chrome.svg",
+          "bytes": 2181
+        },
+        {
+          "path": "themes/w98/assets/commands.svg",
+          "bytes": 9226
+        },
+        {
+          "path": "themes/w98/assets/grip.svg",
+          "bytes": 623
+        },
+        {
+          "path": "themes/w98/assets/navigation.svg",
+          "bytes": 21163
+        },
+        {
+          "path": "themes/w98/assets/progress.svg",
+          "bytes": 162
+        },
+        {
+          "path": "themes/w98/assets/thumb-pressed.svg",
+          "bytes": 1095
+        },
+        {
+          "path": "themes/w98/assets/thumb.svg",
+          "bytes": 811
+        },
+        {
+          "path": "themes/w98/assets/tools.svg",
+          "bytes": 6249
+        },
+        {
+          "path": "themes/w98/assets/transport.svg",
+          "bytes": 7794
+        },
+        {
+          "path": "themes/w98/assets/tree.svg",
+          "bytes": 423
+        },
+        {
+          "path": "themes/w98/assets/window.svg",
+          "bytes": 694
+        }
       ],
       "css": "themes/w98/theme.css",
       "thumbnail": "themes/w98/thumbnail.webp",
-      "updatedAt": "2026-06-07T19:05:13+02:00"
+      "updatedAt": "2026-12-28T18:37:55+01:00"
     },
     {
       "id": "winmedplayer",
