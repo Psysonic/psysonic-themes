@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-06T07:06:39.912Z",
+  "generatedAt": "2026-12-28T15:36:34.881Z",
   "themes": [
     {
       "id": "aero-glass",
@@ -1803,6 +1803,64 @@
       "css": "themes/poison/theme.css",
       "thumbnail": "themes/poison/thumbnail.webp",
       "updatedAt": "2026-06-07T19:05:13+02:00"
+    },
+    {
+      "id": "psyamp",
+      "name": "PsyAmp",
+      "author": "Psychotoxical",
+      "version": "1.0.3",
+      "description": "Inspired by the classic Winamp look: indigo panels, green pixel displays, silver transport keys and a spectrum analyzer on the Mainstage.",
+      "mode": "dark",
+      "tags": [
+        "retro",
+        "classic",
+        "green",
+        "indigo",
+        "dark"
+      ],
+      "minAppVersion": "1.51.0",
+      "animated": true,
+      "assets": [
+        {
+          "path": "themes/psyamp/assets/grip.svg",
+          "bytes": 350
+        },
+        {
+          "path": "themes/psyamp/assets/lcd.svg",
+          "bytes": 193
+        },
+        {
+          "path": "themes/psyamp/assets/levels.png",
+          "bytes": 11373
+        },
+        {
+          "path": "themes/psyamp/assets/matrix.woff2",
+          "bytes": 1488
+        },
+        {
+          "path": "themes/psyamp/assets/rail.svg",
+          "bytes": 546
+        },
+        {
+          "path": "themes/psyamp/assets/ruler.svg",
+          "bytes": 470
+        },
+        {
+          "path": "themes/psyamp/assets/screw.svg",
+          "bytes": 634
+        },
+        {
+          "path": "themes/psyamp/assets/signal.svg",
+          "bytes": 827
+        },
+        {
+          "path": "themes/psyamp/assets/wordmark.svg",
+          "bytes": 2316
+        }
+      ],
+      "css": "themes/psyamp/theme.css",
+      "thumbnail": "themes/psyamp/thumbnail.webp",
+      "updatedAt": "2026-12-28T16:36:05+01:00"
     },
     {
       "id": "psychowave",
