@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="226" height="44" viewBox="0 0 226 44" preserveAspectRatio="none"><title>PsyAmp</title><defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".47" stop-color="#e6e9ff"/><stop offset=".51" stop-color="#afb1c6"/><stop offset="1" stop-color="#fff"/></linearGradient></defs><defs>
+ <linearGradient id="amber" x1="0" y1="0" x2="0.22" y2="1">
+  <stop stop-color="#fff5a2"/><stop offset=".38" stop-color="#ffd344"/>
+  <stop offset=".68" stop-color="#ffab18"/><stop offset="1" stop-color="#f17b09"/>
+ </linearGradient>
+</defs>
+<g transform="translate(7 0) skewX(-9)">
+ <path d="M1 41V16Q1 2 15 2H25A14 14 0 0 1 25 30H10V37Z" fill="#121224" stroke="#10101b" stroke-width="3" stroke-linejoin="round"/>
+ <path d="M1 41V16Q1 2 15 2H25A14 14 0 0 1 25 30H14V24H25A8 8 0 0 0 25 8H16Q9 8 9 16V37Z" fill="url(#amber)"/>
+ <path d="M2 19V16Q2 3 15 3H25Q31 3 35 8" fill="none" stroke="#fff9cd" stroke-width="1.25"/>
+ <path d="M13 15V18M17 13V20M21 10V23M25 12V21M29 15V18" fill="none" stroke="#ffdf61" stroke-width="2.55"/>
+</g><g transform="translate(54 10) skewX(-10)" fill-rule="evenodd">
+<g fill="#0a0913" stroke="#0a0913" stroke-width="3" transform="translate(0 1)">
+<path transform="translate(0 0) scale(1 1)" d="M0 0H20L24 4V13L20 17H7V24H0Z M7 6V11H17V6Z"/>
+<path transform="translate(-23 0) scale(0.945 1)" d="M55 0H76V6H59V9H72L76 13V20L72 24H51V18H69V15H55L51 11V4Z"/>
+<path transform="translate(27 0) scale(1 1)" d="M24 0H32L38 8 44 0H52L41 14V24H34V14Z"/>
+<path transform="translate(0 0) scale(1 1)" d="M85 0H99L106 24H98L97 19H86L84 24H77Z M91 5 88 14H96L93 5Z M108 0H117L124 12 131 0H140V24H133V10L126 22H122L115 10V24H108Z M143 0H163L167 4V13L163 17H150V24H143Z M150 6V11H160V6Z"/>
+</g>
+<g fill="url(#s)">
+<path transform="translate(0 0) scale(1 1)" d="M0 0H20L24 4V13L20 17H7V24H0Z M7 6V11H17V6Z"/>
+<path transform="translate(-23 0) scale(0.945 1)" d="M55 0H76V6H59V9H72L76 13V20L72 24H51V18H69V15H55L51 11V4Z"/>
+<path transform="translate(27 0) scale(1 1)" d="M24 0H32L38 8 44 0H52L41 14V24H34V14Z"/>
+<path transform="translate(0 0) scale(1 1)" d="M85 0H99L106 24H98L97 19H86L84 24H77Z M91 5 88 14H96L93 5Z M108 0H117L124 12 131 0H140V24H133V10L126 22H122L115 10V24H108Z M143 0H163L167 4V13L163 17H150V24H143Z M150 6V11H160V6Z"/>
+</g>
+</g></svg>
