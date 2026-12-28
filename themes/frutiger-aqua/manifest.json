@@ -1,0 +1,23 @@
+{
+  "id": "frutiger-aqua",
+  "name": "Frutiger Aqua",
+  "author": "Psychotoxical",
+  "version": "1.0.0",
+  "description": "Inspired by the Frutiger Aero look of the 2000s: deep ocean blues, translucent glass panels, delicate soap bubbles and glossy lime playback controls.",
+  "mode": "dark",
+  "tags": [
+    "aqua",
+    "aero",
+    "frutiger",
+    "glass",
+    "blue",
+    "water",
+    "glossy",
+    "dark"
+  ],
+  "changelog": {
+    "1.0.0": [
+      "Initial release with ocean blue glass panels and glossy lime playback controls."
+    ]
+  }
+}
