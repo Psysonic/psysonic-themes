@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T12:00:18.502Z",
+  "generatedAt": "2026-12-31T12:22:23.778Z",
   "themes": [
     {
       "id": "aero-glass",
@@ -940,7 +940,7 @@
       "id": "gw1",
       "name": "Prophecies",
       "author": "Psysonic",
-      "version": "2.0.2",
+      "version": "2.0.3",
       "description": "Inspired by Guild Wars (2005). Armour-violet surfaces under a gold trim, after the original box art, with an engraved display face.",
       "mode": "dark",
       "tags": [
@@ -951,6 +951,9 @@
         "purple"
       ],
       "changelog": {
+        "2.0.3": [
+          "The artist picture that leads \"Because you listened\" from app 1.58.0 on matches the theme."
+        ],
         "2.0.2": [
           "Fixed the preview swatch in Settings showing the colours of whichever theme was applied instead of its own."
         ],
@@ -967,13 +970,13 @@
       "animated": true,
       "css": "themes/gw1/theme.css",
       "thumbnail": "themes/gw1/thumbnail.webp",
-      "updatedAt": "2026-07-27T23:42:49+02:00"
+      "updatedAt": "2026-12-31T13:22:03+01:00"
     },
     {
       "id": "gw1-elementalist",
       "name": "Prophecies — Elementalist",
       "author": "Psysonic",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Inspired by Guild Wars (2005). The Prophecies theme in the Elementalist's red: armour-violet surfaces, an engraved display face, and the profession's colour on the trim.",
       "mode": "dark",
       "tags": [
@@ -983,6 +986,9 @@
         "fantasy"
       ],
       "changelog": {
+        "1.0.1": [
+          "The artist picture that leads \"Because you listened\" from app 1.58.0 on matches the theme."
+        ],
         "1.0.0": [
           "Profession variant of Prophecies in the Elementalist's red.",
           "The accent is lightened from the profession's own colour so links and titles stay readable on a dark surface."
@@ -991,13 +997,13 @@
       "animated": true,
       "css": "themes/gw1-elementalist/theme.css",
       "thumbnail": "themes/gw1-elementalist/thumbnail.webp",
-      "updatedAt": "2026-07-27T23:57:29+02:00"
+      "updatedAt": "2026-12-31T13:22:03+01:00"
     },
     {
       "id": "gw1-mesmer",
       "name": "Prophecies — Mesmer",
       "author": "Psysonic",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "Inspired by Guild Wars (2005). The Prophecies theme in the Mesmer's purple: armour-violet surfaces, an engraved display face, and the profession's colour on the trim.",
       "mode": "dark",
       "tags": [
@@ -1007,6 +1013,9 @@
         "fantasy"
       ],
       "changelog": {
+        "1.0.2": [
+          "The artist picture that leads \"Because you listened\" from app 1.58.0 on matches the theme."
+        ],
         "1.0.1": [
           "Fixed the preview swatch in Settings showing the colours of whichever theme was applied instead of its own."
         ],
@@ -1018,13 +1027,13 @@
       "animated": true,
       "css": "themes/gw1-mesmer/theme.css",
       "thumbnail": "themes/gw1-mesmer/thumbnail.webp",
-      "updatedAt": "2026-07-27T23:42:49+02:00"
+      "updatedAt": "2026-12-31T13:22:03+01:00"
     },
     {
       "id": "gw1-monk",
       "name": "Prophecies — Monk",
       "author": "Psysonic",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Inspired by Guild Wars (2005). The Prophecies theme in the Monk's blue: armour-violet surfaces, an engraved display face, and the profession's colour on the trim.",
       "mode": "dark",
       "tags": [
@@ -1034,6 +1043,9 @@
         "fantasy"
       ],
       "changelog": {
+        "1.0.1": [
+          "The artist picture that leads \"Because you listened\" from app 1.58.0 on matches the theme."
+        ],
         "1.0.0": [
           "Profession variant of Prophecies in the Monk's blue.",
           "The accent is lightened from the profession's own colour so links and titles stay readable on a dark surface."
@@ -1042,13 +1054,13 @@
       "animated": true,
       "css": "themes/gw1-monk/theme.css",
       "thumbnail": "themes/gw1-monk/thumbnail.webp",
-      "updatedAt": "2026-07-27T23:47:40+02:00"
+      "updatedAt": "2026-12-31T13:22:03+01:00"
     },
     {
       "id": "gw1-necromancer",
       "name": "Prophecies — Necromancer",
       "author": "Psysonic",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Inspired by Guild Wars (2005). The Prophecies theme in the Necromancer's green: armour-violet surfaces, an engraved display face, and the profession's colour on the trim.",
       "mode": "dark",
       "tags": [
@@ -1058,6 +1070,9 @@
         "fantasy"
       ],
       "changelog": {
+        "1.0.1": [
+          "The artist picture that leads \"Because you listened\" from app 1.58.0 on matches the theme."
+        ],
         "1.0.0": [
           "Profession variant of Prophecies in the Necromancer's green."
         ]
@@ -1065,13 +1080,13 @@
       "animated": true,
       "css": "themes/gw1-necromancer/theme.css",
       "thumbnail": "themes/gw1-necromancer/thumbnail.webp",
-      "updatedAt": "2026-07-27T23:57:17+02:00"
+      "updatedAt": "2026-12-31T13:22:03+01:00"
     },
     {
       "id": "gw1-ranger",
       "name": "Prophecies — Ranger",
       "author": "Psysonic",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Inspired by Guild Wars (2005). The Prophecies theme in the Ranger's green: armour-violet surfaces, an engraved display face, and the profession's colour on the trim.",
       "mode": "dark",
       "tags": [
@@ -1081,6 +1096,9 @@
         "fantasy"
       ],
       "changelog": {
+        "1.0.1": [
+          "The artist picture that leads \"Because you listened\" from app 1.58.0 on matches the theme."
+        ],
         "1.0.0": [
           "Profession variant of Prophecies in the Ranger's green."
         ]
@@ -1088,13 +1106,13 @@
       "animated": true,
       "css": "themes/gw1-ranger/theme.css",
       "thumbnail": "themes/gw1-ranger/thumbnail.webp",
-      "updatedAt": "2026-07-27T23:57:08+02:00"
+      "updatedAt": "2026-12-31T13:22:03+01:00"
     },
     {
       "id": "gw1-warrior",
       "name": "Prophecies — Warrior",
       "author": "Psysonic",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Inspired by Guild Wars (2005). The Prophecies theme in the Warrior's yellow: armour-violet surfaces, an engraved display face, and the profession's colour on the trim.",
       "mode": "dark",
       "tags": [
@@ -1104,6 +1122,9 @@
         "fantasy"
       ],
       "changelog": {
+        "1.0.1": [
+          "The artist picture that leads \"Because you listened\" from app 1.58.0 on matches the theme."
+        ],
         "1.0.0": [
           "Profession variant of Prophecies in the Warrior's yellow."
         ]
@@ -1111,7 +1132,7 @@
       "animated": true,
       "css": "themes/gw1-warrior/theme.css",
       "thumbnail": "themes/gw1-warrior/thumbnail.webp",
-      "updatedAt": "2026-07-27T23:56:58+02:00"
+      "updatedAt": "2026-12-31T13:22:03+01:00"
     },
     {
       "id": "heisenberg",
@@ -1997,7 +2018,7 @@
       "id": "psyamp",
       "name": "PsyAmp",
       "author": "Psychotoxical",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "Inspired by the classic Winamp look: indigo panels, green pixel displays, silver transport keys and a spectrum analyzer on the Mainstage.",
       "mode": "dark",
       "tags": [
@@ -2008,6 +2029,11 @@
         "dark"
       ],
       "minAppVersion": "1.51.0",
+      "changelog": {
+        "1.0.4": [
+          "The artist picture that leads \"Because you listened\" from app 1.58.0 on matches the theme."
+        ]
+      },
       "animated": true,
       "assets": [
         {
@@ -2049,7 +2075,7 @@
       ],
       "css": "themes/psyamp/theme.css",
       "thumbnail": "themes/psyamp/thumbnail.webp",
-      "updatedAt": "2026-12-28T16:36:05+01:00"
+      "updatedAt": "2026-12-31T13:22:15+01:00"
     },
     {
       "id": "psychowave",
