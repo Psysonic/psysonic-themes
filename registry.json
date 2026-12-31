@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T12:22:43.075Z",
+  "generatedAt": "2026-12-31T14:14:25.693Z",
   "themes": [
     {
       "id": "aero-glass",
@@ -800,6 +800,143 @@
       "css": "themes/frutiger-aqua/theme.css",
       "thumbnail": "themes/frutiger-aqua/thumbnail.webp",
       "updatedAt": "2026-12-28T16:11:35Z"
+    },
+    {
+      "id": "golden-vale",
+      "name": "Golden Vale",
+      "author": "Psychotoxical",
+      "version": "1.0.0",
+      "description": "A painted valley in morning light. The sidebar is a page in a bound travel book, the queue a parchment scroll, set in carved wood, sage paper and old gold.",
+      "mode": "light",
+      "tags": [
+        "light",
+        "fantasy",
+        "parchment",
+        "textured"
+      ],
+      "minAppVersion": "1.51.0",
+      "changelog": {
+        "1.0.0": [
+          "Initial release"
+        ]
+      },
+      "assets": [
+        {
+          "path": "themes/golden-vale/assets/book-edge.webp",
+          "bytes": 4680
+        },
+        {
+          "path": "themes/golden-vale/assets/book-spine.webp",
+          "bytes": 5828
+        },
+        {
+          "path": "themes/golden-vale/assets/ledge.webp",
+          "bytes": 3002
+        },
+        {
+          "path": "themes/golden-vale/assets/parchment.webp",
+          "bytes": 12912
+        },
+        {
+          "path": "themes/golden-vale/assets/plate-card.webp",
+          "bytes": 12432
+        },
+        {
+          "path": "themes/golden-vale/assets/plate-field.webp",
+          "bytes": 4182
+        },
+        {
+          "path": "themes/golden-vale/assets/plate-green.webp",
+          "bytes": 8974
+        },
+        {
+          "path": "themes/golden-vale/assets/plate-paper.webp",
+          "bytes": 9506
+        },
+        {
+          "path": "themes/golden-vale/assets/plate-pill.webp",
+          "bytes": 4522
+        },
+        {
+          "path": "themes/golden-vale/assets/plate-square.webp",
+          "bytes": 10024
+        },
+        {
+          "path": "themes/golden-vale/assets/plate-wood.webp",
+          "bytes": 8962
+        },
+        {
+          "path": "themes/golden-vale/assets/sage.webp",
+          "bytes": 22198
+        },
+        {
+          "path": "themes/golden-vale/assets/scroll-rod.webp",
+          "bytes": 7758
+        },
+        {
+          "path": "themes/golden-vale/assets/serif-cyrillic.woff2",
+          "bytes": 35452
+        },
+        {
+          "path": "themes/golden-vale/assets/serif-latin-ext.woff2",
+          "bytes": 41456
+        },
+        {
+          "path": "themes/golden-vale/assets/serif-latin.woff2",
+          "bytes": 53996
+        },
+        {
+          "path": "themes/golden-vale/assets/stone.webp",
+          "bytes": 10788
+        },
+        {
+          "path": "themes/golden-vale/assets/title-latin.woff2",
+          "bytes": 16012
+        },
+        {
+          "path": "themes/golden-vale/assets/valley.webp",
+          "bytes": 166608
+        },
+        {
+          "path": "themes/golden-vale/assets/vine-corner-bl.webp",
+          "bytes": 9684
+        },
+        {
+          "path": "themes/golden-vale/assets/vine-corner-br.webp",
+          "bytes": 9798
+        },
+        {
+          "path": "themes/golden-vale/assets/vine-corner-r.webp",
+          "bytes": 9562
+        },
+        {
+          "path": "themes/golden-vale/assets/vine-corner.webp",
+          "bytes": 9614
+        },
+        {
+          "path": "themes/golden-vale/assets/vine-gold.webp",
+          "bytes": 19374
+        },
+        {
+          "path": "themes/golden-vale/assets/vine-ink.webp",
+          "bytes": 120736
+        },
+        {
+          "path": "themes/golden-vale/assets/vine-leaf.webp",
+          "bytes": 29866
+        },
+        {
+          "path": "themes/golden-vale/assets/vine-player.webp",
+          "bytes": 18448
+        },
+        {
+          "path": "themes/golden-vale/assets/wood.webp",
+          "bytes": 29814
+        }
+      ],
+      "css": "themes/golden-vale/theme.css",
+      "thumbnail": "themes/golden-vale/thumbnail.webp",
+      "updatedAt": "2026-12-31T15:14:01+01:00"
     },
     {
       "id": "graceful-ember",
