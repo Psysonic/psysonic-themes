@@ -264,7 +264,7 @@
   --button-hover: rgba(255, 255, 255, .1);
   --row-hover: rgba(255, 255, 255, .07);
   color: var(--text-primary);
-  background: url("assets/anthracite.webp") center / 520px auto repeat, var(--menu-bg);
+  background: #181a1c;
   border-color: var(--border-dropdown);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, .14), 0 8px 24px var(--shadow-dropdown);
 }
@@ -317,7 +317,7 @@
 /* Anthracite with a fine drafting grid behind every page */
 
 :root[data-theme="psylorean"] :is(body, .app-shell, .main-content) {
-  background: url("assets/anthracite.webp") left top / 560px auto repeat, var(--bg-app);
+  background: #181a1c;
 }
 
 :root[data-theme="psylorean"] :is(.app-shell-route-scroll, .content-body) {
@@ -865,6 +865,95 @@
 
 :root[data-theme="psylorean"] :is(.hero-bg-image, .hero-overlay) {
   display: none;
+}
+
+/* The three tubes follow the bass. The app's analyzer canvas lies behind a
+   cut-out of the window: 128 bands in 128 pixels, stretched until one bass band
+   is as wide as a tube, and turned so that it grows from the hub along the left
+   tube. The display's edge halves the angle between the left and the lower
+   tube and reflects one into the other; the slot's edge is the middle of the
+   machine and reflects both to the right. Every tube fills square to its axis.
+   The blur gives the light a soft end and dissolves the thin peak caps.
+   The light is always on behind the glass. The shadows, each twice as long as
+   the one before, darken the rest of the tube above a bar. While the app holds
+   the analyzer the canvas is empty, casts no shadow and the tubes stay lit. */
+:root[data-theme="psylorean"] .hero > .hero-spectrum {
+  display: block;
+  z-index: 0;
+  top: 51.4px;
+  right: 347.7px;
+  width: 218.4px;
+  height: 263.3px;
+  overflow: hidden;
+  transition: opacity .5s;
+}
+
+:root[data-theme="psylorean"] .hero > .hero-spectrum:has(canvas) {
+  background: #fff4de;
+  -webkit-box-reflect: right;
+}
+
+/* The hub keeps glowing through quiet passages. */
+:root[data-theme="psylorean"] .hero > .hero-spectrum:has(canvas)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 100% 119px, #fff4de 5px, rgba(255, 244, 222, .55) 13px, transparent 30px);
+}
+
+:root[data-theme="psylorean"] .hero-spectrum > .hero-spectrum-display {
+  inset: 89px auto auto 68.4px;
+  width: 150px;
+  height: 130px;
+  overflow: hidden;
+  transform: rotate(57.3deg);
+  transform-origin: 150px 30px;
+}
+
+:root[data-theme="psylorean"] .hero-spectrum > .hero-spectrum-display:has(canvas) {
+  -webkit-box-reflect: right;
+}
+
+:root[data-theme="psylorean"] .hero-spectrum-display > canvas.psy-viz-canvas {
+  position: absolute;
+  left: 130px;
+  top: -120px;
+  width: 128px;
+  height: 250px;
+  transform: rotate(-122.7deg) scaleX(20);
+  transform-origin: 20px 150px;
+  clip-path: inset(0 0 100px);
+  -webkit-mask-image: linear-gradient(90deg, transparent 17.6px, #000 18.4px 21.6px, transparent 22.4px);
+  mask-image: linear-gradient(90deg, transparent 17.6px, #000 18.4px 21.6px, transparent 22.4px);
+  filter: brightness(0) invert(.89) sepia(.35) drop-shadow(0 0 0 #fff4de) drop-shadow(0 -2px 0 #343639) drop-shadow(0 -4px 0 #343639) drop-shadow(0 -8px 0 #343639) drop-shadow(0 -16px 0 #343639) drop-shadow(0 -32px 0 #343639) drop-shadow(0 -64px 0 #343639) drop-shadow(0 -128px 0 #343639) blur(7px);
+}
+
+:root[data-theme="psylorean"] .hero:has(> .hero-spectrum canvas)::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  top: 51.4px;
+  right: 125.5px;
+  width: 455.6px;
+  height: 263.3px;
+  background: url("assets/machine-tubes.webp") center / 100% 100% no-repeat;
+  pointer-events: none;
+  transition: opacity .5s;
+}
+
+:root[data-theme="psylorean"] .hero > .hero-content {
+  z-index: 2;
+}
+
+:root[data-theme="psylorean"]:is([data-perf-disable-animations="true"], [data-app-hidden="true"]) .hero:has(> .hero-spectrum canvas) > .hero-spectrum,
+:root[data-theme="psylorean"]:is([data-perf-disable-animations="true"], [data-app-hidden="true"]) .hero:has(> .hero-spectrum canvas)::after {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-theme="psylorean"] .hero > .hero-spectrum {
+    display: none;
+  }
 }
 
 :root[data-theme="psylorean"] .hero-nav {
@@ -1972,7 +2061,7 @@
 :root[data-theme="psylorean"] .fsp:not(.fsp--band) .fsp-foot,
 :root[data-theme="psylorean"] .fsp--band :is(.fsp-stage, .fsp-foot),
 :root[data-theme="psylorean"] :is(.fsp2-bar, .fsp2-lyrics-panel, .fsp-lyrics-overlay, .fsq-panel) {
-  background: url("assets/anthracite.webp") left top / 560px auto repeat, #18191c;
+  background: #181a1c;
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
 }
