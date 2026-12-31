@@ -2,7 +2,7 @@
   "id": "psyamp",
   "name": "PsyAmp",
   "author": "Psychotoxical",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Inspired by the classic Winamp look: indigo panels, green pixel displays, silver transport keys and a spectrum analyzer on the Mainstage.",
   "mode": "dark",
   "tags": [
@@ -12,5 +12,10 @@
     "indigo",
     "dark"
   ],
-  "minAppVersion": "1.51.0"
+  "minAppVersion": "1.51.0",
+  "changelog": {
+    "1.0.4": [
+      "The artist picture that leads \"Because you listened\" from app 1.58.0 on matches the theme."
+    ]
+  }
 }

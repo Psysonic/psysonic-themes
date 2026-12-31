@@ -60,6 +60,10 @@
 [data-theme='psyamp'] .because-card-similar {color:#ffd86d}
 [data-theme='psyamp'] .because-card-artist {color:#a1e398}
 [data-theme='psyamp'] .because-card-pill {color:#c1c4d2;border-radius:0}
+/* Artist picture that leads the "Because you listened" row (app 1.58.0 and newer). */
+[data-theme='psyamp'] .because-lead {border:3px ridge #70708a;border-radius:0;background:var(--pa-face);box-shadow:none}
+[data-theme='psyamp'] .because-lead:hover {border-color:#eed28b}
+[data-theme='psyamp'] .because-lead-label {inset:auto 8px 8px;padding:11px 12px 6px;background:var(--pa-screen);box-shadow:var(--pa-in);font-family:var(--pa-led);font-size:18px;font-weight:400;color:#34ff24;text-shadow:0 0 4px #23ff232e}
 
 [data-theme='psyamp'] .hero {
  container:amp-deck / inline-size;
