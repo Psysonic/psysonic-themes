@@ -1,0 +1,1605 @@
+/*
+ * Golden Vale
+ * Source Serif 4, Copyright 2014-2021 Adobe, with Reserved Font Name
+ * "Source". Licensed under the SIL Open Font License, Version 1.1.
+ * Font files retain the license and copyright metadata.
+ */
+
+@font-face {
+  font-family: "Vale Serif";
+  src: url("assets/serif-cyrillic.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  unicode-range: U+20, U+A0, U+301, U+400-45F, U+490-491,
+    U+4B0-4B1, U+2116;
+}
+
+@font-face {
+  font-family: "Vale Serif";
+  src: url("assets/serif-latin-ext.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  unicode-range: U+20, U+A0, U+100-12B, U+12E-130, U+134-151,
+    U+154-165, U+168-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0,
+    U+1CD-1DC, U+1E6-1E7, U+1F8-1F9, U+218-21B, U+237, U+251,
+    U+259, U+261, U+2B0, U+2B2-2B3, U+2B7-2B8, U+2BC,
+    U+2BE-2BF, U+2C7-2CC, U+2DD, U+2E1-2E3, U+300-301,
+    U+303-304, U+306-30C, U+31B, U+323, U+326-329, U+32E,
+    U+331, U+1D43, U+1D47-1D49, U+1D4D, U+1D4F-1D50, U+1D52,
+    U+1D56-1D58, U+1D5B, U+1D9C, U+1DA0, U+1DBB, U+1E0C-1E0F,
+    U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E36-1E3B,
+    U+1E3E-1E3F, U+1E42-1E49, U+1E5A-1E63, U+1E6C-1E6F,
+    U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E,
+    U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6-20A7, U+20A9,
+    U+20AB, U+20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA,
+    U+20BD, U+20BF, U+2113;
+}
+
+@font-face {
+  font-family: "Vale Serif";
+  src: url("assets/serif-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  unicode-range: U+20-7E, U+A0-FF, U+131, U+152-153, U+1D5-1D8,
+    U+1DB-1DC, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304,
+    U+308-309, U+323, U+329, U+1EA0-1EA1, U+1EA4-1EAD,
+    U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9,
+    U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A,
+    U+201C-201E, U+2022, U+2026, U+202F, U+2032-2033,
+    U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215;
+}
+
+/*
+ * Della Respira, Copyright (c) 2011-2012 Nathan Willis, with Reserved Font
+ * Name "Della Respira". Licensed under the SIL Open Font License, Version 1.1.
+ */
+@font-face {
+  font-family: "Della Respira";
+  src: url("assets/title-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+/* Palette. Dark ink on parchment and sage; wood, painting and fullscreen
+ * switch the same tokens to cream further down. */
+
+:root[data-theme="golden-vale"] {
+  color-scheme: light;
+
+  --accent: #2f5a34;
+  --accent-dim: rgba(47, 90, 52, .16);
+  --accent-glow: rgba(47, 90, 52, .28);
+  --accent-2: #7a5a1e;
+
+  --bg-app: #b7af84;
+  --bg-sidebar: #ebd3ad;
+  --bg-card: #ebd0a4;
+  --bg-hover: #e2cda2;
+  --bg-elevated: #f3e5c8;
+  --bg-player: #3a2317;
+  --bg-deep: #17120c;
+  --bg-glass: rgba(240, 225, 194, .97);
+
+  --border: #a5865a;
+  --border-subtle: #c7ae80;
+  --glass-bg: rgba(238, 216, 178, .86);
+  --glass-border: #c0a272;
+
+  --text-primary: #2a1a0f;
+  --text-secondary: #452f1d;
+  --text-muted: #58432d;
+  --text-on-accent: #fbf0d9;
+
+  --danger: #94281b;
+  --positive: #2c5f2f;
+  --warning: #7a4a08;
+  --highlight: #6d4a10;
+
+  --select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1L6 6L11 1' fill='none' stroke='%23452F1D' stroke-width='1.6'/%3E%3C/svg%3E");
+
+  --volume-accent: #5f8a45;
+  --waveform-played: #f1d493;
+  --waveform-unplayed: #c79a62;
+  --waveform-buffered: #d2ab78;
+  --player-title: #fbf0d9;
+  --player-artist: #e4d2ae;
+
+  --sidebar-item-hover: rgba(122, 90, 45, .17);
+  --sidebar-item-active-bg: #2b4d2d;
+  --sidebar-item-active-text: #fbf0d9;
+  --sidebar-text: #2a1a0f;
+  --sidebar-trigger-bg: #efdfbe;
+  --sidebar-border: #5a3a22;
+
+  --player-control: #f3e4c4;
+  --player-control-hover: #fffaf0;
+  --player-control-hover-bg: rgba(255, 236, 196, .13);
+  --player-time-toggle-hover: rgba(255, 236, 196, .13);
+  --player-time-toggle-active: rgba(255, 236, 196, .2);
+  --player-border: #6d4729;
+
+  --row-hover: rgba(122, 90, 45, .15);
+  --row-playing-bg: rgba(47, 90, 52, .17);
+  --row-playing-text: #22492a;
+  --row-divider: rgba(94, 66, 34, .24);
+  --row-text: #2a1a0f;
+  --row-text-secondary: #452f1d;
+  --row-text-muted: #503b26;
+  --col-header-text: #452f1d;
+  --col-resize-active: #2f5a34;
+
+  --card-hover-border: #8a6a34;
+  --card-title: #2a1a0f;
+  --card-subtitle: #452f1d;
+  --card-placeholder-bg: #dcc698;
+
+  --menu-bg: #f0e0bf;
+  --menu-item-hover: rgba(122, 90, 45, .18);
+  --menu-item-active-text: #22492a;
+  --menu-divider: #bfa06c;
+  --border-dropdown: #8a673b;
+  --shadow-dropdown: rgba(38, 22, 8, .5);
+  --modal-bg: #f0e0bf;
+  --modal-scrim: rgba(28, 18, 9, .66);
+
+  --input-bg: #f6ead0;
+  --input-border: #94744a;
+  --input-focus-border: #2f5a34;
+  --button-hover: rgba(122, 90, 45, .17);
+  --slider-track: #a98f66;
+  --slider-thumb: #f3e4c4;
+  --slider-thumb-hover: #fffaf0;
+  --scrollbar-thumb: #94744a;
+  --scrollbar-thumb-hover: #6d4f2a;
+  --scrollbar-track: rgba(94, 66, 34, .16);
+  --rail-shadow-room: 10px;
+  --player-height: 104px;
+
+  --gv-ink: #2a1a0f;
+  --gv-cream: #fbf0d9;
+  --gv-leaf: #22492a;
+  --gv-gold: #c99d4e;
+  --gv-brass: #8a673b;
+
+  --gv-wood: url("assets/wood.webp");
+  --gv-paper: url("assets/parchment.webp");
+  --gv-sage: url("assets/sage.webp");
+  --gv-valley: url("assets/valley.webp");
+  --gv-stone: url("assets/stone.webp");
+  --gv-ledge: url("assets/ledge.webp");
+  --gv-shade: linear-gradient(90deg, rgba(14, 16, 10, .74), rgba(14, 16, 10, .5) 42%, rgba(14, 16, 10, .12) 76%);
+  --gv-drop: 0 1px 2px rgba(52, 32, 12, .45), 0 3px 7px rgba(52, 32, 12, .3);
+  --gv-setting: 0 0 0 1px #3a2411, 0 0 0 3px #b98f4b, 0 0 0 4px #3a2411, 0 6px 16px rgba(20, 12, 4, .55);
+}
+
+/* Everything that sits on wood or on the painting reads in cream. */
+
+:root[data-theme="golden-vale"] :is(.content-header, .sidebar-brand, .player-bar, .titlebar, .hero,
+    .album-detail-header, .tracks-hero, .np-dash-hero, .mini-player-shell,
+    .fs-player, .fsp, .fsp2-player) {
+  --accent: #d6b069;
+  --accent-dim: rgba(214, 176, 105, .18);
+  --accent-2: #a9bd6a;
+  --text-primary: #fbf0d9;
+  --text-secondary: #ecdcba;
+  --text-muted: #d6c39c;
+  --border: #7d5a35;
+  --border-subtle: #6b4b2c;
+  --bg-hover: rgba(255, 236, 196, .13);
+  --button-hover: rgba(255, 236, 196, .13);
+  --bg-card: #3a2417;
+  --highlight: #e8c47f;
+  --positive: #b6d184;
+  --danger: #ffab94;
+  --warning: #f2c67c;
+  --row-text: #fbf0d9;
+  --row-text-secondary: #ecdcba;
+  --row-text-muted: #d6c39c;
+  --row-hover: rgba(255, 236, 196, .1);
+  --row-playing-bg: rgba(214, 176, 105, .18);
+  --row-playing-text: #e8c47f;
+  --row-divider: rgba(255, 236, 196, .14);
+  color: var(--text-primary);
+}
+
+/* Menus that open out of a wooden bar are parchment again. */
+
+:root[data-theme="golden-vale"] :is(.live-search-dropdown, .context-menu, .context-submenu, .queue-menu,
+    .player-overflow-menu, .nav-library-dropdown-panel, .genre-menu,
+    .tracklist-col-picker-menu, .player-playback-rate-popover,
+    .player-scrobble-popover, .crossfade-popover, [role="dialog"],
+    .ui-modal) {
+  --accent: #2f5a34;
+  --accent-dim: rgba(47, 90, 52, .16);
+  --accent-2: #7a5a1e;
+  --text-primary: #2a1a0f;
+  --text-secondary: #452f1d;
+  --text-muted: #58432d;
+  --border: #a5865a;
+  --border-subtle: #c7ae80;
+  --bg-hover: rgba(122, 90, 45, .18);
+  --button-hover: rgba(122, 90, 45, .17);
+  --bg-card: #ebd0a4;
+  --highlight: #6d4a10;
+  --positive: #2c5f2f;
+  --danger: #94281b;
+  --warning: #7a4a08;
+  --row-text: #2a1a0f;
+  --row-text-secondary: #452f1d;
+  --row-text-muted: #503b26;
+  --row-hover: rgba(122, 90, 45, .15);
+  color: var(--text-primary);
+  background: var(--gv-paper) center / 520px auto repeat, var(--menu-bg);
+  border-color: var(--border-dropdown);
+  box-shadow: inset 0 0 0 1px rgba(255, 248, 226, .6), 0 6px 21px var(--shadow-dropdown);
+}
+
+/* Lettering */
+
+:root[data-theme="golden-vale"]:not([data-font="opendyslexic"]) {
+  --font-display: "Della Respira", "Vale Serif", "Inter Variable", sans-serif;
+  --font-sans: "Vale Serif", "Inter Variable", system-ui, sans-serif;
+  --font-body: var(--font-sans);
+  --font-ui: var(--font-sans);
+  --font-mono: "Vale Serif", "JetBrains Mono Variable", monospace;
+  font-family: var(--font-sans);
+}
+
+:root[data-theme="golden-vale"]:not([data-font="opendyslexic"]) :is(body, button, input, textarea, select, option) {
+  font-family: var(--font-sans);
+}
+
+/* The display face has a single weight; a synthesised bold would smear it. */
+:root[data-theme="golden-vale"]:not([data-font="opendyslexic"]) :is(h1, h2, h3, .page-title,
+    .section-title, .section-title-link, .hero-title, .album-detail-title,
+    .artist-name, .queue-header, .np-dash-hero-title, .np-card-title,
+    .fs-track-title, .fsp-title, .fsp2-pill-title, .mini-player__title,
+    .because-lead-label) {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-synthesis: none;
+  letter-spacing: .005em;
+}
+
+:root[data-theme="golden-vale"]:not([data-font="opendyslexic"]) :is(.section-title, .page-title, h1, h2, h3) :is(a, button, span) {
+  font-weight: inherit;
+  letter-spacing: inherit;
+}
+
+:root[data-theme="golden-vale"]:not([data-font="opendyslexic"]) :is(.section-title, .section-title-link) {
+  font-size: 30px;
+}
+
+:root[data-theme="golden-vale"] :is(.section-title, .section-title-link, .page-title) {
+  color: var(--text-primary);
+}
+
+:root[data-theme="golden-vale"] .section-title-link:hover {
+  color: var(--gv-leaf);
+}
+
+:root[data-theme="golden-vale"] :is(.player-time, .track-duration, .queue-item-duration, .fsp-time,
+    .fsp2-time, .mini-player__progress-time) {
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+:root[data-theme="golden-vale"] :focus-visible {
+  outline-color: #b07a1f;
+  outline-offset: 3px;
+}
+
+/* Sage paper behind every page */
+
+:root[data-theme="golden-vale"] :is(body, .app-shell, .main-content, .app-shell-route-scroll, .content-body) {
+  background: var(--gv-sage) left top / 760px auto repeat, var(--bg-app);
+}
+
+:root[data-theme="golden-vale"] .main-content {
+  box-shadow: inset 7px 0 9px -6px rgba(38, 24, 8, .6), inset -7px 0 9px -6px rgba(38, 24, 8, .6);
+}
+
+/* Carved ledge between the painting and the page */
+
+:root[data-theme="golden-vale"] .hero + .content-body {
+  background:
+    url("assets/vine-corner.webp") 2px 8px / 84px auto no-repeat,
+    url("assets/vine-corner-r.webp") right 2px top 8px / 84px auto no-repeat,
+    radial-gradient(circle at 100% 100%, transparent 25px, #3a2317 26px) left 21px / 26px 26px no-repeat,
+    radial-gradient(circle at 0 100%, transparent 25px, #3a2317 26px) right 21px / 26px 26px no-repeat,
+    var(--gv-ledge) left top / 480px 22px repeat-x,
+    linear-gradient(rgba(38, 24, 8, .42), transparent) left 22px / 100% 12px no-repeat,
+    var(--gv-sage) left top / 760px auto repeat,
+    var(--bg-app);
+  padding-top: 46px;
+}
+
+/* Wooden bars */
+
+:root[data-theme="golden-vale"] :is(.content-header, .sidebar-brand, .titlebar) {
+  background:
+    linear-gradient(rgba(255, 214, 150, .16), transparent 5px) top / 100% 5px no-repeat,
+    linear-gradient(transparent, rgba(16, 8, 2, .55)) bottom / 100% 7px no-repeat,
+    var(--gv-wood) left top / 620px auto repeat,
+    var(--bg-player);
+  border-color: #1f120a;
+}
+
+:root[data-theme="golden-vale"] .content-header {
+  box-shadow: 0 2px 6px rgba(24, 14, 5, .5);
+}
+
+@media (min-width: 1540px) {
+  :root[data-theme="golden-vale"] .content-header {
+    background:
+      url("assets/vine-gold.webp") 58% center / auto 44px no-repeat,
+      linear-gradient(rgba(255, 214, 150, .16), transparent 5px) top / 100% 5px no-repeat,
+      linear-gradient(transparent, rgba(16, 8, 2, .55)) bottom / 100% 7px no-repeat,
+      var(--gv-wood) left top / 620px auto repeat,
+      var(--bg-player);
+  }
+}
+
+:root[data-theme="golden-vale"] .titlebar-controls[data-btnstyle="flat"] .titlebar-btn {
+  color: var(--gv-cream);
+}
+
+:root[data-theme="golden-vale"] .history-nav-btn {
+  color: var(--gv-cream);
+}
+
+/* The logo keeps its shape and takes old gold into leaf green. */
+:root[data-theme="golden-vale"] .sidebar-brand {
+  --logo-color-start: #ecca85;
+  --logo-color-end: #a3b361;
+  --accent: #ecca85;
+  --accent-2: #a3b361;
+}
+
+:root[data-theme="golden-vale"]:not([data-sidebar-collapsed="true"]) .sidebar-brand {
+  background:
+    url("assets/vine-gold.webp") right 8px center / 62px auto no-repeat,
+    linear-gradient(rgba(255, 214, 150, .16), transparent 5px) top / 100% 5px no-repeat,
+    linear-gradient(transparent, rgba(16, 8, 2, .55)) bottom / 100% 7px no-repeat,
+    var(--gv-wood) left top / 620px auto repeat,
+    var(--bg-player);
+}
+
+:root[data-theme="golden-vale"] .sidebar-brand-mark {
+  color: #dcb96f;
+}
+
+/* Sidebar: a page in a bound travel book */
+
+:root[data-theme="golden-vale"] .sidebar {
+  background:
+    url("assets/book-spine.webp") left top / 26px auto repeat-y,
+    url("assets/book-edge.webp") right top / 20px auto repeat-y,
+    linear-gradient(90deg, transparent 20px, rgba(70, 42, 14, .4) 24px, transparent 44px),
+    var(--gv-paper) left top / 620px auto repeat,
+    var(--bg-sidebar);
+  border-right: 6px solid #3a2317;
+  border-image: var(--gv-wood) 40 / 0 6px 0 0 / 0 stretch;
+}
+
+:root[data-theme="golden-vale"]:not([data-sidebar-collapsed="true"]) .sidebar-nav-scroll .overlay-scroll__viewport.sidebar-nav-viewport {
+  padding: 4px 18px 92px 30px;
+  /* Local attachment: the leaves grow at the end of the list, never across it. */
+  background: url("assets/vine-leaf.webp") right 12px bottom 4px / min(164px, 76%) auto no-repeat local;
+}
+
+:root[data-theme="golden-vale"][data-sidebar-collapsed="true"] .sidebar {
+  background:
+    url("assets/book-spine.webp") left top / 12px auto repeat-y,
+    var(--gv-paper) left top / 620px auto repeat,
+    var(--bg-sidebar);
+}
+
+:root[data-theme="golden-vale"] .nav-link {
+  color: var(--sidebar-text);
+  font-size: 15px;
+  font-weight: 560;
+  letter-spacing: .01em;
+  padding-block: 9.5px;
+  border-radius: 7px;
+}
+
+:root[data-theme="golden-vale"] .nav-link {
+  padding-inline: 10px;
+}
+
+@media (max-width: 1440px) {
+  :root[data-theme="golden-vale"] .nav-link {
+    font-size: 13.5px;
+    gap: 8px;
+  }
+
+  :root[data-theme="golden-vale"]:not([data-sidebar-collapsed="true"]) .sidebar-nav-scroll .overlay-scroll__viewport.sidebar-nav-viewport {
+    padding-inline: 27px 13px;
+  }
+}
+
+:root[data-theme="golden-vale"] .nav-link svg {
+  width: 20px;
+  height: 20px;
+  opacity: 1;
+}
+
+:root[data-theme="golden-vale"] .nav-link.active:is(*, :hover) {
+  color: var(--gv-cream);
+}
+
+:root[data-theme="golden-vale"] .nav-link.active svg {
+  color: var(--gv-cream);
+}
+
+:root[data-theme="golden-vale"] .nav-link.active::before {
+  background: transparent;
+  box-shadow: none;
+}
+
+:root[data-theme="golden-vale"] .nav-link-nowplaying:not(.active):is(*, :hover),
+:root[data-theme="golden-vale"] .nav-link-nowplaying:not(.active) svg {
+  color: var(--gv-leaf);
+  font-weight: 700;
+}
+
+:root[data-theme="golden-vale"] .nav-section-label {
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 560;
+  letter-spacing: .13em;
+}
+
+:root[data-theme="golden-vale"] .whats-new-banner:not(.whats-new-banner--collapsed) {
+  padding: 11px 14px;
+  font-size: 14px;
+  gap: 11px;
+}
+
+:root[data-theme="golden-vale"] .whats-new-banner__icon {
+  width: 20px;
+  height: 20px;
+  color: var(--gv-ink);
+}
+
+:root[data-theme="golden-vale"] .whats-new-banner__version {
+  white-space: nowrap;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+:root[data-theme="golden-vale"] .whats-new-banner__dismiss {
+  color: var(--gv-ink);
+}
+
+:root[data-theme="golden-vale"] :is(.collapse-btn, .resizer-queue-handle):is(*, :hover) {
+  color: var(--gv-cream);
+  background: radial-gradient(circle at 38% 30%, #e3c07a, #a87a37 48%, #54361a);
+  border-color: #2f1c0d;
+  box-shadow: 0 1px 4px rgba(20, 12, 4, .6);
+}
+
+:root[data-theme="golden-vale"] :is(.resizer, .resizer-queue) {
+  background-color: transparent;
+}
+
+:root[data-theme="golden-vale"] .resizer:active {
+  background-color: rgba(201, 157, 78, .45);
+}
+
+/* Nine-slice plates */
+
+:root[data-theme="golden-vale"] :is(.btn-surface, .btn-secondary, .album-icon-btn, .hero-nav-arrow,
+    .artist-ext-link, .album-row-nav .nav-btn, .song-row-nav .nav-btn,
+    .queue-round-btn, .queue-action-btn, .queue-toggle-btn, .mp-filter-btn,
+    .album-detail-back, .btn-primary, .hero-play-btn, .album-icon-btn--play,
+    .hero-meta .badge, .album-detail-badge, .album-detail-genre-pill,
+    .song-card, .album-card, .artist-card, .whats-new-banner,
+    .nav-link.active, .live-search-field-cluster, .queue-current-track,
+    .song-card-album-badge, .resume-card,
+    .np-chip, .np-dash-toolbar-btn, .np-artist-tab, .settings-tab.active,
+    .fs-close, .fsp-close, .fsp2-pill, .player-album-art-placeholder,
+    .stats-card, .help-list):is(*, :hover:not(:disabled), :active:not(:disabled)) {
+  background: none;
+  border-width: 1px;
+  border-style: solid;
+  border-color: transparent;
+  border-radius: 9px;
+  box-shadow: var(--gv-drop);
+  text-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+:root[data-theme="golden-vale"] :is(.btn-surface, .btn-secondary, .album-icon-btn, .artist-ext-link,
+    .album-row-nav .nav-btn, .song-row-nav .nav-btn, .queue-action-btn,
+    .queue-toggle-btn, .queue-round-btn, .mp-filter-btn, .album-detail-back,
+    .np-chip, .np-dash-toolbar-btn, .np-artist-tab):is(*, :hover:not(:disabled)) {
+  border-image: url("assets/plate-paper.webp") 44 fill / 10px / 0 stretch;
+  color: var(--gv-ink);
+}
+
+:root[data-theme="golden-vale"] :is(.whats-new-banner, .queue-current-track) {
+  border-image: url("assets/plate-paper.webp") 44 fill / 12px / 0 stretch;
+}
+
+/* On wood and on the painting the same controls are carved from dark wood. */
+:root[data-theme="golden-vale"] :is(.content-header, .hero, .album-detail-header, .tracks-hero, .np-dash-hero, .player-bar)
+  :is(.btn-surface, .btn-secondary, .album-icon-btn, .artist-ext-link, .album-detail-back,
+    .np-chip, .np-dash-toolbar-btn, .np-artist-tab):not(.album-icon-btn--play):is(*, :hover:not(:disabled)),
+:root[data-theme="golden-vale"] :is(.fs-close, .fsp-close, .fsp2-pill, .player-album-art-placeholder):is(*, :hover:not(:disabled)) {
+  border-image: url("assets/plate-wood.webp") 44 fill / 10px / 0 stretch;
+  color: var(--gv-cream);
+}
+
+:root[data-theme="golden-vale"] .hero-nav .hero-nav-arrow:is(*, :hover:not(:disabled)) {
+  border-image: url("assets/plate-field.webp") 24 fill / 9px / 0 stretch;
+  color: var(--gv-cream);
+}
+
+:root[data-theme="golden-vale"] :is(.btn-primary, .hero-play-btn, .album-icon-btn--play, .nav-link.active,
+    .settings-tab.active, .np-artist-tab.is-active, .content-header .orbit-start-trigger.btn.btn):is(*, :hover:not(:disabled)) {
+  border-image: url("assets/plate-green.webp") 44 fill / 11px / 0 stretch;
+  color: var(--gv-cream);
+}
+
+:root[data-theme="golden-vale"] :is(.btn-primary, .hero-play-btn) {
+  font-weight: 650;
+}
+
+:root[data-theme="golden-vale"] .live-search-field-cluster {
+  border-image: url("assets/plate-field.webp") 24 fill / 9px / 0 stretch;
+}
+
+:root[data-theme="golden-vale"] :is(.song-card, .album-card, .artist-card, .resume-card, .stats-card, .help-list) {
+  border-image: url("assets/plate-card.webp") 56 fill / 16px / 0 stretch;
+  border-radius: 11px;
+}
+
+:root[data-theme="golden-vale"] :is(.song-card-album-badge, .hero-meta .badge, .album-detail-badge, .album-detail-genre-pill) {
+  border-image: url("assets/plate-pill.webp") 54 fill / 50% 13px / 0 stretch;
+  border-radius: 999px;
+  color: var(--gv-ink);
+  font-weight: 650;
+}
+
+:root[data-theme="golden-vale"] .song-card-album-badge {
+  padding: 4px 11px;
+  font-size: 11.5px;
+}
+
+:root[data-theme="golden-vale"] :is(.hero-meta .badge, .album-detail-badge, .album-detail-genre-pill) {
+  padding: 2px 10px;
+  font-size: 12.5px;
+}
+
+:root[data-theme="golden-vale"] :is(.btn-surface, .btn-secondary, .btn-primary, .hero-play-btn,
+    .album-icon-btn, .hero-nav-arrow, .artist-ext-link, .song-card-album-badge,
+    .nav-btn, .queue-round-btn, .queue-action-btn, .queue-toggle-btn,
+    .mp-filter-btn, .album-detail-back, .np-chip, .np-dash-toolbar-btn,
+    .np-artist-tab):hover:not(:disabled) {
+  filter: brightness(1.07) saturate(1.08);
+}
+
+:root[data-theme="golden-vale"] .artist-ext-link[style*="opacity"] {
+  opacity: 1 !important;
+}
+
+:root[data-theme="golden-vale"] .artist-ext-link {
+  font-size: 13.5px;
+}
+
+:root[data-theme="golden-vale"] .btn-sort-active.btn-sort-active.btn-sort-active.btn-sort-active:is(*, :hover:not(:disabled)) {
+  border-image: url("assets/plate-green.webp") 44 fill / 11px / 0 stretch;
+  background: none;
+  color: #fbf0d9 !important;
+}
+
+:root[data-theme="golden-vale"] .btn-sort-active svg {
+  color: #fbf0d9;
+}
+
+/* Cards */
+
+:root[data-theme="golden-vale"] .song-card-info {
+  padding: 6px 6px 10px;
+}
+
+:root[data-theme="golden-vale"] :is(.song-card-title, .song-card-artist) {
+  font-size: 13px;
+}
+
+:root[data-theme="golden-vale"] :is(.song-card-title, .album-card-title, .artist-card-name) {
+  color: var(--card-title);
+  font-weight: 680;
+}
+
+:root[data-theme="golden-vale"] :is(.song-card-artist, .album-card-artist, .artist-card-meta) {
+  color: var(--card-subtitle);
+}
+
+:root[data-theme="golden-vale"] .song-card-cover {
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px rgba(94, 62, 26, .5), 0 1px 4px rgba(52, 32, 12, .45);
+}
+
+:root[data-theme="golden-vale"] .song-card-cover img {
+  border-radius: 50%;
+}
+
+/* The cover reaches the very edge, so no bevel may peek out above it. */
+:root[data-theme="golden-vale"] .album-card.album-card.album-card.album-card.album-card {
+  border-width: 0;
+}
+
+:root[data-theme="golden-vale"] :is(.song-card, .album-card, .artist-card, .resume-card):hover {
+  box-shadow: 0 0 0 1px #a07a3c, 0 4px 10px rgba(52, 32, 12, .42);
+}
+
+:root[data-theme="golden-vale"] :is(.album-card--now-playing, .artist-card--now-playing) :is(.album-card-cover, .artist-card-avatar) {
+  outline: 0;
+}
+
+/* Drawn on the inside: the page's scroll area cuts off anything above the
+ * first row. */
+:root[data-theme="golden-vale"] :is(.album-card--now-playing, .artist-card--now-playing):not(:focus-visible)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  border-radius: inherit;
+  pointer-events: none;
+  box-shadow: inset 0 0 0 1px #24401f, inset 0 0 0 3px #c99d4e, inset 0 0 0 4px #3f2a10;
+}
+
+:root[data-theme="golden-vale"] .album-card--now-playing .album-card-title {
+  color: var(--gv-leaf);
+}
+
+:root[data-theme="golden-vale"]:not([data-square-corners]) .because-lead {
+  border-radius: 9px;
+}
+
+:root[data-theme="golden-vale"] .because-lead {
+  box-shadow: 0 0 0 1px #6d4a22, var(--gv-drop);
+}
+
+:root[data-theme="golden-vale"] .because-lead:hover:not(:focus-visible)::after {
+  box-shadow: inset 0 0 0 2px #c99d4e;
+}
+
+/* The row's cards before app 1.58.0 */
+:root[data-theme="golden-vale"] .because-card:is(*, :hover) {
+  border: 1px solid transparent;
+  border-radius: 12px;
+  border-image: url("assets/plate-card.webp") 56 fill / 16px / 0 stretch;
+  background: none;
+  box-shadow: var(--gv-drop);
+}
+
+:root[data-theme="golden-vale"] .because-card-bg {
+  opacity: .08;
+}
+
+:root[data-theme="golden-vale"] .because-card :is(.because-card-title, .because-card-artist, .because-card-similar) {
+  color: var(--gv-ink);
+}
+
+:root[data-theme="golden-vale"] .because-card-pill {
+  background: none;
+  color: var(--gv-ink);
+  border: 0 solid transparent;
+  border-image: url("assets/plate-pill.webp") 54 fill / 50% 11px / 0 stretch;
+  padding: 4px 10px;
+}
+
+/* Square corners setting: the same parchment with straight edges */
+
+:root[data-theme="golden-vale"][data-square-corners] :is(.album-card, .artist-card, .song-card, .resume-card, .because-card):is(*, :hover, :not(#gv)) {
+  border-image: url("assets/plate-square.webp") 56 fill / 16px / 0 stretch;
+}
+
+/* Featured album */
+
+:root[data-theme="golden-vale"] :is(.hero, .hero-placeholder) {
+  background:
+    linear-gradient(0deg, rgba(12, 12, 6, .5), transparent 34%),
+    linear-gradient(90deg, rgba(10, 13, 9, .42), rgba(10, 13, 9, .24) 38%, transparent 60%),
+    var(--gv-valley) clamp(0%, calc((100vw - 1180px) / 9), 62%) 50% / cover no-repeat,
+    #22261c;
+  box-shadow: inset 0 5px 9px -4px rgba(14, 8, 2, .8);
+}
+
+:root[data-theme="golden-vale"] .hero {
+  container-name: featured;
+  container-type: inline-size;
+}
+
+:root[data-theme="golden-vale"] :is(.hero-bg-image, .hero-overlay, .album-detail-header .album-detail-bg, .album-detail-header .album-detail-overlay) {
+  display: none;
+}
+
+:root[data-theme="golden-vale"] .hero-nav {
+  background: transparent !important;
+  border: 0;
+  box-shadow: none;
+  pointer-events: none;
+  padding-inline: 9px;
+}
+
+:root[data-theme="golden-vale"] .hero-nav .hero-nav-arrow {
+  pointer-events: auto;
+  width: 36px;
+  height: 40px;
+}
+
+:root[data-theme="golden-vale"] .hero-content {
+  padding: 32px 54px 40px;
+  gap: 30px;
+  min-width: 0;
+}
+
+:root[data-theme="golden-vale"] .hero-cover {
+  border-radius: 9px;
+  border-color: rgba(255, 236, 196, .25);
+  box-shadow: 0 2px 3px rgba(10, 8, 3, .6), 0 8px 18px rgba(10, 8, 3, .5);
+}
+
+:root[data-theme="golden-vale"] .hero-text {
+  min-width: 0;
+  max-width: min(550px, 100%);
+}
+
+:root[data-theme="golden-vale"] :is(.hero-title, .hero-artist, .hero-eyebrow) {
+  color: var(--gv-cream);
+  text-shadow: 0 1px 2px #0c0d07, 0 2px 9px rgba(12, 13, 7, .85);
+}
+
+:root[data-theme="golden-vale"] .hero-title {
+  line-height: 1.13;
+  overflow-wrap: anywhere;
+}
+
+:root[data-theme="golden-vale"]:not([data-font="opendyslexic"]) .hero-title {
+  font-size: clamp(30px, 2.45vw, 52px);
+}
+
+:root[data-theme="golden-vale"] .hero-eyebrow {
+  font-size: 13px;
+  font-weight: 560;
+  letter-spacing: .1em;
+}
+
+:root[data-theme="golden-vale"] .hero-artist {
+  font-weight: 550;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+:root[data-theme="golden-vale"] .hero-meta {
+  flex-wrap: wrap;
+  gap: 4px 7px;
+}
+
+:root[data-theme="golden-vale"] .hero-text :is(.hero-play-btn, .btn) {
+  font-size: 16px;
+}
+
+:root[data-theme="golden-vale"] .hero-dots {
+  bottom: 14px;
+  pointer-events: none;
+}
+
+:root[data-theme="golden-vale"] .hero-dot {
+  background: #e4d2ae;
+  box-shadow: 0 0 0 1px rgba(20, 14, 5, .7);
+}
+
+:root[data-theme="golden-vale"] .hero-dot-active {
+  background: #fffaf0;
+}
+
+@container featured (max-width: 850px) {
+  :root[data-theme="golden-vale"] .hero-content {
+    gap: 20px;
+    padding-inline: 48px;
+    background: linear-gradient(90deg, rgba(10, 12, 7, .2), rgba(10, 12, 7, .4) 60%, rgba(10, 12, 7, .1));
+  }
+
+  :root[data-theme="golden-vale"] .hero-cover {
+    width: clamp(136px, 23cqi, 196px);
+    height: clamp(136px, 23cqi, 196px);
+  }
+
+  :root[data-theme="golden-vale"]:not([data-font="opendyslexic"]) .hero-title {
+    font-size: clamp(23px, 4.6cqi, 36px);
+  }
+}
+
+@container featured (max-width: 610px) {
+  :root[data-theme="golden-vale"] .hero-content {
+    padding: 22px 42px 44px;
+    gap: 14px;
+    align-items: center;
+    background: linear-gradient(90deg, rgba(10, 12, 7, .36), rgba(10, 12, 7, .56));
+  }
+
+  :root[data-theme="golden-vale"] .hero-cover {
+    width: clamp(82px, 21cqi, 128px);
+    height: clamp(82px, 21cqi, 128px);
+  }
+
+  :root[data-theme="golden-vale"] .hero-nav {
+    padding-inline: 5px;
+  }
+
+  :root[data-theme="golden-vale"] .hero-nav .hero-nav-arrow {
+    width: 30px;
+    height: 36px;
+  }
+
+  :root[data-theme="golden-vale"]:not([data-font="opendyslexic"]) .hero-title {
+    font-size: 23px;
+  }
+
+  :root[data-theme="golden-vale"] .hero-text > div:last-child {
+    gap: 8px !important;
+  }
+
+  :root[data-theme="golden-vale"] .hero-text :is(.hero-play-btn, .btn) {
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+}
+
+@container featured (max-width: 435px) {
+  :root[data-theme="golden-vale"] .hero-content {
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 14px 40px 35px;
+    gap: 9px;
+  }
+
+  :root[data-theme="golden-vale"] .hero-cover {
+    width: 80px;
+    height: 80px;
+  }
+
+  :root[data-theme="golden-vale"]:not([data-font="opendyslexic"]) .hero-title {
+    font-size: 20px;
+  }
+
+  :root[data-theme="golden-vale"] :is(.hero-eyebrow, .hero-artist, .hero-meta) {
+    margin-bottom: 5px;
+  }
+}
+
+/* Album, artist and track pages */
+
+:root[data-theme="golden-vale"] .album-detail-header {
+  background:
+    var(--gv-ledge) left bottom / 480px 16px repeat-x,
+    linear-gradient(rgba(14, 16, 10, .3), rgba(14, 16, 10, .42)),
+    var(--gv-shade),
+    var(--gv-valley) 60% 46% / cover no-repeat,
+    #22261c;
+}
+
+:root[data-theme="golden-vale"] :is(.album-detail-title, .album-detail-artist, .album-detail-artist-link, .album-detail-meta) {
+  text-shadow: 0 1px 3px #0c0d07;
+}
+
+:root[data-theme="golden-vale"] .album-detail-title {
+  color: var(--gv-cream);
+}
+
+:root[data-theme="golden-vale"] :is(.album-detail-cover, .artist-detail-avatar, .np-dash-hero-cover, .np-dash-artist-image, .fsp-cover, .fs-art-wrap) {
+  box-shadow: var(--gv-setting);
+}
+
+:root[data-theme="golden-vale"] :is(.artist-bio-card, .album-notes, .settings-card, .np-info-card,
+    .psy-viz-panel:not(.fs-visualizer, .fsp-visualizer, .fsp2-visualizer)) {
+  background: var(--gv-paper) center / 620px auto repeat, var(--bg-card);
+  border: 1px solid #b0905c;
+  border-radius: 11px;
+  box-shadow: inset 0 0 0 1px rgba(255, 248, 226, .65), var(--gv-drop);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+:root[data-theme="golden-vale"] .settings-card[style*="var(--accent)"] {
+  border-color: #2f5a34 !important;
+  background:
+    linear-gradient(rgba(214, 160, 72, .16), rgba(214, 160, 72, .16)),
+    var(--gv-paper) center / 620px auto repeat,
+    var(--bg-card) !important;
+}
+
+:root[data-theme="golden-vale"] .settings-tab {
+  color: var(--text-secondary);
+}
+
+:root[data-theme="golden-vale"] .help-item {
+  background: transparent;
+  border-color: var(--row-divider);
+}
+
+:root[data-theme="golden-vale"] .tracks-hero {
+  background: var(--gv-shade), var(--gv-valley) 60% 46% / cover no-repeat, #22261c;
+  border: 2px solid #8a673b;
+  border-radius: 11px;
+}
+
+/* Now Playing */
+
+:root[data-theme="golden-vale"] .np-dash-hero {
+  background: var(--gv-shade), var(--gv-valley) 60% 46% / cover no-repeat, #22261c;
+  border: 2px solid #8a673b;
+  border-radius: 12px;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+:root[data-theme="golden-vale"]:not([data-font="opendyslexic"]) .np-dash-hero-title {
+  font-size: 44px;
+}
+
+:root[data-theme="golden-vale"] .np-dash-hero-title {
+  color: var(--gv-cream);
+  text-shadow: 0 2px 5px #0c0d07;
+}
+
+:root[data-theme="golden-vale"] .np-dash-hero-sub {
+  color: #f0e2c2;
+}
+
+:root[data-theme="golden-vale"]:not([data-font="opendyslexic"]) .np-card-title {
+  font-size: 22px;
+  text-transform: none;
+}
+
+:root[data-theme="golden-vale"] .np-card-title {
+  color: var(--text-primary);
+}
+
+:root[data-theme="golden-vale"] .np-dash-hero-badges .np-badge {
+  background: none;
+  color: var(--gv-ink);
+  font-weight: 700;
+  border: 0 solid transparent;
+  border-image: url("assets/plate-pill.webp") 54 fill / 50% 11px / 0 stretch;
+  padding: 4px 10px;
+}
+
+:root[data-theme="golden-vale"] .np-dash-hero-network {
+  background: rgba(30, 19, 10, .74);
+  border: 1px solid #8a673b;
+  border-radius: 9px;
+  padding: 13px 18px;
+}
+
+:root[data-theme="golden-vale"] .np-dash-disc-tile.active .np-dash-disc-cover {
+  box-shadow: 0 0 0 2px #2f5a34, 0 0 0 3px #c99d4e;
+}
+
+:root[data-theme="golden-vale"] :is(.np-album-track, .np-dash-top-row).active {
+  background: rgba(47, 90, 52, .16);
+  box-shadow: inset 3px 0 #2f5a34;
+}
+
+/* Queue: a scroll */
+
+:root[data-theme="golden-vale"] .queue-panel {
+  background:
+    linear-gradient(90deg, rgba(70, 42, 14, .42), transparent 12px, transparent calc(100% - 12px), rgba(70, 42, 14, .42)),
+    var(--gv-paper) left top / 620px auto repeat,
+    var(--bg-sidebar);
+  border: 0 solid #3a2317;
+  border-width: 0 6px !important;
+  border-image: var(--gv-wood) 40 / 0 6px / 0 stretch;
+}
+
+:root[data-theme="golden-vale"] .queue-header {
+  background:
+    linear-gradient(transparent, rgba(70, 42, 14, .3)) bottom / 100% 6px no-repeat,
+    linear-gradient(rgba(255, 249, 230, .5), transparent 10px),
+    var(--gv-paper) 80px 40px / 620px auto repeat,
+    var(--bg-sidebar);
+  border-bottom: 1px solid #94744a;
+  color: var(--text-primary);
+}
+
+:root[data-theme="golden-vale"]:not([data-font="opendyslexic"]) .queue-header :is(h2, h3, span) {
+  font-size: 21px;
+}
+
+:root[data-theme="golden-vale"] .queue-toolbar {
+  background: transparent;
+  border-color: transparent;
+}
+
+:root[data-theme="golden-vale"] .queue-round-btn.queue-round-btn.queue-round-btn:is(*, :hover:not(:disabled)) {
+  border-image: url("assets/plate-pill.webp") 54 fill / 50% / 0 stretch;
+  border-radius: 50%;
+}
+
+:root[data-theme="golden-vale"] .queue-round-btn.queue-round-btn.queue-round-btn.active:is(*, :hover:not(:disabled)) {
+  border-image: none;
+  background: radial-gradient(circle at 40% 30%, #456f40, #22492a 70%);
+  border-color: #c99d4e;
+  color: var(--gv-cream);
+}
+
+:root[data-theme="golden-vale"] .queue-list-wrap {
+  position: relative;
+  background: transparent;
+  box-shadow: none;
+  padding-block: 16px 18px;
+}
+
+:root[data-theme="golden-vale"] .queue-list-wrap::before,
+:root[data-theme="golden-vale"] .queue-list-wrap::after {
+  content: "";
+  position: absolute;
+  left: 2px;
+  right: 2px;
+  z-index: 2;
+  height: 17px;
+  pointer-events: none;
+  border: 0 solid transparent;
+  border-image: url("assets/scroll-rod.webp") 0 70 fill / 0 26px / 0 stretch;
+  filter: drop-shadow(0 2px 2px rgba(52, 32, 12, .45));
+}
+
+:root[data-theme="golden-vale"] .queue-list-wrap::before {
+  top: 0;
+}
+
+:root[data-theme="golden-vale"] .queue-list-wrap::after {
+  bottom: 0;
+}
+
+:root[data-theme="golden-vale"] :is(.queue-list, .queue-divider) {
+  background: transparent;
+  box-shadow: none;
+  border-color: transparent;
+}
+
+/* The ink drawing belongs to the empty scroll; titles would run across it. */
+:root[data-theme="golden-vale"] .queue-list-wrap:has(.queue-empty) {
+  background: url("assets/vine-ink.webp") center bottom 20px / min(94%, 330px) auto no-repeat;
+}
+
+:root[data-theme="golden-vale"] .queue-empty {
+  color: var(--text-primary);
+}
+
+:root[data-theme="golden-vale"] .queue-item {
+  border-color: var(--row-divider);
+}
+
+:root[data-theme="golden-vale"] :is(.queue-item:hover, .queue-item.context-active) {
+  background: var(--row-hover);
+}
+
+:root[data-theme="golden-vale"] .queue-item.active {
+  background: var(--row-playing-bg);
+  box-shadow: inset 3px 0 #2f5a34;
+}
+
+:root[data-theme="golden-vale"] .queue-item.active .queue-item-title {
+  color: var(--gv-leaf);
+}
+
+:root[data-theme="golden-vale"] :is(.queue-current-tech, .lyrics-pane-footer) {
+  background: rgba(122, 90, 45, .14);
+}
+
+:root[data-theme="golden-vale"] .queue-tab-bar {
+  background: transparent;
+  border-color: #b0905c;
+  padding: 6px;
+  gap: 4px;
+}
+
+:root[data-theme="golden-vale"] .queue-tab-btn {
+  color: var(--text-primary);
+  font-size: 14.5px;
+}
+
+:root[data-theme="golden-vale"] .queue-tab-btn svg {
+  width: 18px;
+  height: 18px;
+}
+
+:root[data-theme="golden-vale"] .queue-tab-btn.active {
+  color: var(--gv-cream);
+  background: none;
+  border: 1px solid transparent;
+  border-image: url("assets/plate-green.webp") 44 fill / 11px / 0 stretch;
+}
+
+:root[data-theme="golden-vale"] .lyrics-line {
+  color: var(--text-secondary);
+}
+
+:root[data-theme="golden-vale"] .lyrics-line.completed {
+  color: var(--text-muted);
+}
+
+:root[data-theme="golden-vale"] .lyrics-line.active {
+  color: var(--gv-leaf);
+  text-shadow: none;
+}
+
+/* Player */
+
+:root[data-theme="golden-vale"] .player-bar {
+  background:
+    var(--gv-ledge) left top / 480px 13px repeat-x,
+    linear-gradient(transparent, rgba(16, 8, 2, .5)) bottom / 100% 9px no-repeat,
+    var(--gv-wood) left top / 700px auto repeat,
+    var(--bg-player);
+  border-top-color: #1f120a;
+  box-shadow: 0 -3px 9px rgba(24, 14, 5, .45);
+  padding-top: 11px;
+}
+
+@media (min-width: 1540px) {
+  :root[data-theme="golden-vale"] .player-bar {
+    background:
+      url("assets/vine-corner-bl.webp") 5px calc(100% - 5px) / 44px auto no-repeat,
+      url("assets/vine-corner-br.webp") calc(100% - 5px) calc(100% - 5px) / 44px auto no-repeat,
+      var(--gv-ledge) left top / 480px 13px repeat-x,
+      linear-gradient(transparent, rgba(16, 8, 2, .5)) bottom / 100% 9px no-repeat,
+      var(--gv-wood) left top / 700px auto repeat,
+      var(--bg-player);
+  }
+}
+
+/* The sprig fills the gap beside "No Title"; a real title needs that room. */
+@media (min-width: 1540px) {
+  :root[data-theme="golden-vale"] .player-bar:has(.player-album-art-placeholder) {
+    background:
+      url("assets/vine-corner-bl.webp") 5px calc(100% - 5px) / 44px auto no-repeat,
+      url("assets/vine-corner-br.webp") calc(100% - 5px) calc(100% - 5px) / 44px auto no-repeat,
+      url("assets/vine-player.webp") 214px calc(50% + 6px) / 118px auto no-repeat,
+      var(--gv-ledge) left top / 480px 13px repeat-x,
+      linear-gradient(transparent, rgba(16, 8, 2, .5)) bottom / 100% 9px no-repeat,
+      var(--gv-wood) left top / 700px auto repeat,
+      var(--bg-player);
+  }
+}
+
+:root[data-theme="golden-vale"] .player-btn {
+  color: var(--player-control);
+}
+
+:root[data-theme="golden-vale"] .player-btn:hover {
+  color: var(--player-control-hover);
+}
+
+:root[data-theme="golden-vale"] .player-btn:not(.player-btn-primary) svg {
+  width: 21px;
+  height: 21px;
+}
+
+:root[data-theme="golden-vale"] .player-btn-sm.player-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Green stone in a forged gold setting; the app draws play and pause. */
+
+:root[data-theme="golden-vale"] :is(.player-btn-primary, .mini-player__btn--primary, .mp-ctrl-play,
+    .fs-btn-play, .fsp2-btn-play):is(*, :hover, :active) {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+  color: var(--gv-cream);
+  filter: none;
+}
+
+:root[data-theme="golden-vale"] :is(.player-btn-primary, .mini-player__btn--primary, .mp-ctrl-play,
+    .fs-btn-play, .fsp2-btn-play)::before {
+  content: "";
+  position: absolute;
+  inset: -10px;
+  z-index: -1;
+  background: var(--gv-stone) center / contain no-repeat;
+  filter: drop-shadow(0 2px 3px rgba(14, 7, 1, .7));
+  pointer-events: none;
+}
+
+:root[data-theme="golden-vale"] :is(.player-btn-primary, .mini-player__btn--primary, .mp-ctrl-play,
+    .fs-btn-play, .fsp2-btn-play):hover::before {
+  filter: brightness(1.18) drop-shadow(0 2px 3px rgba(14, 7, 1, .7));
+}
+
+:root[data-theme="golden-vale"] :is(.player-btn-primary, .mini-player__btn--primary, .mp-ctrl-play,
+    .fs-btn-play, .fsp2-btn-play) > svg {
+  flex: none;
+  color: var(--gv-cream);
+  filter: drop-shadow(0 1px 1px rgba(10, 20, 8, .8));
+}
+
+:root[data-theme="golden-vale"] .player-btn-primary {
+  margin-inline: 13px;
+}
+
+:root[data-theme="golden-vale"] .player-btn-primary > svg {
+  width: 30px;
+  height: 30px;
+}
+
+:root[data-theme="golden-vale"] .player-btn-primary:focus-visible {
+  outline-offset: 12px;
+  border-radius: 50%;
+}
+
+:root[data-theme="golden-vale"] .player-btn-schedule-stack {
+  color: var(--gv-cream);
+}
+
+:root[data-theme="golden-vale"] .player-track-name {
+  color: var(--player-title);
+  font-size: 15px;
+  font-weight: 650;
+}
+
+:root[data-theme="golden-vale"] .player-track-artist {
+  color: var(--player-artist);
+}
+
+:root[data-theme="golden-vale"] .player-album-art-wrap {
+  box-shadow: 0 0 0 1px #9b7440, 0 2px 5px rgba(14, 7, 1, .7);
+}
+
+:root[data-theme="golden-vale"] .player-time {
+  color: var(--gv-cream);
+  font-size: 15px;
+}
+
+/* Reserves room for the clock so that hour-long tracks do not push the bar. */
+:root[data-theme="golden-vale"] .player-waveform-section > .player-time:first-child {
+  flex: 0 0 calc(var(--playbar-clock-body-ch, 4) * 1ch + .55em);
+  width: calc(var(--playbar-clock-body-ch, 4) * 1ch + .55em);
+  min-width: 0;
+  text-align: right;
+}
+
+:root[data-theme="golden-vale"] :is(.player-volume-slider, .fs-volume-slider, .fsp-volume-slider, .fsp2-volume-slider)[type="range"] {
+  accent-color: var(--volume-accent);
+}
+
+/* Search, inputs, scrollbars */
+
+:root[data-theme="golden-vale"] .live-search-input-wrap:is(*, :focus-within) {
+  background: none;
+  border-color: transparent;
+  box-shadow: none;
+}
+
+:root[data-theme="golden-vale"] .live-search-field-cluster :is(input, svg) {
+  color: var(--gv-cream);
+  background-color: transparent;
+}
+
+:root[data-theme="golden-vale"] .live-search-field-cluster input::placeholder {
+  color: #dccba6;
+  opacity: 1;
+}
+
+:root[data-theme="golden-vale"] :is(.input, .settings-search-input, .help-search, .album-track-toolbar-filter) {
+  background-color: var(--input-bg);
+  border-color: var(--input-border);
+  color: var(--gv-ink);
+  border-radius: 7px;
+  box-shadow: inset 0 1px 3px rgba(82, 54, 22, .35);
+}
+
+:root[data-theme="golden-vale"] :is(input, textarea)::placeholder {
+  color: #6a5238;
+  opacity: 1;
+}
+
+:root[data-theme="golden-vale"] :is(.input:focus, .settings-search-input:focus, .help-search:focus-within) {
+  border-color: var(--input-focus-border);
+  box-shadow: 0 0 0 2px rgba(47, 90, 52, .25);
+}
+
+:root[data-theme="golden-vale"] :is(input[type="checkbox"], input[type="radio"], input[type="range"]) {
+  accent-color: var(--accent);
+}
+
+:root[data-theme="golden-vale"] input::-webkit-search-cancel-button {
+  filter: grayscale(1) brightness(1.7);
+}
+
+:root[data-theme="golden-vale"] .live-search-dropdown,
+:root[data-theme="golden-vale"] .context-menu {
+  padding: 8px;
+  border-radius: 10px;
+}
+
+:root[data-theme="golden-vale"] [role="tooltip"] {
+  color: var(--gv-ink);
+  background: #f6ead0;
+  border-color: #94744a;
+}
+
+:root[data-theme="golden-vale"] .overlay-scroll__thumb {
+  background-color: var(--scrollbar-thumb);
+}
+
+:root[data-theme="golden-vale"] .overlay-scroll__thumb:hover {
+  background-color: var(--scrollbar-thumb-hover);
+}
+
+:root[data-theme="golden-vale"] * {
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+/* Mini player */
+
+:root[data-theme="golden-vale"] .mini-player-shell {
+  background: var(--gv-wood) left top / 520px auto repeat, var(--bg-player);
+}
+
+:root[data-theme="golden-vale"] .mini-player {
+  background: transparent;
+  padding: 12px 14px;
+}
+
+:root[data-theme="golden-vale"] .mini-player__titlebar {
+  background: var(--gv-ledge) left bottom / 380px 8px repeat-x, linear-gradient(#3b2416, #2a180d);
+  border-bottom: 0;
+  height: 32px;
+  padding-bottom: 7px;
+}
+
+:root[data-theme="golden-vale"] :is(.mini-player__title, .mini-player__btn, .mini-player__titlebar-title) {
+  color: var(--gv-cream);
+}
+
+:root[data-theme="golden-vale"]:not([data-font="opendyslexic"]) .mini-player__title {
+  font-size: 20px;
+}
+
+:root[data-theme="golden-vale"] :is(.mini-player__artist, .mini-player__album, .mini-player__year) {
+  color: #e4d2ae;
+  font-size: 12px;
+}
+
+:root[data-theme="golden-vale"] .mini-player__art {
+  border-radius: 6px;
+  box-shadow: 0 0 0 1px #1f120a, 0 0 0 2px #b98f4b, 0 4px 10px rgba(14, 7, 1, .6);
+}
+
+:root[data-theme="golden-vale"] .mini-player__toolbar {
+  border-bottom-color: #6b4b2c;
+}
+
+:root[data-theme="golden-vale"] .mini-player .mini-player__tool.mini-player__tool:is(*, :hover:not(:disabled)) {
+  background: none;
+  color: var(--gv-cream);
+  border: 1px solid transparent;
+  border-radius: 8px;
+  border-image: url("assets/plate-wood.webp") 44 fill / 9px / 0 stretch;
+}
+
+:root[data-theme="golden-vale"] .mini-player .mini-player__tool.mini-player__tool--active:is(*, :hover:not(:disabled)) {
+  border-image: url("assets/plate-green.webp") 44 fill / 9px / 0 stretch;
+}
+
+:root[data-theme="golden-vale"] .mini-queue-wrap.overlay-scroll {
+  --accent: #22492a;
+  --highlight: #22492a;
+  --text-primary: #2a1a0f;
+  --text-secondary: #452f1d;
+  --text-muted: #58432d;
+  --row-hover: rgba(122, 90, 45, .15);
+  background: var(--gv-paper) center / 520px auto repeat, var(--bg-sidebar);
+  border: 1px solid #8a673b;
+  border-radius: 9px;
+  padding: 4px;
+  color: var(--text-primary);
+}
+
+:root[data-theme="golden-vale"] .mini-queue__item--current {
+  background: rgba(47, 90, 52, .17);
+  box-shadow: inset 3px 0 #2f5a34;
+}
+
+:root[data-theme="golden-vale"] .mini-queue__item--current,
+:root[data-theme="golden-vale"] .mini-queue__item--current * {
+  color: var(--gv-leaf);
+}
+
+:root[data-theme="golden-vale"] .mini-player__controls {
+  gap: 20px;
+  min-height: 54px;
+}
+
+:root[data-theme="golden-vale"] .mini-player__progress {
+  padding: 0 12px 4px;
+  color: #ecdcba;
+}
+
+:root[data-theme="golden-vale"] .mini-player__progress-track {
+  height: 4px;
+  background: #6b4f36;
+}
+
+:root[data-theme="golden-vale"] :is(.mini-player__progress-fill, .mini-player__volume-bar-fill, .mp-scrubber-fill, .fs-seekbar-played, .fsp2-progress-played) {
+  background: #d6b069;
+}
+
+@media (max-height: 330px) {
+  :root[data-theme="golden-vale"] .mini-player {
+    gap: 6px;
+    padding: 8px 14px 6px;
+  }
+
+  :root[data-theme="golden-vale"] .mini-player__toolbar {
+    padding: 2px 0 6px;
+  }
+
+  :root[data-theme="golden-vale"] .mini-player__bottom {
+    gap: 4px;
+    padding-top: 2px;
+  }
+
+  :root[data-theme="golden-vale"] .mini-player__controls {
+    min-height: 46px;
+  }
+
+  :root[data-theme="golden-vale"] .mini-player__btn--primary::before {
+    inset: -7px;
+  }
+}
+
+@media (max-height: 257px) {
+  :root[data-theme="golden-vale"] .mini-player__art {
+    flex-basis: 66px;
+    width: 66px;
+    height: 66px;
+  }
+
+  :root[data-theme="golden-vale"] .mini-player__meta-text {
+    gap: 0;
+    line-height: 1.2;
+  }
+
+  :root[data-theme="golden-vale"] .mini-player__title.mini-player__title {
+    font-size: 17px;
+  }
+
+  :root[data-theme="golden-vale"] :is(.mini-player__artist, .mini-player__album, .mini-player__year) {
+    font-size: 11px;
+  }
+}
+
+/* Fullscreen */
+
+:root[data-theme="golden-vale"] :is(.fs-player, .fsp, .fsp2-player) {
+  --dynamic-fs-accent: #d6b069;
+  background-color: var(--bg-deep);
+}
+
+:root[data-theme="golden-vale"] .fs-player {
+  background:
+    linear-gradient(rgba(14, 14, 8, .42), rgba(14, 14, 8, .74)),
+    var(--gv-valley) 60% 50% / cover no-repeat,
+    var(--bg-deep);
+}
+
+:root[data-theme="golden-vale"] :is(.fs-scrim, .fsp-scrim, .fsp2-bg-tint) {
+  background: linear-gradient(0deg, rgba(16, 12, 6, .8), rgba(16, 12, 6, .2) 62%, rgba(16, 12, 6, .42));
+}
+
+:root[data-theme="golden-vale"] :is(.fs-track-title, .fsp-title, .fsp2-pill-title) {
+  color: var(--gv-cream);
+  text-shadow: 0 2px 6px rgba(12, 8, 3, .9);
+}
+
+:root[data-theme="golden-vale"]:not([data-font="opendyslexic"]) .fsp-title {
+  font-size: clamp(34px, 3vw, 58px);
+}
+
+:root[data-theme="golden-vale"]:not([data-font="opendyslexic"]) .fsp2-pill-title {
+  font-size: 18px;
+}
+
+:root[data-theme="golden-vale"] :is(.fs-artist-name, .fs-artist-name-plain, .fsp-artist) {
+  color: #ecca85;
+}
+
+:root[data-theme="golden-vale"] :is(.fsp-meta, .fsp2-pill-sub, .fsp-info-text) {
+  color: #ecdcba;
+}
+
+:root[data-theme="golden-vale"] .fsp-next {
+  background: none;
+  color: #dccba6;
+}
+
+:root[data-theme="golden-vale"] :is(.fs-btn, .fsp-btn, .fsp2-btn) {
+  color: var(--gv-cream);
+}
+
+:root[data-theme="golden-vale"] .fsp-btn.active {
+  color: #b9cf7e;
+}
+
+:root[data-theme="golden-vale"] :is(.fs-btn-play, .fsp2-btn-play) {
+  margin-inline: 14px;
+}
+
+:root[data-theme="golden-vale"] .fsp .fs-btn-play {
+  width: 52px;
+  height: 52px;
+}
+
+:root[data-theme="golden-vale"] :is(.fsp-cover, .fs-art-wrap) {
+  border-radius: 6px;
+}
+
+:root[data-theme="golden-vale"] .fsp:not(.fsp--band) .fsp-foot {
+  background: var(--gv-wood) left top / 760px auto repeat, var(--bg-player);
+}
+
+:root[data-theme="golden-vale"] .fsp:not(.fsp--band) .fsp-info-row {
+  background: var(--gv-ledge) left top / 480px 16px repeat-x;
+  padding-top: calc(var(--space-4) + 14px);
+  box-shadow: 0 -5px 14px rgba(14, 7, 1, .5);
+}
+
+:root[data-theme="golden-vale"] .fsp:not(.fsp--band) .fsp-controls {
+  background: linear-gradient(rgba(16, 8, 2, .4), rgba(16, 8, 2, .12));
+}
+
+:root[data-theme="golden-vale"] .fsp--band :is(.fsp-stage, .fsp-foot),
+:root[data-theme="golden-vale"] :is(.fsp2-bar, .fsp2-lyrics-panel, .fsp-lyrics-overlay, .fsq-panel) {
+  background:
+    linear-gradient(rgba(16, 8, 2, .22), rgba(16, 8, 2, .22)),
+    var(--gv-wood) left top / 760px auto repeat,
+    var(--bg-player);
+  border: 2px solid #8a673b;
+  border-radius: 12px;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+:root[data-theme="golden-vale"] .fsq-backdrop.fsq-backdrop.fsq-backdrop {
+  background: transparent;
+}
+
+:root[data-theme="golden-vale"] .fsp-stars {
+  color: #ecca85;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-theme="golden-vale"] :is(.player-btn-primary, .hero-nav-arrow, .hero-play-btn, .song-card, .album-card, .artist-card, .nav-link) {
+    transition: none;
+  }
+}
+
+/* The badge sits on a dark disc over the artwork. */
+:root[data-theme="golden-vale"] .now-playing-marker--cover {
+  color: #ecca85;
+}
