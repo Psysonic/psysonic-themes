@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T11:37:03.183Z",
+  "generatedAt": "2026-12-31T12:00:18.502Z",
   "themes": [
     {
       "id": "aero-glass",
@@ -500,7 +500,7 @@
       "id": "embervault",
       "name": "Embervault",
       "author": "Psychotoxical",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Inspired by The Lord of the Rings. A painted hall beneath the mountain, framed in dark slate, hammered iron and antique gold, with an ember-lit gemstone as the play button.",
       "mode": "dark",
       "tags": [
@@ -510,6 +510,14 @@
         "textured"
       ],
       "minAppVersion": "1.51.0",
+      "changelog": {
+        "1.0.0": [
+          "Initial release"
+        ],
+        "1.0.1": [
+          "The gold ring around the playing album or artist is no longer cut off in the first row of a page"
+        ]
+      },
       "animated": true,
       "assets": [
         {
@@ -631,7 +639,7 @@
       ],
       "css": "themes/embervault/theme.css",
       "thumbnail": "themes/embervault/thumbnail.webp",
-      "updatedAt": "2026-12-31T12:36:38+01:00"
+      "updatedAt": "2026-12-31T12:59:54+01:00"
     },
     {
       "id": "eternia",
