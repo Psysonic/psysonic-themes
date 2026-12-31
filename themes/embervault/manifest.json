@@ -1,0 +1,15 @@
+{
+  "id": "embervault",
+  "name": "Embervault",
+  "author": "Psychotoxical",
+  "version": "1.0.0",
+  "description": "Inspired by The Lord of the Rings. A painted hall beneath the mountain, framed in dark slate, hammered iron and antique gold, with an ember-lit gemstone as the play button.",
+  "mode": "dark",
+  "minAppVersion": "1.51.0",
+  "tags": [
+    "dark",
+    "fantasy",
+    "gold",
+    "textured"
+  ]
+}
