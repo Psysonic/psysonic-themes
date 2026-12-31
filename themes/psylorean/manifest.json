@@ -1,0 +1,20 @@
+{
+  "id": "psylorean",
+  "name": "PsyLorean",
+  "author": "Psychotoxical",
+  "version": "1.0.0",
+  "description": "A home-built time machine from the eighties. Brushed steel and loose wiring, embossed labels, glowing segment clocks and three light tubes behind glass.",
+  "mode": "dark",
+  "minAppVersion": "1.51.0",
+  "tags": [
+    "dark",
+    "retro",
+    "80s",
+    "textured"
+  ],
+  "changelog": {
+    "1.0.0": [
+      "Initial release"
+    ]
+  }
+}
