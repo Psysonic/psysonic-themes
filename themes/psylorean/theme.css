@@ -1,0 +1,2096 @@
+/*
+ * PsyLorean
+ * Noto Sans, Copyright 2022 The Noto Project Authors.
+ * IBM Plex Mono, Copyright 2017 IBM Corp., Reserved Font Name "Plex".
+ * DSEG7, Copyright 2017 keshikan, Reserved Font Name "DSEG".
+ * All licensed under the SIL Open Font License, Version 1.1.
+ * Font files retain the license and copyright metadata.
+ */
+
+@font-face {
+  font-family: "Lorean Sans";
+  src: url("assets/sans-cyrillic.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116;
+}
+
+@font-face {
+  font-family: "Lorean Sans";
+  src: url("assets/sans-italic-cyrillic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  unicode-range: U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116;
+}
+
+@font-face {
+  font-family: "Lorean Label";
+  src: url("assets/label-cyrillic.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  unicode-range: U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116;
+}
+
+@font-face {
+  font-family: "Lorean Sans";
+  src: url("assets/sans-latin-ext.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+20, U+A0, U+100-12B, U+12E-130, U+134-151, U+154-165, U+168-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1F8-1F9, U+218-21B, U+237, U+251, U+259, U+261, U+2B0, U+2B2-2B3, U+2B7-2B8, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+2E1-2E3, U+300-301, U+303-304, U+306-30C, U+31B, U+323, U+326-329, U+32E, U+331, U+1D43, U+1D47-1D49, U+1D4D, U+1D4F-1D50, U+1D52, U+1D56-1D58, U+1D5B, U+1D9C, U+1DA0, U+1DBB, U+1E0C-1E0F, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E36-1E3B, U+1E3E-1E3F, U+1E42-1E49, U+1E5A-1E63, U+1E6C-1E6F, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113;
+}
+
+@font-face {
+  font-family: "Lorean Sans";
+  src: url("assets/sans-italic-latin-ext.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  unicode-range: U+20, U+A0, U+100-12B, U+12E-130, U+134-151, U+154-165, U+168-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1F8-1F9, U+218-21B, U+237, U+251, U+259, U+261, U+2B0, U+2B2-2B3, U+2B7-2B8, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+2E1-2E3, U+300-301, U+303-304, U+306-30C, U+31B, U+323, U+326-329, U+32E, U+331, U+1D43, U+1D47-1D49, U+1D4D, U+1D4F-1D50, U+1D52, U+1D56-1D58, U+1D5B, U+1D9C, U+1DA0, U+1DBB, U+1E0C-1E0F, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E36-1E3B, U+1E3E-1E3F, U+1E42-1E49, U+1E5A-1E63, U+1E6C-1E6F, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113;
+}
+
+@font-face {
+  font-family: "Lorean Label";
+  src: url("assets/label-latin-ext.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  unicode-range: U+20, U+A0, U+100-12B, U+12E-130, U+134-151, U+154-165, U+168-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1F8-1F9, U+218-21B, U+237, U+251, U+259, U+261, U+2B0, U+2B2-2B3, U+2B7-2B8, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+2E1-2E3, U+300-301, U+303-304, U+306-30C, U+31B, U+323, U+326-329, U+32E, U+331, U+1D43, U+1D47-1D49, U+1D4D, U+1D4F-1D50, U+1D52, U+1D56-1D58, U+1D5B, U+1D9C, U+1DA0, U+1DBB, U+1E0C-1E0F, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E36-1E3B, U+1E3E-1E3F, U+1E42-1E49, U+1E5A-1E63, U+1E6C-1E6F, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113;
+}
+
+@font-face {
+  font-family: "Lorean Sans";
+  src: url("assets/sans-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+20-7E, U+A0-FF, U+131, U+152-153, U+1D5-1D8, U+1DB-1DC, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-309, U+323, U+329, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+202F, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215;
+}
+
+@font-face {
+  font-family: "Lorean Sans";
+  src: url("assets/sans-italic-latin.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  unicode-range: U+20-7E, U+A0-FF, U+131, U+152-153, U+1D5-1D8, U+1DB-1DC, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-309, U+323, U+329, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+202F, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215;
+}
+
+@font-face {
+  font-family: "Lorean Label";
+  src: url("assets/label-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  unicode-range: U+20-7E, U+A0-FF, U+131, U+152-153, U+1D5-1D8, U+1DB-1DC, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-309, U+323, U+329, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+202F, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215;
+}
+
+@font-face {
+  font-family: "Lorean Segment";
+  src: url("assets/segment.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  unicode-range: U+2D, U+30-3A;
+}
+
+/* Separator dot and padding spaces take no room in the displays. */
+@font-face {
+  font-family: "Lorean Segment";
+  src: url("assets/label-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  unicode-range: U+B7, U+2007;
+  size-adjust: 1%;
+}
+
+/* Palette. Pale lettering on anthracite; brushed steel and the paper flyer
+ * switch the same tokens to dark ink further down. */
+
+:root[data-theme="psylorean"] {
+  color-scheme: dark;
+
+  --accent: #ff9130;
+  --accent-dim: rgba(255, 137, 38, .16);
+  --accent-glow: rgba(255, 137, 38, .32);
+  --accent-2: #ffc36b;
+
+  --bg-app: #18191c;
+  --bg-sidebar: #70767f;
+  --bg-card: #25272b;
+  --bg-hover: #303339;
+  --bg-elevated: #2a2c31;
+  --bg-player: #70767f;
+  --bg-deep: #070707;
+  --bg-glass: rgba(24, 25, 28, .96);
+
+  --border: #4c5058;
+  --border-subtle: #363940;
+  --glass-bg: rgba(27, 28, 32, .88);
+  --glass-border: #4c5058;
+
+  --text-primary: #eef1f5;
+  --text-secondary: #c9ced6;
+  --text-muted: #a3a9b3;
+  --text-on-accent: #160c04;
+
+  --danger: #ff7a66;
+  --positive: #7fdc5a;
+  --warning: #ffc04a;
+  --highlight: #ffb15c;
+
+  --select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1L6 6L11 1' fill='none' stroke='%23C9CED6' stroke-width='1.6'/%3E%3C/svg%3E");
+
+  --volume-accent: #ff8a1f;
+  --waveform-played: #ff8f12;
+  --waveform-unplayed: #b9bfc8;
+  --waveform-buffered: #c6ccd5;
+  --player-title: #f4f6f9;
+  --player-artist: #dfe3ea;
+
+  --sidebar-item-hover: rgba(255, 255, 255, .12);
+  --sidebar-item-active-bg: transparent;
+  --sidebar-item-active-text: #eef1f5;
+  --sidebar-text: #eef1f5;
+  --sidebar-trigger-bg: #1b1c20;
+  --sidebar-border: #101114;
+
+  --player-control: #0e0f12;
+  --player-control-hover: #000;
+  --player-control-hover-bg: rgba(255, 255, 255, .2);
+  --player-time-toggle-hover: transparent;
+  --player-time-toggle-active: transparent;
+  --player-border: #0c0d0f;
+
+  --row-hover: rgba(255, 255, 255, .07);
+  --row-playing-bg: rgba(255, 137, 38, .15);
+  --row-playing-text: #ffa04a;
+  --row-divider: rgba(255, 255, 255, .1);
+  --row-text: #eef1f5;
+  --row-text-secondary: #c9ced6;
+  --row-text-muted: #a3a9b3;
+  --col-header-text: #c9ced6;
+  --col-resize-active: #ff9130;
+
+  --card-hover-border: #8d949e;
+  --card-title: #f4f6f9;
+  --card-subtitle: #c9ced6;
+  --card-placeholder-bg: #303339;
+
+  --menu-bg: #1e2024;
+  --menu-item-hover: rgba(255, 255, 255, .1);
+  --menu-item-active-text: #ffa04a;
+  --menu-divider: #3d4148;
+  --border-dropdown: #7b828c;
+  --shadow-dropdown: rgba(0, 0, 0, .7);
+  --modal-bg: #1e2024;
+  --modal-scrim: rgba(5, 5, 6, .74);
+
+  --input-bg: #101114;
+  --input-border: #6a717b;
+  --input-focus-border: #ff9130;
+  --button-hover: rgba(255, 255, 255, .1);
+  --slider-track: #3b3f46;
+  --slider-thumb: #c9ced6;
+  --slider-thumb-hover: #fff;
+  --scrollbar-thumb: #6a717b;
+  --scrollbar-thumb-hover: #8d949e;
+  --scrollbar-track: rgba(0, 0, 0, .3);
+  --rail-shadow-room: 10px;
+  --player-height: 112px;
+
+  --lo-ink: #0b0c0e;
+  --lo-pale: #eef1f5;
+  --lo-glow: #ff9130;
+
+  --lo-steel: url("assets/steel.webp");
+  --lo-machine: url("assets/machine.webp");
+  --lo-drop: 0 1px 2px rgba(0, 0, 0, .55), 0 3px 7px rgba(0, 0, 0, .35);
+  --lo-emboss: 0 1px 0 rgba(255, 255, 255, .22);
+}
+
+/* Bare steel reads in black. */
+
+:root[data-theme="psylorean"] :is(.player-bar, .sidebar) {
+  --text-primary: #0b0c0e;
+  --text-secondary: #14161a;
+  --text-muted: #1d2025;
+  --border: #33373d;
+  --border-subtle: #454a52;
+  --bg-hover: rgba(255, 255, 255, .2);
+  --button-hover: rgba(255, 255, 255, .2);
+}
+
+/* The paper flyer */
+
+:root[data-theme="psylorean"] .queue-list-wrap {
+  --accent: #8a3c00;
+  --accent-dim: rgba(138, 60, 0, .16);
+  --accent-2: #6b4a12;
+  --highlight: #8a3c00;
+  --text-primary: #14110b;
+  --text-secondary: #2b251a;
+  --text-muted: #463c2a;
+  --border: #8f7d58;
+  --border-subtle: #b3a078;
+  --bg-hover: rgba(90, 66, 24, .16);
+  --row-hover: rgba(90, 66, 24, .14);
+  --row-playing-bg: rgba(200, 90, 0, .2);
+  --scrollbar-thumb: #8f7d58;
+  color: var(--text-primary);
+}
+
+/* Menus that open out of steel or paper are dark again. */
+
+:root[data-theme="psylorean"] :is(.live-search-dropdown, .context-menu, .context-submenu, .queue-menu,
+    .player-overflow-menu, .nav-library-dropdown-panel, .genre-menu,
+    .tracklist-col-picker-menu, .player-playback-rate-popover,
+    .player-scrobble-popover, .crossfade-popover, [role="dialog"],
+    .ui-modal) {
+  --accent: #ff9130;
+  --accent-dim: rgba(255, 137, 38, .16);
+  --accent-2: #ffc36b;
+  --highlight: #ffb15c;
+  --text-primary: #eef1f5;
+  --text-secondary: #c9ced6;
+  --text-muted: #a3a9b3;
+  --border: #4c5058;
+  --border-subtle: #363940;
+  --bg-hover: rgba(255, 255, 255, .1);
+  --button-hover: rgba(255, 255, 255, .1);
+  --row-hover: rgba(255, 255, 255, .07);
+  color: var(--text-primary);
+  background: #181a1c;
+  border-color: var(--border-dropdown);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .14), 0 8px 24px var(--shadow-dropdown);
+}
+
+/* Lettering */
+
+:root[data-theme="psylorean"]:not([data-font="opendyslexic"]) {
+  --font-display: "Lorean Sans", "Inter Variable", sans-serif;
+  --font-sans: "Lorean Sans", "Inter Variable", system-ui, sans-serif;
+  --font-body: var(--font-sans);
+  --font-ui: var(--font-sans);
+  --font-mono: "Lorean Label", "JetBrains Mono Variable", monospace;
+  font-family: var(--font-sans);
+}
+
+:root[data-theme="psylorean"]:not([data-font="opendyslexic"]) :is(body, button, input, textarea, select, option) {
+  font-family: var(--font-sans);
+}
+
+:root[data-theme="psylorean"]:not([data-font="opendyslexic"]) :is(h1, h2, .page-title,
+    .section-title, .section-title-link, .hero-title, .album-detail-title,
+    .np-dash-hero-title, .np-card-title, .nav-section-label, .player-track-name,
+    .queue-current-info h3, .queue-divider, .hero-play-btn, .btn-primary,
+    .fs-track-title, .fsp-title, .fsp2-pill-title, .mini-player__title,
+    .because-lead-label) {
+  font-style: italic;
+  font-weight: 800;
+  letter-spacing: -.015em;
+}
+
+:root[data-theme="psylorean"]:not([data-font="opendyslexic"]) :is(.section-title, .page-title, h1, h2) :is(a, button, span) {
+  font-weight: inherit;
+  letter-spacing: inherit;
+}
+
+:root[data-theme="psylorean"]:not([data-font="opendyslexic"]) .queue-header h2 {
+  font-style: normal;
+  font-weight: 700;
+}
+
+:root[data-theme="psylorean"] :is(.track-duration, .queue-item-duration, .fsp-time, .fsp2-time, .mini-player__progress-time) {
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+:root[data-theme="psylorean"] :focus-visible {
+  outline-color: #ffb15c;
+  outline-offset: 3px;
+}
+
+/* Anthracite with a fine drafting grid behind every page */
+
+:root[data-theme="psylorean"] :is(body, .app-shell, .main-content) {
+  background: #181a1c;
+}
+
+:root[data-theme="psylorean"] :is(.app-shell-route-scroll, .content-body) {
+  background: transparent;
+}
+
+:root[data-theme="psylorean"] .content-body {
+  background:
+    linear-gradient(90deg, rgba(190, 200, 215, .055) 1px, transparent 1px) 0 0 / 26px 26px,
+    linear-gradient(rgba(190, 200, 215, .055) 1px, transparent 1px) 0 0 / 26px 26px;
+}
+
+:root[data-theme="psylorean"] .main-content {
+  box-shadow: inset 7px 0 9px -6px #000, inset -7px 0 9px -6px #000;
+}
+
+/* Steel panels, screwed down at the corners */
+
+:root[data-theme="psylorean"] :is(.content-header, .sidebar-brand, .titlebar, .sidebar, .queue-panel, .queue-header, .player-bar) {
+  background: var(--lo-steel) left top / 620px auto repeat, var(--bg-player);
+  border-color: #0c0d0f;
+}
+
+:root[data-theme="psylorean"] :is(.content-header, .sidebar-brand, .queue-header) {
+  border: 0 solid transparent;
+  border-image: url("assets/plate-panel.webp") 66 fill / 23px / 0 stretch;
+  background: #101114;
+}
+
+:root[data-theme="psylorean"] .content-header {
+  gap: 13px;
+  padding-inline: 26px 22px;
+}
+
+/* The wiring runs through the free space between search and status. */
+:root[data-theme="psylorean"] .content-header .spacer {
+  position: relative;
+  container: wiring / inline-size;
+  align-self: stretch;
+  margin: 5px 0;
+  background: url("assets/cables.webp") left center / auto 100% repeat-x;
+  box-shadow: inset 0 0 7px 2px #000;
+}
+
+:root[data-theme="psylorean"] .content-header .spacer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("assets/cover-plate.webp") 50% center / 82px 52px no-repeat;
+}
+
+@container wiring (max-width: 170px) {
+  :root[data-theme="psylorean"] .content-header .spacer::after {
+    display: none;
+  }
+}
+
+:root[data-theme="psylorean"] .content-header .live-search:not([data-collapsed]) {
+  flex: 0 1 420px;
+}
+
+:root[data-theme="psylorean"] .titlebar-controls[data-btnstyle="flat"] .titlebar-btn {
+  color: var(--lo-ink);
+}
+
+:root[data-theme="psylorean"] .history-nav-btn {
+  color: var(--lo-ink);
+  filter: drop-shadow(var(--lo-emboss));
+}
+
+:root[data-theme="psylorean"] .history-nav-btn svg {
+  width: 22px;
+  height: 22px;
+  stroke-width: 3;
+}
+
+/* The logo keeps its shape and takes the colour of polished steel. */
+:root[data-theme="psylorean"] .sidebar-brand {
+  --logo-color-start: #e6eaf0;
+  --logo-color-end: #b3bac4;
+  --accent: #e6eaf0;
+  --accent-2: #b3bac4;
+  filter: none;
+}
+
+:root[data-theme="psylorean"] .sidebar-brand svg {
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .85));
+}
+
+:root[data-theme="psylorean"]:not([data-sidebar-collapsed="true"]) .sidebar-brand {
+  padding-left: 32px;
+  background: linear-gradient(rgba(16, 17, 20, .5), rgba(16, 17, 20, .5));
+}
+
+/* Sidebar: switch panel with embossed labels */
+
+:root[data-theme="psylorean"] .sidebar {
+  border: 0 solid #0c0d0f;
+}
+
+:root[data-theme="psylorean"]:not([data-sidebar-collapsed="true"]) .sidebar-nav {
+  border: 0 solid transparent;
+  border-image: url("assets/plate-panel.webp") 66 fill / 23px / 0 stretch;
+}
+
+:root[data-theme="psylorean"]:not([data-sidebar-collapsed="true"]) .sidebar-nav-scroll .overlay-scroll__viewport.sidebar-nav-viewport {
+  padding: 6px 12px 16px 14px;
+}
+
+:root[data-theme="psylorean"] .nav-link {
+  --accent: #ffb15c;
+  color: var(--lo-pale);
+  gap: 12px;
+  padding: 4.5px 6px;
+  border-radius: 6px;
+  background: none;
+}
+
+:root[data-theme="psylorean"] .nav-link:hover {
+  background: none;
+}
+
+:root[data-theme="psylorean"] .nav-link.active::before {
+  display: none;
+}
+
+/* Expanded, every entry is a lamp beside a label; collapsed, the app's own
+ * icons stay so that the entries can still be told apart. */
+:root[data-theme="psylorean"]:not([data-sidebar-collapsed="true"]) :is(.nav-link:not(.sidebar-playlist-item) > svg, .nav-np-icon-wrap svg) {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  opacity: 1;
+  background: url("assets/lamp-off.webp") center / contain no-repeat;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, .7));
+}
+
+:root[data-theme="psylorean"]:not([data-sidebar-collapsed="true"]) :is(.nav-link:not(.sidebar-playlist-item) > svg, .nav-np-icon-wrap svg) > * {
+  display: none;
+}
+
+:root[data-theme="psylorean"]:not([data-sidebar-collapsed="true"]) :is(.nav-link.active:not(.sidebar-playlist-item) > svg, .nav-link.active .nav-np-icon-wrap svg) {
+  height: 46px;
+  margin-block: -5px;
+  background-image: url("assets/lamp-on.webp");
+  filter: drop-shadow(0 0 6px rgba(255, 130, 20, .75));
+}
+
+:root[data-theme="psylorean"]:not([data-sidebar-collapsed="true"]) .nav-np-dot {
+  display: none;
+}
+
+:root[data-theme="psylorean"]:not([data-sidebar-collapsed="true"]) .nav-link:not(.sidebar-playlist-item) > span:not([class]) {
+  min-width: 0;
+  padding: 5px 9px 6px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  border: 0 solid transparent;
+  border-image: url("assets/label.webp") 26 fill / 7px / 0 stretch;
+  color: #dfe5ee;
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 16px;
+  text-shadow: 0 1px 1px #000;
+}
+
+:root[data-theme="psylorean"]:not([data-sidebar-collapsed="true"]) .nav-link:not(.sidebar-playlist-item):hover > span:not([class]) {
+  color: #fff;
+  filter: brightness(1.35);
+}
+
+:root[data-theme="psylorean"][data-sidebar-collapsed="true"] .nav-link {
+  justify-content: center;
+  color: var(--lo-ink);
+}
+
+:root[data-theme="psylorean"][data-sidebar-collapsed="true"] .nav-link.active {
+  border: 0 solid transparent;
+  border-image: url("assets/label.webp") 26 fill / 8px / 0 stretch;
+  color: var(--lo-glow);
+}
+
+/* A tighter pitch, so that the switches sit as close as on a real panel. */
+:root[data-theme="psylorean"]:not([data-sidebar-collapsed="true"]) .sidebar-nav-viewport.sidebar-nav-viewport {
+  gap: 0;
+}
+
+:root[data-theme="psylorean"] .nav-section-label {
+  padding: 9px 10px 4px;
+  color: var(--lo-ink);
+  font-size: 17px;
+  letter-spacing: 0;
+  text-shadow: var(--lo-emboss);
+}
+
+/* Unfolded playlists: a dark list set into the panel */
+:root[data-theme="psylorean"] .sidebar-playlists-list {
+  --text-primary: #eef1f5;
+  --text-secondary: #c9ced6;
+  --text-muted: #b4bac4;
+  --bg-hover: rgba(255, 255, 255, .1);
+  margin: 4px 4px 8px;
+  padding: 8px;
+  border: 0 solid transparent;
+  border-image: url("assets/field.webp") 44 fill / 12px / 0 stretch;
+  color: var(--lo-pale);
+}
+
+:root[data-theme="psylorean"] .sidebar-playlist-item {
+  gap: 8px;
+  padding: 4px 6px;
+}
+
+:root[data-theme="psylorean"] .sidebar-playlist-item:hover {
+  background: rgba(255, 255, 255, .1);
+}
+
+:root[data-theme="psylorean"] .sidebar-playlist-item.active {
+  color: var(--lo-glow);
+}
+
+/* The library picker is a dark plate, like every other field on the panel. */
+:root[data-theme="psylorean"]:not([data-sidebar-collapsed="true"]) .nav-library-scope-trigger:is(*, :hover) {
+  width: calc(100% - 8px);
+  margin: 6px 4px 8px;
+  padding: 8px 12px;
+  background: none;
+  border: 0 solid transparent;
+  border-image: url("assets/field.webp") 44 fill / 12px / 0 stretch;
+  color: var(--lo-pale);
+}
+
+:root[data-theme="psylorean"]:not([data-sidebar-collapsed="true"]) .nav-library-scope-trigger:hover {
+  filter: brightness(1.14);
+}
+
+:root[data-theme="psylorean"] .nav-library-scope-title {
+  color: #c9ced6;
+  font-size: 11px;
+}
+
+:root[data-theme="psylorean"] .nav-library-scope-subtitle {
+  color: var(--lo-pale);
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+:root[data-theme="psylorean"] .nav-library-scope-chevron {
+  opacity: 1;
+}
+
+:root[data-theme="psylorean"] .whats-new-banner:not(.whats-new-banner--collapsed) {
+  position: relative;
+  width: calc(100% - 50px);
+  margin-left: 50px;
+  padding: 7px 10px 7px 12px;
+  color: var(--lo-pale);
+}
+
+/* The banner gets a lamp of its own, like the entries around it. */
+:root[data-theme="psylorean"] .whats-new-banner:not(.whats-new-banner--collapsed) .whats-new-banner__icon {
+  position: absolute;
+  left: -45px;
+  top: calc(50% - 18px);
+  width: 36px;
+  height: 36px;
+  background: url("assets/lamp-off.webp") center / contain no-repeat;
+}
+
+:root[data-theme="psylorean"] .whats-new-banner:not(.whats-new-banner--collapsed) .whats-new-banner__icon > * {
+  display: none;
+}
+
+:root[data-theme="psylorean"] .whats-new-banner__title {
+  font-size: 13.5px;
+  color: var(--lo-pale);
+}
+
+:root[data-theme="psylorean"] :is(.whats-new-banner__version, .whats-new-banner__icon, .whats-new-banner__dismiss) {
+  color: #c9ced6;
+  white-space: nowrap;
+}
+
+:root[data-theme="psylorean"] :is(.collapse-btn, .resizer-queue-handle):is(*, :hover) {
+  color: var(--lo-pale);
+  background: url("assets/round.webp") center / contain no-repeat;
+  border-color: transparent;
+  box-shadow: none;
+}
+
+/* Out of the flow, so that no bare strip opens up under the logo. */
+:root[data-theme="psylorean"] .sidebar > .collapse-btn.collapse-btn {
+  position: absolute;
+}
+
+:root[data-theme="psylorean"] :is(.resizer, .resizer-queue) {
+  background-color: transparent;
+}
+
+:root[data-theme="psylorean"] .resizer:active {
+  background-color: rgba(255, 145, 48, .5);
+}
+
+/* Nine-slice plates */
+
+:root[data-theme="psylorean"] :is(.btn-surface, .btn-secondary, .album-icon-btn, .hero-nav-arrow,
+    .artist-ext-link, .queue-toggle-btn, .mp-filter-btn, .album-detail-back,
+    .btn-primary, .hero-play-btn, .album-icon-btn--play, .song-card,
+    .album-card, .artist-card, .whats-new-banner, .live-search-field-cluster,
+    .resume-card, .np-chip, .np-dash-toolbar-btn, .np-artist-tab,
+    .settings-tab.active, .fs-close, .fsp-close, .fsp2-pill,
+    .player-album-art-placeholder, .stats-card, .help-list,
+    .queue-current-track, .queue-tab-btn, .connection-indicator):is(*, :hover:not(:disabled), :active:not(:disabled)) {
+  background: none;
+  border-width: 1px;
+  border-style: solid;
+  border-color: transparent;
+  border-radius: 9px;
+  box-shadow: none;
+  text-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+:root[data-theme="psylorean"] :is(.btn-surface, .btn-secondary, .album-icon-btn, .artist-ext-link,
+    .queue-toggle-btn, .mp-filter-btn, .album-detail-back, .hero-nav-arrow,
+    .np-chip, .np-dash-toolbar-btn, .np-artist-tab, .fs-close, .fsp-close,
+    .fsp2-pill, .player-album-art-placeholder, .whats-new-banner,
+    .live-search-field-cluster, .queue-tab-btn):is(*, :hover:not(:disabled)) {
+  border-image: url("assets/field.webp") 44 fill / 12px / 0 stretch;
+  color: var(--lo-pale);
+}
+
+:root[data-theme="psylorean"] :is(.btn-primary, .hero-play-btn, .album-icon-btn--play, .settings-tab.active,
+    .np-artist-tab.is-active):is(*, :hover:not(:disabled)) {
+  border-image: url("assets/plate-orange.webp") 40 fill / 12px / 0 stretch;
+  color: #140a03;
+}
+
+:root[data-theme="psylorean"] .content-header .orbit-start-trigger.btn.btn:is(*, :hover:not(:disabled)) {
+  border-image: url("assets/field.webp") 44 fill / 12px / 0 stretch;
+  color: var(--lo-glow);
+  --accent: #ff9130;
+  --accent-2: #ff9130;
+}
+
+:root[data-theme="psylorean"] .connection-indicator {
+  align-self: center;
+  padding: 7px 13px 7px 11px;
+  border-image: url("assets/plate-card.webp") 40 fill / 10px / 0 stretch;
+}
+
+:root[data-theme="psylorean"] :is(.song-card, .album-card, .artist-card, .resume-card, .stats-card, .help-list) {
+  border-image: url("assets/plate-card.webp") 40 fill / 14px / 0 stretch;
+  border-radius: 11px;
+  box-shadow: var(--lo-drop);
+}
+
+:root[data-theme="psylorean"] .song-card-album-badge {
+  padding: 4px 11px;
+  border: 1px solid #636972;
+  border-radius: 999px;
+  background: #1b1c20;
+  color: var(--lo-pale);
+  font-size: 11.5px;
+}
+
+:root[data-theme="psylorean"] :is(.hero-meta .badge, .album-detail-badge, .album-detail-genre-pill, .np-dash-hero-badges .np-badge) {
+  padding: 3px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: linear-gradient(#ff8a30, #f77416);
+  color: #140a03;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+:root[data-theme="psylorean"] :is(.btn-surface, .btn-secondary, .btn-primary, .hero-play-btn,
+    .album-icon-btn, .hero-nav-arrow, .artist-ext-link, .song-card-album-badge,
+    .queue-toggle-btn, .mp-filter-btn, .album-detail-back, .np-chip,
+    .np-dash-toolbar-btn, .np-artist-tab, .queue-tab-btn):hover:not(:disabled) {
+  filter: brightness(1.14);
+}
+
+:root[data-theme="psylorean"] .artist-ext-link[style*="opacity"] {
+  opacity: 1 !important;
+}
+
+:root[data-theme="psylorean"] .artist-ext-link:is(*, :hover:not(:disabled)) {
+  border-image: url("assets/plate-card.webp") 40 fill / 10px / 0 stretch;
+  font-size: 13.5px;
+}
+
+:root[data-theme="psylorean"] .btn-sort-active.btn-sort-active.btn-sort-active.btn-sort-active:is(*, :hover:not(:disabled)) {
+  border-image: url("assets/plate-orange.webp") 40 fill / 12px / 0 stretch;
+  background: none;
+  color: #140a03 !important;
+}
+
+:root[data-theme="psylorean"] .btn-sort-active svg {
+  color: #140a03;
+}
+
+/* Every row starts with a steel rail. */
+
+:root[data-theme="psylorean"] :is(.album-row-header, .song-row-header) {
+  align-items: center;
+  box-sizing: border-box;
+  min-height: 38px;
+  padding: 0 32px 0 22px;
+  border: 0 solid transparent;
+  border-image: url("assets/rail.webp") 0 60 fill / 0 30px / 0 stretch;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, .7));
+}
+
+:root[data-theme="psylorean"]:not([data-font="opendyslexic"]) :is(.section-title, .section-title-link) {
+  font-size: 25px;
+}
+
+:root[data-theme="psylorean"] :is(.album-row-header, .song-row-header) :is(.section-title, .section-title-link):is(*, :hover) {
+  color: var(--lo-ink);
+  line-height: 36px;
+  text-shadow: var(--lo-emboss);
+}
+
+:root[data-theme="psylorean"] :is(.album-row-header, .song-row-header) :is(.section-title-chevron, .nav-btn svg) {
+  stroke-width: 3;
+}
+
+:root[data-theme="psylorean"] :is(.album-row-nav, .song-row-nav) .nav-btn:is(*, :hover:not(:disabled)) {
+  height: 32px;
+  background: none;
+  border-color: transparent;
+  box-shadow: none;
+  color: var(--lo-ink);
+  opacity: .9;
+}
+
+:root[data-theme="psylorean"] :is(.album-row-nav, .song-row-nav) .nav-btn svg {
+  width: 21px;
+  height: 21px;
+}
+
+:root[data-theme="psylorean"] :is(.album-row-nav, .song-row-nav) .nav-btn:last-child {
+  border-left: 1px solid rgba(0, 0, 0, .45);
+  border-radius: 0;
+}
+
+/* Cards */
+
+:root[data-theme="psylorean"] .song-card-info {
+  padding: 6px 6px 10px;
+}
+
+:root[data-theme="psylorean"] :is(.song-card-title, .song-card-artist) {
+  font-size: 13px;
+}
+
+:root[data-theme="psylorean"] :is(.song-card-title, .album-card-title, .artist-card-name) {
+  color: var(--card-title);
+  font-weight: 700;
+}
+
+:root[data-theme="psylorean"] :is(.song-card-artist, .album-card-artist, .artist-card-meta) {
+  color: var(--card-subtitle);
+}
+
+:root[data-theme="psylorean"] :is(.song-card-cover, .song-card-cover img) {
+  border-radius: 50%;
+}
+
+/* The cover reaches the very edge, so no bevel may peek out above it. */
+:root[data-theme="psylorean"] .album-card.album-card.album-card.album-card.album-card {
+  border-width: 0;
+}
+
+:root[data-theme="psylorean"] :is(.song-card, .album-card, .artist-card, .resume-card):hover {
+  box-shadow: 0 0 0 1px #8d949e, 0 4px 12px rgba(0, 0, 0, .6);
+}
+
+:root[data-theme="psylorean"] :is(.album-card--now-playing, .artist-card--now-playing) :is(.album-card-cover, .artist-card-avatar) {
+  outline: 0;
+}
+
+/* Drawn on the inside: the page's scroll area cuts off anything above the
+ * first row. */
+:root[data-theme="psylorean"] :is(.album-card--now-playing, .artist-card--now-playing):not(:focus-visible)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  border-radius: inherit;
+  pointer-events: none;
+  box-shadow: inset 0 0 0 2px #ff9130, inset 0 0 12px rgba(255, 145, 48, .5);
+}
+
+:root[data-theme="psylorean"] .album-card--now-playing .album-card-title {
+  color: var(--row-playing-text);
+}
+
+:root[data-theme="psylorean"]:not([data-square-corners]) .because-lead {
+  border-radius: 9px;
+}
+
+:root[data-theme="psylorean"] .because-lead {
+  box-shadow: 0 0 0 1px #6a717b, var(--lo-drop);
+}
+
+:root[data-theme="psylorean"] .because-lead:hover:not(:focus-visible)::after {
+  box-shadow: inset 0 0 0 2px #ff9130;
+}
+
+/* The row's cards before app 1.58.0 */
+:root[data-theme="psylorean"] .because-card:is(*, :hover) {
+  border: 1px solid transparent;
+  border-radius: 12px;
+  border-image: url("assets/plate-card.webp") 40 fill / 14px / 0 stretch;
+  background: none;
+  box-shadow: var(--lo-drop);
+}
+
+:root[data-theme="psylorean"] .because-card-bg {
+  opacity: .1;
+}
+
+/* Square corners setting: the same plate with straight edges */
+
+:root[data-theme="psylorean"][data-square-corners] :is(.album-card, .artist-card, .song-card, .resume-card, .because-card):is(*, :hover, :not(#lo)) {
+  border-image: url("assets/plate-square.webp") 40 fill / 14px / 0 stretch;
+}
+
+/* Featured album: the heart of the machine */
+
+:root[data-theme="psylorean"] :is(.hero, .hero-placeholder) {
+  background: var(--lo-machine) right center / auto 108% no-repeat, #050404;
+  box-shadow: inset 0 6px 8px -4px #000, inset 0 -6px 8px -4px #000;
+}
+
+:root[data-theme="psylorean"] .hero {
+  container-name: featured;
+  container-type: inline-size;
+}
+
+:root[data-theme="psylorean"] :is(.hero-bg-image, .hero-overlay) {
+  display: none;
+}
+
+/* The three tubes follow the bass. The app's analyzer canvas lies behind a
+   cut-out of the window: 128 bands in 128 pixels, stretched until one bass band
+   is as wide as a tube, and turned so that it grows from the hub along the left
+   tube. The display's edge halves the angle between the left and the lower
+   tube and reflects one into the other; the slot's edge is the middle of the
+   machine and reflects both to the right. Every tube fills square to its axis.
+   The blur gives the light a soft end and dissolves the thin peak caps.
+   The light is always on behind the glass. The shadows, each twice as long as
+   the one before, darken the rest of the tube above a bar. While the app holds
+   the analyzer the canvas is empty, casts no shadow and the tubes stay lit. */
+:root[data-theme="psylorean"] .hero > .hero-spectrum {
+  display: block;
+  z-index: 0;
+  top: 51.4px;
+  right: 347.7px;
+  width: 218.4px;
+  height: 263.3px;
+  overflow: hidden;
+  transition: opacity .5s;
+}
+
+:root[data-theme="psylorean"] .hero > .hero-spectrum:has(canvas) {
+  background: #fff4de;
+  -webkit-box-reflect: right;
+}
+
+/* The hub keeps glowing through quiet passages. */
+:root[data-theme="psylorean"] .hero > .hero-spectrum:has(canvas)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 100% 119px, #fff4de 5px, rgba(255, 244, 222, .55) 13px, transparent 30px);
+}
+
+:root[data-theme="psylorean"] .hero-spectrum > .hero-spectrum-display {
+  inset: 89px auto auto 68.4px;
+  width: 150px;
+  height: 130px;
+  overflow: hidden;
+  transform: rotate(57.3deg);
+  transform-origin: 150px 30px;
+}
+
+:root[data-theme="psylorean"] .hero-spectrum > .hero-spectrum-display:has(canvas) {
+  -webkit-box-reflect: right;
+}
+
+:root[data-theme="psylorean"] .hero-spectrum-display > canvas.psy-viz-canvas {
+  position: absolute;
+  left: 130px;
+  top: -120px;
+  width: 128px;
+  height: 250px;
+  transform: rotate(-122.7deg) scaleX(20);
+  transform-origin: 20px 150px;
+  clip-path: inset(0 0 100px);
+  -webkit-mask-image: linear-gradient(90deg, transparent 17.6px, #000 18.4px 21.6px, transparent 22.4px);
+  mask-image: linear-gradient(90deg, transparent 17.6px, #000 18.4px 21.6px, transparent 22.4px);
+  filter: brightness(0) invert(.89) sepia(.35) drop-shadow(0 0 0 #fff4de) drop-shadow(0 -2px 0 #343639) drop-shadow(0 -4px 0 #343639) drop-shadow(0 -8px 0 #343639) drop-shadow(0 -16px 0 #343639) drop-shadow(0 -32px 0 #343639) drop-shadow(0 -64px 0 #343639) drop-shadow(0 -128px 0 #343639) blur(7px);
+}
+
+:root[data-theme="psylorean"] .hero:has(> .hero-spectrum canvas)::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  top: 51.4px;
+  right: 125.5px;
+  width: 455.6px;
+  height: 263.3px;
+  background: url("assets/machine-tubes.webp") center / 100% 100% no-repeat;
+  pointer-events: none;
+  transition: opacity .5s;
+}
+
+:root[data-theme="psylorean"] .hero > .hero-content {
+  z-index: 2;
+}
+
+:root[data-theme="psylorean"]:is([data-perf-disable-animations="true"], [data-app-hidden="true"]) .hero:has(> .hero-spectrum canvas) > .hero-spectrum,
+:root[data-theme="psylorean"]:is([data-perf-disable-animations="true"], [data-app-hidden="true"]) .hero:has(> .hero-spectrum canvas)::after {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-theme="psylorean"] .hero > .hero-spectrum {
+    display: none;
+  }
+}
+
+:root[data-theme="psylorean"] .hero-nav {
+  background: transparent !important;
+  border: 0;
+  box-shadow: none;
+  pointer-events: none;
+  padding-inline: 11px;
+}
+
+:root[data-theme="psylorean"] .hero-nav .hero-nav-arrow {
+  pointer-events: auto;
+  width: 44px;
+  height: 44px;
+}
+
+:root[data-theme="psylorean"] .hero-content {
+  min-width: 0;
+}
+
+:root[data-theme="psylorean"] .hero-text {
+  min-width: 0;
+  max-width: min(520px, 100%);
+}
+
+:root[data-theme="psylorean"] :is(.hero-title, .hero-artist, .hero-eyebrow) {
+  text-shadow: 0 1px 3px #000, 0 0 12px rgba(0, 0, 0, .9);
+}
+
+:root[data-theme="psylorean"] .hero-title {
+  color: #f3f5f9;
+  line-height: 1.13;
+  overflow-wrap: anywhere;
+}
+
+:root[data-theme="psylorean"]:not([data-font="opendyslexic"]) .hero-title {
+  font-size: clamp(28px, 2.3vw, 50px);
+}
+
+:root[data-theme="psylorean"] .hero-eyebrow {
+  color: #ff9a2e;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .05em;
+}
+
+:root[data-theme="psylorean"] .hero-artist {
+  color: #d5dae2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+:root[data-theme="psylorean"] .hero-meta {
+  flex-wrap: wrap;
+  gap: 4px 8px;
+}
+
+:root[data-theme="psylorean"] .hero-text :is(.hero-play-btn, .btn) {
+  font-size: 16px;
+}
+
+:root[data-theme="psylorean"] .hero-dots {
+  pointer-events: none;
+}
+
+:root[data-theme="psylorean"] .hero-dot-active {
+  background: #ff8a1f;
+}
+
+@container featured (max-width: 1080px) {
+  :root[data-theme="psylorean"] .hero-content {
+    gap: 20px;
+    padding-inline: 58px;
+    background: linear-gradient(90deg, rgba(5, 4, 4, .86) 42%, transparent 66%);
+  }
+
+  :root[data-theme="psylorean"] .hero-cover {
+    width: clamp(136px, 21cqi, 200px);
+    height: clamp(136px, 21cqi, 200px);
+  }
+}
+
+@container featured (max-width: 760px) {
+  :root[data-theme="psylorean"] .hero-content {
+    background: rgba(5, 4, 4, .74);
+  }
+
+  :root[data-theme="psylorean"]:not([data-font="opendyslexic"]) .hero-title {
+    font-size: clamp(22px, 4.4cqi, 34px);
+  }
+}
+
+@container featured (max-width: 610px) {
+  :root[data-theme="psylorean"] .hero-content {
+    padding: 22px 42px 44px;
+    gap: 14px;
+    align-items: center;
+  }
+
+  :root[data-theme="psylorean"] .hero-cover {
+    width: clamp(82px, 21cqi, 128px);
+    height: clamp(82px, 21cqi, 128px);
+  }
+
+  :root[data-theme="psylorean"] .hero-nav {
+    padding-inline: 5px;
+  }
+
+  :root[data-theme="psylorean"] .hero-nav .hero-nav-arrow {
+    width: 30px;
+    height: 36px;
+  }
+
+  :root[data-theme="psylorean"] .hero-text > div:last-child {
+    gap: 8px !important;
+  }
+
+  :root[data-theme="psylorean"] .hero-text :is(.hero-play-btn, .btn) {
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+}
+
+@container featured (max-width: 435px) {
+  :root[data-theme="psylorean"] .hero-content {
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 14px 40px 35px;
+    gap: 9px;
+  }
+
+  :root[data-theme="psylorean"] .hero-cover {
+    width: 80px;
+    height: 80px;
+  }
+
+  :root[data-theme="psylorean"]:not([data-font="opendyslexic"]) .hero-title {
+    font-size: 20px;
+  }
+
+  :root[data-theme="psylorean"] :is(.hero-eyebrow, .hero-artist, .hero-meta) {
+    margin-bottom: 5px;
+  }
+}
+
+/* Album, artist and track pages keep the artwork behind the header. */
+
+:root[data-theme="psylorean"] .album-detail-header {
+  background: #0b0b0c;
+  box-shadow: inset 0 -1px 0 #4c5058;
+}
+
+:root[data-theme="psylorean"] :is(.album-detail-title, .album-detail-artist, .album-detail-artist-link, .album-detail-meta) {
+  text-shadow: 0 1px 3px #000;
+}
+
+:root[data-theme="psylorean"] :is(.album-detail-cover, .artist-detail-avatar, .np-dash-hero-cover, .np-dash-artist-image, .fsp-cover, .fs-art-wrap) {
+  box-shadow: 0 0 0 1px #0c0d0f, 0 0 0 4px #7b828c, 0 0 0 5px #0c0d0f, 0 7px 18px rgba(0, 0, 0, .6);
+}
+
+:root[data-theme="psylorean"] :is(.artist-bio-card, .album-notes, .settings-card, .np-info-card,
+    .psy-viz-panel:not(.fs-visualizer, .fsp-visualizer, .fsp2-visualizer)) {
+  background: linear-gradient(#292b30, #212327);
+  border: 1px solid #565c65;
+  border-radius: 11px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .12), var(--lo-drop);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+:root[data-theme="psylorean"] .settings-card[style*="var(--accent)"] {
+  border-color: #ff9130 !important;
+}
+
+:root[data-theme="psylorean"] .help-item {
+  background: transparent;
+  border-color: var(--row-divider);
+}
+
+:root[data-theme="psylorean"] :is(.tracks-hero, .np-dash-hero) {
+  background: linear-gradient(90deg, #070606 30%, rgba(7, 6, 6, .55) 62%, rgba(7, 6, 6, .2)), var(--lo-machine) right center / auto 130% no-repeat, #070606;
+  border: 1px solid #6a717b;
+  border-radius: 11px;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+:root[data-theme="psylorean"] .np-dash-hero-network {
+  background: rgba(8, 8, 9, .8);
+  border: 1px solid #4c5058;
+  border-radius: 9px;
+  padding: 13px 18px;
+}
+
+:root[data-theme="psylorean"]:not([data-font="opendyslexic"]) .np-card-title {
+  font-size: 18px;
+  text-transform: none;
+}
+
+:root[data-theme="psylorean"] .np-card-title {
+  color: var(--text-primary);
+}
+
+:root[data-theme="psylorean"] .np-dash-disc-tile.active .np-dash-disc-cover {
+  box-shadow: 0 0 0 2px #ff9130;
+}
+
+:root[data-theme="psylorean"] :is(.np-album-track, .np-dash-top-row).active {
+  background: var(--row-playing-bg);
+  box-shadow: inset 3px 0 #ff9130;
+}
+
+/* Queue */
+
+:root[data-theme="psylorean"] .queue-panel {
+  border: 0 solid transparent;
+  border-image: url("assets/plate-panel.webp") 66 fill / 23px / 0 stretch;
+}
+
+:root[data-theme="psylorean"] .queue-header {
+  padding: 0 16px 0 15px;
+  color: var(--lo-pale);
+}
+
+:root[data-theme="psylorean"] .queue-header > div:first-child {
+  height: 44px;
+  justify-content: center;
+}
+
+:root[data-theme="psylorean"] .queue-header > div:first-child > div:first-child {
+  position: relative;
+  box-sizing: border-box;
+  width: fit-content;
+  max-width: 100%;
+  height: 42px;
+  flex-wrap: wrap;
+  align-items: center !important;
+  align-content: center;
+  gap: 0 7px !important;
+  padding: 0 12px 0 31px;
+  border: 0 solid transparent;
+  border-image: url("assets/field.webp") 44 fill / 12px / 0 stretch;
+}
+
+/* The clock has a bay of its own, wide enough for hours. A long title pushes
+ * the track count onto a second line instead of pushing the clock away. */
+:root[data-theme="psylorean"] .queue-header > div:first-child > div:first-child:has(span[data-tooltip]) {
+  width: 100%;
+  padding-right: 125px;
+}
+
+:root[data-theme="psylorean"] .queue-header > div:first-child > div:first-child > button {
+  position: absolute;
+  left: 5px;
+  top: 9px;
+}
+
+:root[data-theme="psylorean"] .queue-header > div:first-child > div:first-child > span:not([data-tooltip]) {
+  color: #c9ced6 !important;
+  font-size: 12.5px !important;
+  line-height: 14px;
+}
+
+:root[data-theme="psylorean"] .queue-header .queue-action-btn:is(*, :hover) {
+  background: none;
+  border-color: transparent;
+  color: var(--lo-pale);
+}
+
+:root[data-theme="psylorean"] .queue-header > button:is(*, :hover) {
+  color: var(--lo-ink);
+}
+
+:root[data-theme="psylorean"] .queue-header > button svg {
+  width: 24px;
+  height: 24px;
+  stroke-width: 3;
+}
+
+:root[data-theme="psylorean"] .queue-header h2 {
+  min-width: 0;
+  max-width: 100%;
+  flex-shrink: 1 !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  line-height: 20px;
+  font-size: 15.5px !important;
+  letter-spacing: -.025em;
+}
+
+/* Segment clocks: amber above the queue, green and red beside the waveform */
+
+:root[data-theme="psylorean"] .queue-header span[data-tooltip],
+:root[data-theme="psylorean"] .player-waveform-section > .player-time {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0 solid transparent;
+  border-image: url("assets/display.webp") 56 fill / 13px / 0 stretch;
+  font-family: "Lorean Segment", var(--font-mono);
+  font-variant-numeric: normal;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+:root[data-theme="psylorean"] .queue-header span[data-tooltip] {
+  position: absolute;
+  right: 0;
+  top: -3px;
+  width: 124px;
+  height: 48px;
+  padding: 0;
+  letter-spacing: -.035em;
+  text-indent: -.6em;
+  color: #ffb000 !important;
+  font-size: 17.5px !important;
+  opacity: 1 !important;
+  text-shadow: 0 0 7px rgba(255, 150, 0, .8);
+}
+
+:root[data-theme="psylorean"] .player-waveform-section > .player-time {
+  flex: 0 0 auto;
+  height: 56px;
+  min-width: 84px;
+  padding: 0 14px;
+  color: #4dff1f;
+  font-size: 24px;
+  text-shadow: 0 0 7px rgba(60, 255, 20, .75);
+}
+
+:root[data-theme="psylorean"] .player-waveform-section > .player-time:last-child {
+  color: #ff3b26;
+  text-shadow: 0 0 7px rgba(255, 40, 20, .8);
+}
+
+:root[data-theme="psylorean"] .player-time-toggle .player-time-toggle__label {
+  flex: 0 0 auto;
+  width: auto;
+  min-width: 0;
+  font: inherit;
+  color: inherit;
+}
+
+:root[data-theme="psylorean"] .player-time-toggle__icon {
+  display: none;
+}
+
+:root[data-theme="psylorean"] .player-waveform-wrap {
+  box-sizing: border-box;
+  height: 60px;
+  padding: 14px 15px;
+  border: 0 solid transparent;
+  border-image: url("assets/trough.webp") 30 fill / 11px / 0 stretch;
+  filter: drop-shadow(0 1px 0 rgba(255, 255, 255, .25));
+}
+
+:root[data-theme="psylorean"] .queue-current-track {
+  margin: 2px 11px;
+  padding: 0;
+}
+
+:root[data-theme="psylorean"] .queue-current-track > div:has(.queue-current-cover) {
+  border: 0 solid transparent;
+  border-image: url("assets/field.webp") 44 fill / 12px / 0 stretch;
+}
+
+:root[data-theme="psylorean"] .sidebar-playlists-toggle svg {
+  color: var(--lo-ink);
+  stroke-width: 3;
+}
+
+:root[data-theme="psylorean"] .queue-current-track .queue-current-tech {
+  background: transparent;
+  border-color: transparent;
+  color: #c4defc;
+  font-size: 11.5px;
+  text-shadow: 0 1px 2px #000, 0 0 3px #000;
+}
+
+:root[data-theme="psylorean"] .queue-current-tech-rg {
+  color: #eef1f5;
+  font-size: 10.5px;
+  opacity: 1;
+}
+
+:root[data-theme="psylorean"] .queue-current-tech-rg-badge:is(*, :hover) {
+  background: #15161a;
+  border-color: #ff9130;
+  color: #ffa04a;
+}
+
+:root[data-theme="psylorean"] .queue-current-info h3 {
+  font-size: 15.5px;
+}
+
+:root[data-theme="psylorean"] .queue-current-sub {
+  color: #dfe3ea;
+  font-size: 13.5px;
+}
+
+:root[data-theme="psylorean"] .queue-toolbar {
+  gap: 4px;
+  background: transparent;
+  border-color: transparent;
+  height: 50px;
+}
+
+:root[data-theme="psylorean"] .queue-round-btn.queue-round-btn.queue-round-btn:is(*, :hover:not(:disabled)) {
+  width: 35px;
+  height: 35px;
+  background: url("assets/round.webp") center / contain no-repeat;
+  border-color: transparent;
+  box-shadow: none;
+  color: var(--lo-pale);
+}
+
+:root[data-theme="psylorean"] .queue-round-btn.queue-round-btn.queue-round-btn.active:is(*, :hover:not(:disabled)) {
+  color: var(--lo-glow);
+}
+
+:root[data-theme="psylorean"] .queue-toolbar-sep {
+  opacity: 0;
+}
+
+:root[data-theme="psylorean"] .queue-list-wrap {
+  margin: 4px 11px 9px;
+  padding: 12px 8px 20px;
+  background: none;
+  border: 0 solid transparent;
+  border-image: url("assets/flyer.webp") 52 fill / 20px / 0 stretch;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, .65));
+}
+
+:root[data-theme="psylorean"] :is(.queue-list, .queue-divider) {
+  background: transparent;
+  box-shadow: none;
+  border-color: transparent;
+}
+
+:root[data-theme="psylorean"] .queue-divider :is(span, div) {
+  color: #14110b !important;
+  font-size: 19px !important;
+  font-weight: 800 !important;
+  text-transform: none;
+}
+
+:root[data-theme="psylorean"] .queue-divider {
+  position: relative;
+  z-index: 1;
+  background: linear-gradient(90deg, #2b2417 40%, transparent 72%) 12px 100% / calc(100% - 24px) 1px no-repeat;
+}
+
+/* The heading is printed on the flyer: the paper reaches up behind it. */
+:root[data-theme="psylorean"] .queue-panel > .queue-divider {
+  height: 34px;
+  box-sizing: border-box;
+  margin: 12px 20px -46px;
+  padding: 0 16px;
+}
+
+:root[data-theme="psylorean"] .queue-panel > .queue-divider + .queue-list-wrap {
+  padding-top: 52px;
+}
+
+:root[data-theme="psylorean"] .queue-empty {
+  color: var(--text-primary);
+}
+
+:root[data-theme="psylorean"] .queue-item {
+  padding-block: 5px;
+  border-radius: 0;
+  box-shadow: 0 1px 0 rgba(90, 66, 24, .3);
+}
+
+:root[data-theme="psylorean"] .queue-item-title {
+  color: #14110b;
+  font-size: 14.5px;
+  font-weight: 750;
+  line-height: 1.25;
+}
+
+:root[data-theme="psylorean"] .queue-item-artist {
+  color: #2b251a;
+  font-size: 13px;
+}
+
+:root[data-theme="psylorean"] .queue-item-duration {
+  color: #14110b;
+  font-size: 14px;
+}
+
+:root[data-theme="psylorean"] .queue-item svg {
+  width: 17px;
+  height: 17px;
+  color: #14110b;
+}
+
+:root[data-theme="psylorean"] .queue-item.active {
+  background: var(--row-playing-bg);
+  box-shadow: inset 3px 0 #b34e00;
+}
+
+:root[data-theme="psylorean"] .queue-item.active .queue-item-title {
+  color: #7a3300;
+}
+
+:root[data-theme="psylorean"] :is(.lyrics-pane-wrap, .lyrics-pane-empty, .np-info, .np-info-empty) {
+  margin: 6px 11px 9px;
+  border: 0 solid transparent;
+  border-image: url("assets/field.webp") 44 fill / 14px / 0 stretch;
+}
+
+:root[data-theme="psylorean"] .lyrics-pane-footer {
+  background: transparent;
+}
+
+:root[data-theme="psylorean"] .lyrics-line {
+  color: var(--text-secondary);
+}
+
+:root[data-theme="psylorean"] .lyrics-line.completed {
+  color: var(--text-muted);
+}
+
+:root[data-theme="psylorean"] .lyrics-line.active {
+  color: #ffa04a;
+  text-shadow: 0 0 9px rgba(255, 140, 40, .45);
+}
+
+:root[data-theme="psylorean"] .queue-tab-bar {
+  background: transparent;
+  border-color: rgba(0, 0, 0, .5);
+  padding: 6px 12px;
+  gap: 12px;
+}
+
+:root[data-theme="psylorean"] .queue-tab-btn {
+  padding: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+:root[data-theme="psylorean"] .queue-tab-btn.active:is(*, :hover) {
+  color: var(--lo-glow);
+}
+
+/* Name of the playing playlist: a small dark label below the title */
+:root[data-theme="psylorean"] .queue-header > div:first-child > .truncate {
+  box-sizing: border-box;
+  align-self: flex-start;
+  max-width: 100%;
+  margin-top: 1px !important;
+  padding: 1px 8px;
+  border-radius: 4px;
+  background: #15161a;
+  color: var(--lo-pale) !important;
+  font-weight: 600;
+  line-height: 13px;
+}
+
+:root[data-theme="psylorean"] .queue-header > div:first-child:has(> .truncate) > div:first-child {
+  height: 38px;
+}
+
+:root[data-theme="psylorean"] .queue-header > div:first-child:has(> .truncate) span[data-tooltip] {
+  height: 42px;
+  top: -2px;
+}
+
+:root[data-theme="psylorean"] .queue-header > div:first-child:has(> .truncate) > div:first-child > button {
+  top: 7px;
+}
+
+:root[data-theme="psylorean"] .queue-header > div:first-child:has(> .truncate) {
+  height: 60px;
+}
+
+:root[data-theme="psylorean"] .np-info-empty {
+  color: var(--lo-pale);
+  opacity: 1;
+}
+
+/* Player: two panels, the volume on its own */
+
+:root[data-theme="psylorean"] .player-bar {
+  position: relative;
+  isolation: isolate;
+  background: #0c0d0f;
+  border-top: 0;
+  padding-inline: 26px;
+}
+
+:root[data-theme="psylorean"] .player-bar.floating {
+  position: fixed;
+}
+
+:root[data-theme="psylorean"] .player-bar::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  border: 0 solid transparent;
+  border-image: url("assets/plate-panel.webp") 66 fill / 24px / 0 stretch;
+}
+
+/* The buttons on the right come and go with the settings, so they keep one
+ * even pitch, and the joint between the two panels follows them: it hangs on
+ * the clock and never runs through a button. */
+:root[data-theme="psylorean"] .player-waveform-section ~ .player-btn {
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  margin: 0 -5px;
+  padding: 0;
+}
+
+:root[data-theme="psylorean"] .player-waveform-section ~ .player-volume-section {
+  margin-left: -3px;
+}
+
+:root[data-theme="psylorean"] .player-waveform-section ~ .player-playback-rate-btn {
+  overflow: visible;
+  font-size: 12.5px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+:root[data-theme="psylorean"] .player-playback-rate-btn--live {
+  color: #7a2f00;
+}
+
+@media (min-width: 1500px) {
+  :root[data-theme="psylorean"] .player-bar:not(.floating) .player-waveform-section {
+    position: relative;
+    margin-inline: 12px 32px;
+  }
+
+  :root[data-theme="psylorean"] .player-bar:not(.floating) .player-waveform-section::before,
+  :root[data-theme="psylorean"] .player-bar:not(.floating) .player-waveform-section::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: calc(50% - var(--player-height) / 2);
+    left: calc(100% - 23px);
+    box-sizing: border-box;
+    width: 48px;
+    height: var(--player-height);
+    pointer-events: none;
+    border: 0 solid transparent;
+    border-image: url("assets/plate-panel.webp") 66 fill / 24px 24px 24px 0 / 0 stretch;
+    mask-image: linear-gradient(to left, #000 22px, transparent);
+  }
+
+  :root[data-theme="psylorean"] .player-bar:not(.floating) .player-waveform-section::after {
+    left: calc(100% + 25px);
+    border-image-width: 24px 0 24px 24px;
+    mask-image: linear-gradient(to right, #000 22px, transparent);
+  }
+}
+
+:root[data-theme="psylorean"] .player-btn svg {
+  filter: drop-shadow(var(--lo-emboss));
+}
+
+:root[data-theme="psylorean"] .player-btn:not(.player-btn-primary) svg {
+  width: 23px;
+  height: 23px;
+  stroke-width: 2.9;
+}
+
+:root[data-theme="psylorean"] .player-btn.active {
+  color: #7a2f00;
+}
+
+/* Three light tubes behind glass; the app draws play and pause. */
+
+:root[data-theme="psylorean"] :is(.player-btn-primary, .mini-player__btn--primary, .mp-ctrl-play,
+    .fs-btn-play, .fsp2-btn-play):is(*, :hover, :active) {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+  color: #eef1f5;
+  filter: none;
+}
+
+:root[data-theme="psylorean"] :is(.player-btn-primary, .mini-player__btn--primary, .mp-ctrl-play,
+    .fs-btn-play, .fsp2-btn-play)::before {
+  content: "";
+  position: absolute;
+  inset: -12px;
+  z-index: -1;
+  background: url("assets/play.webp") center / contain no-repeat;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, .75));
+  pointer-events: none;
+}
+
+:root[data-theme="psylorean"] .player-btn-primary::before {
+  inset: -28px;
+}
+
+:root[data-theme="psylorean"] :is(.player-btn-primary, .mini-player__btn--primary, .mp-ctrl-play,
+    .fs-btn-play, .fsp2-btn-play):hover::before {
+  filter: brightness(1.22) drop-shadow(0 2px 3px rgba(0, 0, 0, .75));
+}
+
+:root[data-theme="psylorean"] :is(.player-btn-primary, .mini-player__btn--primary, .mp-ctrl-play,
+    .fs-btn-play, .fsp2-btn-play) > svg {
+  flex: none;
+  color: #eef1f5;
+  filter: drop-shadow(0 1px 2px #000);
+}
+
+:root[data-theme="psylorean"] .player-btn-primary {
+  margin-inline: 30px;
+}
+
+:root[data-theme="psylorean"] .player-btn-primary > svg {
+  width: 34px;
+  height: 34px;
+}
+
+:root[data-theme="psylorean"] .player-btn-primary:focus-visible {
+  outline-offset: 24px;
+  border-radius: 50%;
+}
+
+:root[data-theme="psylorean"] .player-btn-schedule-stack {
+  color: #eef1f5;
+}
+
+/* What is playing: pale lettering on a dark plate, readable at any size */
+:root[data-theme="psylorean"] .player-track-meta {
+  --text-muted: #8d949e;
+  --text-primary: #eef1f5;
+  --text-secondary: #d5dae2;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 78px;
+  padding: 3px 12px;
+  border: 0 solid transparent;
+  border-image: url("assets/field.webp") 44 fill / 12px / 0 stretch;
+}
+
+:root[data-theme="psylorean"] .player-track-name {
+  color: #f4f6f9;
+  font-size: 16.5px;
+  line-height: 1.25;
+}
+
+:root[data-theme="psylorean"] .player-track-artist:is(*, :hover) {
+  color: #dfe3ea;
+  font-size: 14px;
+  line-height: 1.25;
+  margin-top: 0;
+}
+
+:root[data-theme="psylorean"] .player-track-album {
+  color: #c9ced6;
+  font-size: 12.5px;
+  line-height: 1.25;
+  margin-top: 0;
+  opacity: 1;
+}
+
+:root[data-theme="psylorean"] .player-track-rating.player-track-rating {
+  margin-top: 1px;
+}
+
+:root[data-theme="psylorean"] .player-track-rating .star {
+  font-size: 14px;
+  line-height: 1.1;
+}
+
+/* Cover and plate share one height: 72px of artwork plus a 3px frame. */
+:root[data-theme="psylorean"] .player-track-info {
+  flex-basis: 346px;
+}
+
+:root[data-theme="psylorean"] .player-bar .player-album-art-wrap {
+  margin: 3px;
+}
+
+:root[data-theme="psylorean"] .player-bar :is(.player-album-art-wrap, .player-album-art, .player-album-art-placeholder) {
+  box-sizing: border-box;
+  width: 72px;
+  height: 72px;
+  min-width: 72px;
+  min-height: 72px;
+}
+
+:root[data-theme="psylorean"] .player-album-art-wrap {
+  box-shadow: 0 0 0 2px #0c0d0f, 0 0 0 3px #8d949e, 0 2px 5px rgba(0, 0, 0, .7);
+}
+
+:root[data-theme="psylorean"] :is(.player-volume-slider, .fs-volume-slider, .fsp-volume-slider, .fsp2-volume-slider)[type="range"] {
+  accent-color: var(--volume-accent);
+}
+
+/* Narrow windows: the waveform needs the room more than the clocks do. */
+
+@media (max-width: 1499px) {
+  :root[data-theme="psylorean"] .player-bar:not(.floating) {
+    gap: 14px;
+  }
+
+  :root[data-theme="psylorean"] .player-bar:not(.floating) .player-track-info {
+    flex-basis: 322px;
+  }
+
+  :root[data-theme="psylorean"] .player-waveform-section {
+    gap: 6px;
+    margin-inline: 0;
+  }
+
+  :root[data-theme="psylorean"] .player-waveform-section > .player-time {
+    height: 44px;
+    min-width: 58px;
+    padding: 0 9px;
+    font-size: 17px;
+  }
+
+  :root[data-theme="psylorean"] .player-waveform-wrap {
+    height: 48px;
+    padding: 12px 10px;
+  }
+
+  :root[data-theme="psylorean"] .player-btn-primary.player-btn-primary {
+    margin-inline: 24px;
+  }
+
+  :root[data-theme="psylorean"] .nav-link {
+    gap: 8px;
+  }
+
+  :root[data-theme="psylorean"]:not([data-sidebar-collapsed="true"]) .nav-link:not(.sidebar-playlist-item) > span:not([class]) {
+    padding-inline: 7px;
+    font-size: 12.5px;
+  }
+}
+
+/* Search, inputs, scrollbars */
+
+:root[data-theme="psylorean"] .live-search-input-wrap:is(*, :focus-within) {
+  background: none;
+  border-color: transparent;
+  box-shadow: none;
+}
+
+:root[data-theme="psylorean"] .live-search-field-cluster :is(input, svg) {
+  color: var(--lo-pale);
+  background-color: transparent;
+}
+
+:root[data-theme="psylorean"] .live-search-field-cluster input::placeholder {
+  color: #d5dae2;
+  opacity: 1;
+}
+
+:root[data-theme="psylorean"] :is(.input, .settings-search-input, .help-search, .album-track-toolbar-filter) {
+  background-color: var(--input-bg);
+  border-color: var(--input-border);
+  border-radius: 7px;
+  box-shadow: inset 0 1px 4px #000;
+}
+
+:root[data-theme="psylorean"] :is(.input:focus, .settings-search-input:focus, .help-search:focus-within) {
+  border-color: var(--input-focus-border);
+  box-shadow: 0 0 0 2px rgba(255, 145, 48, .3);
+}
+
+:root[data-theme="psylorean"] :is(input[type="checkbox"], input[type="radio"], input[type="range"]) {
+  accent-color: #ff8a1f;
+}
+
+:root[data-theme="psylorean"] .live-search-dropdown,
+:root[data-theme="psylorean"] .context-menu {
+  padding: 8px;
+  border-radius: 10px;
+}
+
+:root[data-theme="psylorean"] :is([role="tooltip"], .player-volume-pct) {
+  color: var(--lo-pale);
+  background: #1b1c20;
+  border-color: #7b828c;
+}
+
+:root[data-theme="psylorean"] .overlay-scroll__thumb {
+  background-color: var(--scrollbar-thumb);
+}
+
+:root[data-theme="psylorean"] .overlay-scroll__thumb:hover {
+  background-color: var(--scrollbar-thumb-hover);
+}
+
+:root[data-theme="psylorean"] * {
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+/* Mini player */
+
+:root[data-theme="psylorean"] .mini-player-shell {
+  background: var(--lo-steel) left top / 520px auto repeat, var(--bg-player);
+}
+
+:root[data-theme="psylorean"] .mini-player {
+  background: transparent;
+  padding: 12px 14px;
+}
+
+:root[data-theme="psylorean"] .mini-player__titlebar {
+  background: #1b1c20;
+  border-bottom: 1px solid #0c0d0f;
+}
+
+:root[data-theme="psylorean"] .mini-player__titlebar :is(.mini-player__titlebar-title, .mini-player__btn, button) {
+  color: var(--lo-pale);
+}
+
+:root[data-theme="psylorean"] .mini-player__btn {
+  color: var(--lo-ink);
+}
+
+:root[data-theme="psylorean"] .mini-player__meta-text {
+  padding: 2px 12px;
+  border: 0 solid transparent;
+  border-image: url("assets/field.webp") 44 fill / 12px / 0 stretch;
+}
+
+:root[data-theme="psylorean"] .mini-player__title {
+  color: #f4f6f9;
+}
+
+:root[data-theme="psylorean"] :is(.mini-player__artist, .mini-player__album, .mini-player__year) {
+  color: #d5dae2;
+}
+
+:root[data-theme="psylorean"]:not([data-font="opendyslexic"]) .mini-player__title {
+  font-size: 18px;
+}
+
+:root[data-theme="psylorean"] .mini-player__art {
+  border-radius: 6px;
+  box-shadow: 0 0 0 2px #0c0d0f, 0 0 0 3px #8d949e, 0 4px 10px rgba(0, 0, 0, .6);
+  margin: 3px;
+}
+
+:root[data-theme="psylorean"] .mini-player__toolbar {
+  border-bottom-color: #454a52;
+}
+
+:root[data-theme="psylorean"] .mini-player .mini-player__tool.mini-player__tool:is(*, :hover:not(:disabled)) {
+  background: none;
+  color: var(--lo-pale);
+  border: 1px solid transparent;
+  border-radius: 8px;
+  border-image: url("assets/field.webp") 44 fill / 9px / 0 stretch;
+}
+
+:root[data-theme="psylorean"] .mini-player .mini-player__tool.mini-player__tool--active:is(*, :hover:not(:disabled)) {
+  color: var(--lo-glow);
+}
+
+:root[data-theme="psylorean"] .mini-queue-wrap.overlay-scroll {
+  --accent: #7a3300;
+  --highlight: #7a3300;
+  --text-primary: #14110b;
+  --text-secondary: #2b251a;
+  --text-muted: #463c2a;
+  --row-hover: rgba(90, 66, 24, .14);
+  border: 0 solid transparent;
+  border-image: url("assets/flyer.webp") 52 fill / 18px / 0 stretch;
+  background: none;
+  padding: 10px 6px;
+  color: var(--text-primary);
+}
+
+:root[data-theme="psylorean"] .mini-queue__item--current {
+  background: rgba(200, 90, 0, .2);
+  box-shadow: inset 3px 0 #b34e00;
+}
+
+:root[data-theme="psylorean"] .mini-queue__item--current,
+:root[data-theme="psylorean"] .mini-queue__item--current * {
+  color: #7a3300;
+}
+
+:root[data-theme="psylorean"] .mini-player__controls {
+  gap: 20px;
+  min-height: 60px;
+}
+
+:root[data-theme="psylorean"] .mini-player__progress {
+  padding: 5px 12px;
+  border: 0 solid transparent;
+  border-image: url("assets/field.webp") 44 fill / 10px / 0 stretch;
+  color: var(--lo-pale);
+}
+
+:root[data-theme="psylorean"] .mini-player__progress-time {
+  color: var(--lo-pale);
+}
+
+:root[data-theme="psylorean"] .mini-player__progress-track {
+  height: 5px;
+  background: #50555e;
+}
+
+:root[data-theme="psylorean"] :is(.mini-player__progress-fill, .mini-player__volume-bar-fill, .mp-scrubber-fill, .fs-seekbar-played, .fsp2-progress-played) {
+  background: #ff8a1f;
+}
+
+@media (max-height: 330px) {
+  :root[data-theme="psylorean"] .mini-player {
+    gap: 6px;
+    padding: 8px 14px 6px;
+  }
+
+  :root[data-theme="psylorean"] .mini-player__toolbar {
+    padding: 2px 0 6px;
+  }
+
+  :root[data-theme="psylorean"] .mini-player__bottom {
+    gap: 4px;
+    padding-top: 2px;
+  }
+
+  :root[data-theme="psylorean"] .mini-player__controls {
+    min-height: 46px;
+  }
+
+  :root[data-theme="psylorean"] .mini-player__btn--primary::before {
+    inset: -7px;
+  }
+}
+
+@media (max-height: 257px) {
+  :root[data-theme="psylorean"] .mini-player__art {
+    flex-basis: 66px;
+    width: 66px;
+    height: 66px;
+  }
+
+  :root[data-theme="psylorean"] .mini-player__meta-text {
+    gap: 0;
+    line-height: 1.2;
+  }
+
+  :root[data-theme="psylorean"] .mini-player__title.mini-player__title {
+    font-size: 16px;
+  }
+
+  :root[data-theme="psylorean"] :is(.mini-player__artist, .mini-player__album, .mini-player__year) {
+    font-size: 11px;
+  }
+}
+
+/* Fullscreen */
+
+:root[data-theme="psylorean"] :is(.fs-player, .fsp, .fsp2-player) {
+  --dynamic-fs-accent: #ff9130;
+  background-color: var(--bg-deep);
+}
+
+:root[data-theme="psylorean"] :is(.fs-track-title, .fsp-title, .fsp2-pill-title) {
+  color: #f3f5f9;
+  text-shadow: 0 2px 6px #000;
+}
+
+:root[data-theme="psylorean"] :is(.fs-artist-name, .fs-artist-name-plain, .fsp-artist) {
+  color: #ffa04a;
+}
+
+:root[data-theme="psylorean"] :is(.fs-btn, .fsp-btn, .fsp2-btn) {
+  color: var(--lo-pale);
+}
+
+:root[data-theme="psylorean"] .fsp-btn.active {
+  color: #ff9130;
+}
+
+:root[data-theme="psylorean"] :is(.fs-btn-play, .fsp2-btn-play) {
+  margin-inline: 18px;
+}
+
+:root[data-theme="psylorean"] .fsp .fs-btn-play {
+  width: 52px;
+  height: 52px;
+}
+
+:root[data-theme="psylorean"] .fsp:not(.fsp--band) .fsp-foot,
+:root[data-theme="psylorean"] .fsp--band :is(.fsp-stage, .fsp-foot),
+:root[data-theme="psylorean"] :is(.fsp2-bar, .fsp2-lyrics-panel, .fsp-lyrics-overlay, .fsq-panel) {
+  background: #181a1c;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+:root[data-theme="psylorean"] .fsp--band :is(.fsp-stage, .fsp-foot),
+:root[data-theme="psylorean"] :is(.fsp2-bar, .fsp2-lyrics-panel, .fsp-lyrics-overlay, .fsq-panel) {
+  border: 1px solid #7b828c;
+  border-radius: 12px;
+}
+
+:root[data-theme="psylorean"] .fsp:not(.fsp--band) .fsp-foot {
+  border-top: 2px solid #7b828c;
+}
+
+:root[data-theme="psylorean"] .fsq-backdrop.fsq-backdrop.fsq-backdrop {
+  background: transparent;
+}
+
+:root[data-theme="psylorean"] .fsp-stars {
+  color: #ffb15c;
+}
+
+/* The badge sits on a dark disc over the artwork. */
+:root[data-theme="psylorean"] .now-playing-marker--cover {
+  color: #ffb15c;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-theme="psylorean"] :is(.player-btn-primary, .hero-nav-arrow, .hero-play-btn, .song-card, .album-card, .artist-card, .nav-link) {
+    transition: none;
+  }
+}
