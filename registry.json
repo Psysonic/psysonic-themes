@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T17:38:18.176Z",
+  "generatedAt": "2026-12-31T11:37:03.183Z",
   "themes": [
     {
       "id": "aero-glass",
@@ -495,6 +495,143 @@
       "css": "themes/dzr0/theme.css",
       "thumbnail": "themes/dzr0/thumbnail.webp",
       "updatedAt": "2026-06-07T19:05:13+02:00"
+    },
+    {
+      "id": "embervault",
+      "name": "Embervault",
+      "author": "Psychotoxical",
+      "version": "1.0.0",
+      "description": "Inspired by The Lord of the Rings. A painted hall beneath the mountain, framed in dark slate, hammered iron and antique gold, with an ember-lit gemstone as the play button.",
+      "mode": "dark",
+      "tags": [
+        "dark",
+        "fantasy",
+        "gold",
+        "textured"
+      ],
+      "minAppVersion": "1.51.0",
+      "animated": true,
+      "assets": [
+        {
+          "path": "themes/embervault/assets/boss.webp",
+          "bytes": 6536
+        },
+        {
+          "path": "themes/embervault/assets/corner-bl.webp",
+          "bytes": 3470
+        },
+        {
+          "path": "themes/embervault/assets/corner-br.webp",
+          "bytes": 3422
+        },
+        {
+          "path": "themes/embervault/assets/corner-large-bl.webp",
+          "bytes": 10182
+        },
+        {
+          "path": "themes/embervault/assets/corner-large-br.webp",
+          "bytes": 10256
+        },
+        {
+          "path": "themes/embervault/assets/corner-tr.webp",
+          "bytes": 3458
+        },
+        {
+          "path": "themes/embervault/assets/corner.webp",
+          "bytes": 3290
+        },
+        {
+          "path": "themes/embervault/assets/edge-gold.svg",
+          "bytes": 317
+        },
+        {
+          "path": "themes/embervault/assets/gem.webp",
+          "bytes": 19020
+        },
+        {
+          "path": "themes/embervault/assets/gold.webp",
+          "bytes": 14094
+        },
+        {
+          "path": "themes/embervault/assets/hall.webp",
+          "bytes": 181182
+        },
+        {
+          "path": "themes/embervault/assets/plate-active.webp",
+          "bytes": 22842
+        },
+        {
+          "path": "themes/embervault/assets/plate-bronze.webp",
+          "bytes": 13736
+        },
+        {
+          "path": "themes/embervault/assets/plate-card.webp",
+          "bytes": 22698
+        },
+        {
+          "path": "themes/embervault/assets/plate-chip.webp",
+          "bytes": 9290
+        },
+        {
+          "path": "themes/embervault/assets/plate-gold.webp",
+          "bytes": 29152
+        },
+        {
+          "path": "themes/embervault/assets/plate-iron.webp",
+          "bytes": 16848
+        },
+        {
+          "path": "themes/embervault/assets/plate-pill.webp",
+          "bytes": 6830
+        },
+        {
+          "path": "themes/embervault/assets/plate-square.webp",
+          "bytes": 16580
+        },
+        {
+          "path": "themes/embervault/assets/rail.webp",
+          "bytes": 12568
+        },
+        {
+          "path": "themes/embervault/assets/ridge-divider.webp",
+          "bytes": 14932
+        },
+        {
+          "path": "themes/embervault/assets/ridge-header.webp",
+          "bytes": 15282
+        },
+        {
+          "path": "themes/embervault/assets/ridge-player.webp",
+          "bytes": 9918
+        },
+        {
+          "path": "themes/embervault/assets/serif-cyrillic.woff2",
+          "bytes": 35452
+        },
+        {
+          "path": "themes/embervault/assets/serif-latin-ext.woff2",
+          "bytes": 41456
+        },
+        {
+          "path": "themes/embervault/assets/serif-latin.woff2",
+          "bytes": 53996
+        },
+        {
+          "path": "themes/embervault/assets/slate.webp",
+          "bytes": 55270
+        },
+        {
+          "path": "themes/embervault/assets/steel.webp",
+          "bytes": 3628
+        },
+        {
+          "path": "themes/embervault/assets/title-latin.woff2",
+          "bytes": 16012
+        }
+      ],
+      "css": "themes/embervault/theme.css",
+      "thumbnail": "themes/embervault/thumbnail.webp",
+      "updatedAt": "2026-12-31T12:36:38+01:00"
     },
     {
       "id": "eternia",
@@ -2385,7 +2522,7 @@
       ],
       "css": "themes/w98/theme.css",
       "thumbnail": "themes/w98/thumbnail.webp",
-      "updatedAt": "2026-12-28T18:37:55+01:00"
+      "updatedAt": "2026-12-28T17:38:18Z"
     },
     {
       "id": "winmedplayer",
