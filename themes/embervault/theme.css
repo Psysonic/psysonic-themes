@@ -2566,3 +2566,40 @@
   border-radius: 14px;
   border-image: url("assets/plate-bronze.webp") 44 / 17px / 0 stretch;
 }
+
+/* The playing card carries its gold setting on the inside: the page's scroll
+   area cuts off anything painted above the first row. */
+
+:root[data-theme="embervault"] :is(.album-card--now-playing, .artist-card--now-playing):not(:focus-visible)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  border-radius: inherit;
+  pointer-events: none;
+  box-shadow:
+    inset 0 0 0 2px #c08f4c,
+    inset 0 0 0 3px #1a130a,
+    inset 0 0 14px 1px rgba(255, 148, 38, .3);
+}
+
+:root[data-theme="embervault"] .album-card--now-playing.album-card--now-playing.album-card--now-playing.album-card--now-playing.album-card--now-playing,
+:root[data-theme="embervault"] .artist-card--now-playing.artist-card--now-playing.artist-card--now-playing.artist-card--now-playing.artist-card--now-playing {
+  box-shadow:
+    0 0 15px 1px rgba(255, 148, 38, .38),
+    0 3px 8px rgba(0, 0, 0, .6);
+}
+
+/* The artist picture that leads the "Because you listened" row */
+
+:root[data-theme="embervault"]:not([data-square-corners]) .because-lead {
+  border-radius: 9px;
+}
+
+:root[data-theme="embervault"] .because-lead {
+  box-shadow: 0 2px 3px rgba(0, 0, 0, .55), 0 5px 10px rgba(0, 0, 0, .38);
+}
+
+:root[data-theme="embervault"] .because-lead:hover:not(:focus-visible)::after {
+  box-shadow: inset 0 0 0 1px #c6a16c;
+}
