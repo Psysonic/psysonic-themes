@@ -2,7 +2,7 @@
   "id": "gw1-elementalist",
   "name": "Prophecies — Elementalist",
   "author": "Psysonic",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Inspired by Guild Wars (2005). The Prophecies theme in the Elementalist's red: armour-violet surfaces, an engraved display face, and the profession's colour on the trim.",
   "mode": "dark",
   "tags": [
@@ -12,6 +12,9 @@
     "fantasy"
   ],
   "changelog": {
+    "1.0.1": [
+      "The artist picture that leads \"Because you listened\" from app 1.58.0 on matches the theme."
+    ],
     "1.0.0": [
       "Profession variant of Prophecies in the Elementalist's red.",
       "The accent is lightened from the profession's own colour so links and titles stay readable on a dark surface."

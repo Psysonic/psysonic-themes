@@ -331,7 +331,8 @@ html[data-theme='gw1']:not([data-font='opendyslexic']) {
  * animation here. */
 [data-theme='gw1'] .album-card::after,
 [data-theme='gw1'] .artist-card::after,
-[data-theme='gw1'] .because-card::after {
+[data-theme='gw1'] .because-card::after,
+[data-theme='gw1'] .because-lead::after {
   content: '';
   position: absolute;
   inset: 0;
@@ -350,6 +351,13 @@ html[data-theme='gw1']:not([data-font='opendyslexic']) {
 /* The recommendation cards are far wider than a grid tile, so the brackets need
  * more length to read as a frame rather than as four specks in the corners. */
 [data-theme='gw1'] .because-card::after {
+  background-size: 34px 34px;
+}
+
+/* Artist picture that leads the "Because you listened" row (app 1.58.0 and
+ * newer): the brackets sit inside the rounded corners, which would cut them. */
+[data-theme='gw1'] .because-lead::after {
+  background-position: top 8px left 8px, top 8px right 8px, bottom 8px left 8px, bottom 8px right 8px;
   background-size: 34px 34px;
 }
 
