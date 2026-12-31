@@ -1,0 +1,20 @@
+{
+  "id": "golden-vale",
+  "name": "Golden Vale",
+  "author": "Psychotoxical",
+  "version": "1.0.0",
+  "description": "A painted valley in morning light. The sidebar is a page in a bound travel book, the queue a parchment scroll, set in carved wood, sage paper and old gold.",
+  "mode": "light",
+  "minAppVersion": "1.51.0",
+  "tags": [
+    "light",
+    "fantasy",
+    "parchment",
+    "textured"
+  ],
+  "changelog": {
+    "1.0.0": [
+      "Initial release"
+    ]
+  }
+}
