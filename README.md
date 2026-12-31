@@ -74,6 +74,78 @@ kills both arrows. Use the `--rail-shadow-room` token (see
 room instead, and leave `overflow` alone. More recurring gotchas like this are
 collected on the wiki's **[FAQ](https://github.com/Psysonic/psysonic-themes/wiki/FAQ)**.
 
+### Surfaces to check
+
+Recolouring the tokens reaches every part of the app. Your own shapes, frames and
+images do not: some surfaces have their own CSS and need their own rules. Look at
+each of these before you open a pull request.
+
+| Surface | Start with |
+|---|---|
+| All music cards | `.card`; for one kind only: `.album-card`, `.song-card`, `.artist-card`, `.resume-card` |
+| Artist picture in Because You Listened (app ≥ 1.58.0) | `.because-lead`, `.because-lead-art`, `.because-lead-label` |
+| The album or artist that is playing | `.album-card--now-playing`, `.artist-card--now-playing` |
+| Now Playing page | `.np-dash-hero`, `.np-info-card`, `.np-chip`, `.np-dash-toolbar-btn`, `.psy-viz-panel` |
+| Mini player | `.mini-player-shell`, `.mini-player__*`, `.mini-queue-wrap` |
+| Fullscreen player: Minimal | `.fsp` |
+| Fullscreen player: Minimal Enhanced | `.fsp--band` |
+| Fullscreen player: Immersive | `.fs-player` |
+| Fullscreen player: Prism | `.fsp2-player` |
+| Fullscreen queue and lyrics | `.fsq-panel`, `.fsp-lyrics-overlay`, `.fsp2-lyrics-panel` |
+
+**Cards.** From app 1.58.0 on, `.card` holds the surface, edge, rounding and hover of
+every music card. The edge is an inset `box-shadow`, and on hover the app repeats the
+card's `box-shadow` above the cover. In older versions, artist, playlist and radio
+cards do not have the `.card` class, artist cards use a `border`, and Because You
+Listened uses its own `.because-card`. If your theme supports those versions, name
+these cards as well. Rules for `.because-card` do nothing from 1.58.0 on.
+
+**Rings and glows.** Draw anything that must stay visible inside the card. The page's
+scroll area cuts off what is painted above the first row, so an outer ring loses its
+top edge there. An inset `box-shadow` on the card itself ends up under the cover; put
+it on `::after`:
+
+```css
+[data-theme='<id>'] .album-card--now-playing:not(:focus-visible)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  border-radius: inherit;
+  pointer-events: none;
+  box-shadow: inset 0 0 0 2px var(--accent);
+}
+```
+
+Keep `:not(:focus-visible)`: the app draws its keyboard focus ring on the same
+pseudo-element.
+
+**Display fonts.** Many have a single weight, and the browser then fakes the bold one,
+which looks smeared. Set `font-synthesis: none` where you use such a font.
+
+**Mini player.** It runs in its own small window. Check it with the queue open and
+closed, and at its smallest size (320×240), where extra padding cuts off the
+progress bar.
+
+**Fullscreen queue.** Leave `.fsq-backdrop` transparent. It covers the whole
+player and only catches the click that closes the queue.
+
+#### Square corners
+
+Users can switch cards and covers to square corners in the settings. The app then
+sets `data-square-corners` on the same element as `data-theme` and removes the
+`border-radius` of cards and covers. It does not touch `border-image`, so a rounded
+frame image stays rounded around a square cover. If your cards use one, add a
+square version:
+
+```css
+[data-theme='<id>'][data-square-corners] .card {
+  border-image-source: url("assets/card-square.webp");
+}
+```
+
+Check your theme with the setting on and off.
+
 ### Spectrum analyzer in the hero (optional, app ≥ 1.58.0)
 
 The Mainstage hero has an empty slot for a live spectrum analyzer. It is hidden
