@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:14:25.693Z",
+  "generatedAt": "2026-12-31T16:02:06.346Z",
   "themes": [
     {
       "id": "aero-glass",
@@ -2233,6 +2233,147 @@
       "css": "themes/psychowave/theme.css",
       "thumbnail": "themes/psychowave/thumbnail.webp",
       "updatedAt": "2026-07-05T23:57:07+02:00"
+    },
+    {
+      "id": "psylorean",
+      "name": "PsyLorean",
+      "author": "Psychotoxical",
+      "version": "1.0.0",
+      "description": "A home-built time machine from the eighties. Brushed steel and loose wiring, embossed labels, glowing segment clocks and three light tubes behind glass.",
+      "mode": "dark",
+      "tags": [
+        "dark",
+        "retro",
+        "80s",
+        "textured"
+      ],
+      "minAppVersion": "1.51.0",
+      "changelog": {
+        "1.0.0": [
+          "Initial release"
+        ]
+      },
+      "assets": [
+        {
+          "path": "themes/psylorean/assets/cables.webp",
+          "bytes": 23922
+        },
+        {
+          "path": "themes/psylorean/assets/cover-plate.webp",
+          "bytes": 3344
+        },
+        {
+          "path": "themes/psylorean/assets/display.webp",
+          "bytes": 12548
+        },
+        {
+          "path": "themes/psylorean/assets/field.webp",
+          "bytes": 12118
+        },
+        {
+          "path": "themes/psylorean/assets/flyer.webp",
+          "bytes": 66006
+        },
+        {
+          "path": "themes/psylorean/assets/label-cyrillic.woff2",
+          "bytes": 8780
+        },
+        {
+          "path": "themes/psylorean/assets/label-latin-ext.woff2",
+          "bytes": 13560
+        },
+        {
+          "path": "themes/psylorean/assets/label-latin.woff2",
+          "bytes": 15912
+        },
+        {
+          "path": "themes/psylorean/assets/label.webp",
+          "bytes": 7462
+        },
+        {
+          "path": "themes/psylorean/assets/lamp-off.webp",
+          "bytes": 3564
+        },
+        {
+          "path": "themes/psylorean/assets/lamp-on.webp",
+          "bytes": 3298
+        },
+        {
+          "path": "themes/psylorean/assets/machine-tubes.webp",
+          "bytes": 97038
+        },
+        {
+          "path": "themes/psylorean/assets/machine.webp",
+          "bytes": 111096
+        },
+        {
+          "path": "themes/psylorean/assets/plate-card.webp",
+          "bytes": 12760
+        },
+        {
+          "path": "themes/psylorean/assets/plate-orange.webp",
+          "bytes": 2752
+        },
+        {
+          "path": "themes/psylorean/assets/plate-panel.webp",
+          "bytes": 138662
+        },
+        {
+          "path": "themes/psylorean/assets/plate-square.webp",
+          "bytes": 10848
+        },
+        {
+          "path": "themes/psylorean/assets/play.webp",
+          "bytes": 19150
+        },
+        {
+          "path": "themes/psylorean/assets/rail.webp",
+          "bytes": 22760
+        },
+        {
+          "path": "themes/psylorean/assets/round.webp",
+          "bytes": 2994
+        },
+        {
+          "path": "themes/psylorean/assets/sans-cyrillic.woff2",
+          "bytes": 19804
+        },
+        {
+          "path": "themes/psylorean/assets/sans-italic-cyrillic.woff2",
+          "bytes": 8472
+        },
+        {
+          "path": "themes/psylorean/assets/sans-italic-latin-ext.woff2",
+          "bytes": 59924
+        },
+        {
+          "path": "themes/psylorean/assets/sans-italic-latin.woff2",
+          "bytes": 16704
+        },
+        {
+          "path": "themes/psylorean/assets/sans-latin-ext.woff2",
+          "bytes": 167692
+        },
+        {
+          "path": "themes/psylorean/assets/sans-latin.woff2",
+          "bytes": 44820
+        },
+        {
+          "path": "themes/psylorean/assets/segment.woff2",
+          "bytes": 5168
+        },
+        {
+          "path": "themes/psylorean/assets/steel.webp",
+          "bytes": 67280
+        },
+        {
+          "path": "themes/psylorean/assets/trough.webp",
+          "bytes": 24704
+        }
+      ],
+      "css": "themes/psylorean/theme.css",
+      "thumbnail": "themes/psylorean/thumbnail.webp",
+      "updatedAt": "2026-12-31T17:01:44+01:00"
     },
     {
       "id": "psysonic-deco",
