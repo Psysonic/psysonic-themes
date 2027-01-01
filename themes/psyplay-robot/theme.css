@@ -202,23 +202,22 @@
   color: #ffffff;
 }
 
-/* Header "Live" button: make it look like its neighbour, the "Orbit" button.
-   Orbit is left completely native. Measured from screenshots, Orbit rests on a warm
-   near-white fill with a thin soft border and an orange label, and on hover takes a
-   pale orange tint with a slightly darker border. Live gets the same treatment. */
-[data-theme='psyplay-robot'] button[class*='live' i],
-[data-theme='psyplay-robot'] a[class*='live' i] {
-  background: #fef4f3;
-  border-color: #d9cbc9;
-  color: #ff5722;
+/* Header "Live" button: same accent styling the app gives its neighbour, "Orbit"
+   (.orbit-start-trigger). Orbit itself is left native. */
+[data-theme='psyplay-robot'] .now-playing-dropdown__trigger {
+  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--bg-hover));
 }
-[data-theme='psyplay-robot'] button[class*='live' i]:hover,
-[data-theme='psyplay-robot'] a[class*='live' i]:hover {
-  background: #f4dcd6;
-  border-color: #c59d93;
-  color: #ff5722;
+[data-theme='psyplay-robot'] .now-playing-dropdown__trigger:hover {
+  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 70%, transparent);
+  background: color-mix(in srgb, var(--accent) 10%, var(--bg-hover));
+  box-shadow: 0 0 12px -3px color-mix(in srgb, var(--accent) 55%, transparent);
 }
-[data-theme='psyplay-robot'] button[class*='live' i] span:not([class*='badge' i]):not([class*='count' i]),
-[data-theme='psyplay-robot'] a[class*='live' i] span:not([class*='badge' i]):not([class*='count' i]) {
-  color: inherit;
+
+/* Song lists (search results, Tracks): on the song that is already playing, the app keeps
+   the play triangle accent-coloured on hover, so it vanishes into the accent circle.
+   Give it the same white triangle every other row gets. */
+[data-theme='psyplay-robot'] .song-list-row.is-current .song-list-row-btn--play:hover {
+  color: var(--text-on-accent);
 }
