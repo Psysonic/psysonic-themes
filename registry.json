@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T16:02:06.346Z",
+  "generatedAt": "2027-01-01T20:27:13.433Z",
   "themes": [
     {
       "id": "aero-glass",
@@ -2394,6 +2394,151 @@
       "css": "themes/psysonic-deco/theme.css",
       "thumbnail": "themes/psysonic-deco/thumbnail.webp",
       "updatedAt": "2026-08-08T03:16:35Z"
+    },
+    {
+      "id": "pulp-sonic",
+      "name": "Pulp Sonic",
+      "author": "Psychotoxical",
+      "version": "1.0.0",
+      "description": "A dog-eared paperback from a late-night newsstand. Yellowed paper, cracked black covers, loud yellow lettering printed over red, and a queue typed on a torn-off sheet.",
+      "mode": "light",
+      "tags": [
+        "light",
+        "retro",
+        "paper",
+        "textured"
+      ],
+      "minAppVersion": "1.51.0",
+      "changelog": {
+        "1.0.0": [
+          "Initial release"
+        ]
+      },
+      "assets": [
+        {
+          "path": "themes/pulp-sonic/assets/board.webp",
+          "bytes": 11204
+        },
+        {
+          "path": "themes/pulp-sonic/assets/brand.webp",
+          "bytes": 7578
+        },
+        {
+          "path": "themes/pulp-sonic/assets/card-square.webp",
+          "bytes": 38302
+        },
+        {
+          "path": "themes/pulp-sonic/assets/card.webp",
+          "bytes": 41190
+        },
+        {
+          "path": "themes/pulp-sonic/assets/holes.webp",
+          "bytes": 1018
+        },
+        {
+          "path": "themes/pulp-sonic/assets/note.webp",
+          "bytes": 98160
+        },
+        {
+          "path": "themes/pulp-sonic/assets/paper-queue.webp",
+          "bytes": 102566
+        },
+        {
+          "path": "themes/pulp-sonic/assets/paper.webp",
+          "bytes": 267978
+        },
+        {
+          "path": "themes/pulp-sonic/assets/plate-worn.webp",
+          "bytes": 46394
+        },
+        {
+          "path": "themes/pulp-sonic/assets/plate.webp",
+          "bytes": 51524
+        },
+        {
+          "path": "themes/pulp-sonic/assets/play.webp",
+          "bytes": 5168
+        },
+        {
+          "path": "themes/pulp-sonic/assets/player.webp",
+          "bytes": 35044
+        },
+        {
+          "path": "themes/pulp-sonic/assets/queue-low.webp",
+          "bytes": 6400
+        },
+        {
+          "path": "themes/pulp-sonic/assets/queue-mid.webp",
+          "bytes": 14828
+        },
+        {
+          "path": "themes/pulp-sonic/assets/queue-top.webp",
+          "bytes": 14222
+        },
+        {
+          "path": "themes/pulp-sonic/assets/sans-cyrillic.woff2",
+          "bytes": 16416
+        },
+        {
+          "path": "themes/pulp-sonic/assets/sans-latin-ext.woff2",
+          "bytes": 144040
+        },
+        {
+          "path": "themes/pulp-sonic/assets/sans-latin.woff2",
+          "bytes": 38904
+        },
+        {
+          "path": "themes/pulp-sonic/assets/sidebar.webp",
+          "bytes": 78998
+        },
+        {
+          "path": "themes/pulp-sonic/assets/spine.webp",
+          "bytes": 148286
+        },
+        {
+          "path": "themes/pulp-sonic/assets/staple.webp",
+          "bytes": 5272
+        },
+        {
+          "path": "themes/pulp-sonic/assets/strip.webp",
+          "bytes": 54594
+        },
+        {
+          "path": "themes/pulp-sonic/assets/tape.webp",
+          "bytes": 6410
+        },
+        {
+          "path": "themes/pulp-sonic/assets/tear.webp",
+          "bytes": 47896
+        },
+        {
+          "path": "themes/pulp-sonic/assets/title-cyrillic.woff2",
+          "bytes": 8264
+        },
+        {
+          "path": "themes/pulp-sonic/assets/title-latin-ext.woff2",
+          "bytes": 14636
+        },
+        {
+          "path": "themes/pulp-sonic/assets/title-latin.woff2",
+          "bytes": 23752
+        },
+        {
+          "path": "themes/pulp-sonic/assets/type-cyrillic.woff2",
+          "bytes": 8064
+        },
+        {
+          "path": "themes/pulp-sonic/assets/type-latin-ext.woff2",
+          "bytes": 12132
+        },
+        {
+          "path": "themes/pulp-sonic/assets/type-latin.woff2",
+          "bytes": 18800
+        }
+      ],
+      "css": "themes/pulp-sonic/theme.css",
+      "thumbnail": "themes/pulp-sonic/thumbnail.webp",
+      "updatedAt": "2027-01-01T21:26:56+01:00"
     },
     {
       "id": "readit",
