@@ -1,0 +1,191 @@
+/* PsyPlay Robot Night — PsyPlay Robot after lights-out: warm dark grey content, orange sidebar, black player bar */
+[data-theme='psyplay-robot-night'] {
+  color-scheme: dark;
+  font-family: Roboto, 'Product Sans', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+
+  /* Accent — a touch lighter than daytime Robot so orange text reads on grey */
+  --accent: #ff6a3a;
+  --accent-dim: rgba(255, 106, 58, 0.16);
+  --accent-glow: rgba(255, 106, 58, 0.35);
+  --accent-2: #ffab40;
+
+  /* Surfaces — dark greys with a slight warmth, so they sit well beside the orange */
+  --bg-app: #2b2928;
+  --bg-sidebar: #32302f;
+  --bg-card: #383534;
+  --bg-hover: #43403e;
+  --bg-elevated: #3f3c3a;
+  --bg-player: #000000;
+  --bg-deep: #232120;
+  --bg-glass: rgba(43, 41, 40, 0.88);
+
+  /* Borders */
+  --border: #4b4745;
+  --border-subtle: #3b3836;
+
+  /* Text */
+  --text-primary: #f3f0ee;
+  --text-secondary: #c9c3bf;
+  --text-muted: #afa8a4;
+  --text-on-accent: #ffffff;
+
+  /* Status */
+  --danger: #f28b82;
+  --positive: #45a86b;
+  --warning: #fdd663;
+  --highlight: #fdd663;
+
+  --select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23c9c3bf' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+
+  /* Waveform + player text — same as daytime Robot, the bar is black in both */
+  --volume-accent: #ff5722;
+  --waveform-played: #ff5722;
+  --waveform-unplayed: #707070;
+  --waveform-buffered: #7a3f2b;
+  --player-title: #ffffff;
+  --player-artist: #b3b3b3;
+
+  /* Logo: white gradient so it stays readable on the orange sidebar */
+  --logo-color-start: #ffffff;
+  --logo-color-end: #fff1e6;
+
+  /* Side panels (the left sidebar overrides these below) */
+  --sidebar-item-hover: rgba(255, 255, 255, 0.07);
+  --sidebar-item-active-bg: rgba(255, 106, 58, 0.16);
+  --sidebar-item-active-text: #ff6a3a;
+  --sidebar-text: #f3f0ee;
+  --sidebar-trigger-bg: #43403e;
+  --sidebar-border: #3b3836;
+
+  /* Player bar */
+  --player-control: #e0e0e0;
+  --player-control-hover: #ffffff;
+  --player-control-hover-bg: rgba(255, 255, 255, 0.12);
+  --player-time-toggle-hover: #262626;
+  --player-time-toggle-active: #333333;
+  --player-border: #1f1f1f;
+
+  /* Rows / tracklists */
+  --row-hover: rgba(255, 255, 255, 0.06);
+  --row-playing-bg: rgba(255, 106, 58, 0.16);
+  --row-playing-text: #ff7a4d;
+  --row-divider: #3b3836;
+  --row-text: #f3f0ee;
+  --row-text-secondary: #c9c3bf;
+  --row-text-muted: #afa8a4;
+  --col-header-text: #b8b1ad;
+  --col-resize-active: #ff6a3a;
+
+  /* Cards */
+  --card-hover-border: #ff6a3a;
+  --card-title: #f3f0ee;
+  --card-subtitle: #b8b1ad;
+  --card-placeholder-bg: #43403e;
+
+  /* Menus / modals */
+  --menu-bg: #3b3836;
+  --menu-item-hover: #4a4644;
+  --menu-item-active-text: #ff7a4d;
+  --menu-divider: #4b4745;
+  --border-dropdown: #55514e;
+  --modal-bg: #383534;
+  --modal-scrim: rgba(0, 0, 0, 0.62);
+
+  /* Inputs / controls */
+  --input-bg: #32302f;
+  --input-border: #55514e;
+  --input-focus-border: #ff6a3a;
+  --button-hover: #4a4644;
+  --slider-track: #5f5a57;
+  --slider-thumb: #ff6a3a;
+  --slider-thumb-hover: #ff8a65;
+  --scrollbar-thumb: #5f5a57;
+  --scrollbar-thumb-hover: #7a7470;
+  --scrollbar-track: transparent;
+}
+
+/* While music plays, the player bar's top edge picks up the orange */
+[data-theme='psyplay-robot-night'][data-playing='true'] {
+  --player-border: #ff5722;
+}
+
+/* Left navigation sidebar: orange, with white text. Scoped here because the
+   right-hand queue panel shares the same sidebar tokens and stays grey. */
+[data-theme='psyplay-robot-night'] .sidebar {
+  --bg-sidebar: #dc6428;
+  --sidebar-item-hover: rgba(255, 255, 255, 0.14);
+  --sidebar-item-active-bg: rgba(255, 255, 255, 0.16);
+  --sidebar-item-active-text: #ffffff;
+  --sidebar-text: #ffffff;
+  --sidebar-trigger-bg: #c25520;
+  --sidebar-border: rgba(0, 0, 0, 0.14);
+
+  --text-primary: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.9);
+  --text-muted: rgba(255, 255, 255, 0.88);
+
+  /* Cards and popups inside the sidebar: deep brown, so white text stays readable */
+  --bg-card: rgba(70, 25, 0, 0.55);
+  --bg-elevated: rgba(70, 25, 0, 0.55);
+  --bg-glass: rgba(70, 25, 0, 0.55);
+  --bg-hover: rgba(70, 25, 0, 0.7);
+  --border: rgba(255, 255, 255, 0.28);
+  --border-subtle: rgba(255, 255, 255, 0.18);
+  --menu-bg: #6b3014;
+  --menu-item-hover: rgba(255, 255, 255, 0.14);
+  --menu-divider: rgba(255, 255, 255, 0.25);
+  --border-dropdown: rgba(255, 255, 255, 0.3);
+}
+
+/* Accent-orange markers inside the orange sidebar: draw them white */
+[data-theme='psyplay-robot-night'] .sidebar .now-playing-marker,
+[data-theme='psyplay-robot-night'] .sidebar .whats-new-banner__icon {
+  color: #ffffff;
+}
+[data-theme='psyplay-robot-night'] .sidebar .nav-np-dot {
+  background: #ffffff;
+}
+
+/* Player bar: everything inside it sits on black, not on the grey surfaces */
+[data-theme='psyplay-robot-night'] .player-bar {
+  --accent: #ff5722;
+  --bg-app: #000000;
+  --bg-card: #000000;
+  --bg-elevated: #1a1a1a;
+  --bg-hover: #262626;
+  --bg-deep: #0d0d0d;
+  --bg-glass: rgba(0, 0, 0, 0.85);
+  --card-placeholder-bg: #000000;
+  --border: #2e2e2e;
+  --border-subtle: #242424;
+  --menu-bg: #1f1f1f;
+  --menu-item-hover: #2e2e2e;
+  --menu-divider: #333333;
+  --slider-thumb: #ff5722;
+  --text-primary: #f5f5f5;
+  --text-secondary: #b3b3b3;
+  --text-muted: #9e9e9e;
+}
+
+/* Volume slider: white unfilled track, as in daytime Robot */
+[data-theme='psyplay-robot-night'] .player-bar .player-volume-slider {
+  --bg-elevated: #ffffff;
+}
+
+/* Header "Live" button: same accent styling the app gives its neighbour, "Orbit" */
+[data-theme='psyplay-robot-night'] .now-playing-dropdown__trigger {
+  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--bg-hover));
+}
+[data-theme='psyplay-robot-night'] .now-playing-dropdown__trigger:hover {
+  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 70%, transparent);
+  background: color-mix(in srgb, var(--accent) 10%, var(--bg-hover));
+  box-shadow: 0 0 12px -3px color-mix(in srgb, var(--accent) 55%, transparent);
+}
+
+/* Song lists: on the song that is already playing, the app keeps the play triangle
+   accent-coloured on hover, so it vanishes into the accent circle. Keep it white. */
+[data-theme='psyplay-robot-night'] .song-list-row.is-current .song-list-row-btn--play:hover {
+  color: var(--text-on-accent);
+}
