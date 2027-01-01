@@ -121,3 +121,14 @@
   border-color: rgba(0, 0, 0, 0.28);
   background: rgba(255, 255, 255, 0.78);
 }
+
+/* Volume slider: make the unfilled part visible against the player bar. */
+[data-theme='psyplay-light'] .player-bar .player-volume-slider {
+  --bg-elevated: color-mix(in srgb, var(--text-primary) 26%, transparent);
+}
+
+/* Song lists: on the song that is already playing, the app keeps the play triangle
+   accent-coloured on hover, so it vanishes into the accent circle. */
+[data-theme='psyplay-light'] .song-list-row.is-current .song-list-row-btn--play:hover {
+  color: var(--text-on-accent);
+}
