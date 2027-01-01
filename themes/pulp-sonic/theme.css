@@ -1,0 +1,1554 @@
+/*
+ * Pulp Sonic
+ * Barlow Condensed, Copyright 2017 The Barlow Project Authors.
+ * Noto Sans, Copyright 2022 The Noto Project Authors.
+ * Courier Prime, Copyright 2015 The Courier Prime Project Authors.
+ * IBM Plex Mono, Copyright 2017 IBM Corp., Reserved Font Name "Plex".
+ * All licensed under the SIL Open Font License, Version 1.1.
+ * Font files retain the license and copyright metadata.
+ */
+
+@font-face {
+  font-family: "Pulp Sans";
+  src: url("assets/sans-cyrillic.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  unicode-range: U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116;
+}
+
+@font-face {
+  font-family: "Pulp Sans";
+  src: url("assets/sans-latin-ext.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  unicode-range: U+20, U+A0, U+100-130, U+132-151, U+154-2BA, U+2BC-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-301, U+303-304, U+306-309, U+30B-30C, U+30F, U+311, U+31B, U+323-326, U+328-329, U+32D-32E, U+330-331, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7CA, U+A7D0-A7D1, U+A7D3, U+A7D5-A7D9, U+A7F2-A7FF;
+}
+
+@font-face {
+  font-family: "Pulp Sans";
+  src: url("assets/sans-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  unicode-range: U+20-7E, U+A0-FF, U+131, U+152-153, U+1D5-1D8, U+1DB-1DC, U+1DE-1DF, U+1FA-1FB, U+22A-22D, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-30A, U+323, U+327, U+329, U+1E08-1E09, U+1E2E-1E2F, U+1E4C-1E4F, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+202F, U+2032-2033, U+2039-203A, U+2044, U+2066-2069, U+20AC, U+2122, U+2212, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Pulp Title";
+  src: url("assets/title-cyrillic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  unicode-range: U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116;
+}
+
+@font-face {
+  font-family: "Pulp Title";
+  src: url("assets/title-latin-ext.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  unicode-range: U+20, U+A0, U+100-113, U+116-12B, U+12D-130, U+133-137, U+139-13E, U+140-148, U+14A-14D, U+14F-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1CE, U+1D4, U+1E5, U+1E7, U+1E9, U+1EF, U+1FF, U+218-21B, U+21F, U+228-229, U+237, U+259, U+292, U+2BC, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+306-30C, U+31B, U+323, U+326-328, U+1E80-1E85, U+1EF2-1EF9, U+2020, U+20A3, U+20BA, U+20BD, U+2113;
+}
+
+@font-face {
+  font-family: "Pulp Title";
+  src: url("assets/title-latin.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  unicode-range: U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-309, U+323, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2010, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215;
+}
+
+@font-face {
+  font-family: "Pulp Type";
+  src: url("assets/type-cyrillic.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116;
+}
+
+@font-face {
+  font-family: "Pulp Type";
+  src: url("assets/type-latin-ext.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+20, U+A0, U+100-130, U+132-137, U+139-148, U+14A-151, U+154-17E, U+192, U+218-21B, U+237, U+2C7, U+2DD, U+326, U+1E80-1E85, U+1EF2-1EF3, U+2020, U+20A3, U+20A9;
+}
+
+@font-face {
+  font-family: "Pulp Type";
+  src: url("assets/type-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2011, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215;
+}
+
+/* Palette. Dark ink on yellowed paper; everything cut from black cardboard
+ * switches the same tokens to cream and yellow further down. */
+
+:root[data-theme="pulp-sonic"] {
+  color-scheme: light;
+
+  --accent: #b3200c;
+  --accent-dim: rgba(179, 32, 12, .14);
+  --accent-glow: rgba(179, 32, 12, .26);
+  --accent-2: #7a1c0e;
+
+  --bg-app: #f0d29a;
+  --bg-sidebar: #17171a;
+  --bg-card: #f6e2b6;
+  --bg-hover: #e9c888;
+  --bg-elevated: #fbedca;
+  --bg-player: #17171a;
+  --bg-deep: #0d0d0f;
+  --bg-glass: rgba(20, 20, 23, .97);
+
+  --border: #6b4f2a;
+  --border-subtle: #b8935a;
+  --glass-bg: rgba(250, 234, 198, .86);
+  --glass-border: #8a6a3c;
+
+  --text-primary: #17130d;
+  --text-secondary: #34291a;
+  --text-muted: #3f2f18;
+  --text-on-accent: #fff3d6;
+
+  --danger: #a3170a;
+  --positive: #2f5a14;
+  --warning: #7d4300;
+  --highlight: #8f2a06;
+
+  --select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1L6 6L11 1' fill='none' stroke='%2334291A' stroke-width='2'/%3E%3C/svg%3E");
+
+  --volume-accent: #ffe100;
+  --waveform-played: #ffe500;
+  --waveform-unplayed: #a2a2a4;
+  --waveform-buffered: #b6b6b8;
+  --player-title: #ffedc8;
+  --player-artist: #ffedc8;
+
+  --sidebar-item-hover: rgba(255, 237, 200, .12);
+  --sidebar-item-active-bg: transparent;
+  --sidebar-item-active-text: #ffe500;
+  --sidebar-text: #ffedc8;
+  --sidebar-trigger-bg: #17171a;
+  --sidebar-border: #17171a;
+
+  --player-control: #ffedc8;
+  --player-control-hover: #ffe500;
+  --player-control-hover-bg: rgba(255, 237, 200, .12);
+  --player-time-toggle-hover: rgba(255, 237, 200, .12);
+  --player-time-toggle-active: rgba(255, 237, 200, .18);
+  --player-border: #17171a;
+
+  --row-hover: rgba(108, 66, 16, .16);
+  --row-playing-bg: rgba(255, 221, 0, .5);
+  --row-playing-text: #8f1606;
+  --row-divider: rgba(70, 46, 16, .3);
+  --row-text: #17130d;
+  --row-text-secondary: #2b2114;
+  --row-text-muted: #3f2f18;
+  --col-header-text: #34291a;
+  --col-resize-active: #b3200c;
+
+  --card-hover-border: #ffe500;
+  --card-title: #ffedc8;
+  --card-subtitle: #ffedc8;
+  --card-placeholder-bg: #2a2a2e;
+
+  --menu-bg: #17171a;
+  --menu-item-hover: rgba(255, 237, 200, .13);
+  --menu-item-active-text: #ffe500;
+  --menu-divider: #55503f;
+  --border-dropdown: #ffedc8;
+  --shadow-dropdown: rgba(40, 20, 0, .55);
+  --modal-bg: #17171a;
+  --modal-scrim: rgba(18, 10, 4, .7);
+
+  --input-bg: #fbedca;
+  --input-border: #4a3820;
+  --input-focus-border: #b3200c;
+  --button-hover: rgba(108, 66, 16, .16);
+  --slider-track: #8f7a55;
+  --slider-thumb: #17171a;
+  --slider-thumb-hover: #b3200c;
+  --scrollbar-thumb: #5c4526;
+  --scrollbar-thumb-hover: #b3200c;
+  --scrollbar-track: rgba(92, 69, 38, .2);
+  --rail-shadow-room: 10px;
+
+  --pp-ink: #17130d;
+  --pp-cream: #ffedc8;
+  --pp-yellow: #ffe500;
+  --pp-red: #ee1c0a;
+  --pp-black: #17171a;
+
+  --pp-paper: url("assets/paper.webp");
+  --pp-board: url("assets/board.webp") left top / 420px auto repeat, #17171a;
+  --pp-drop: 0 1px 2px rgba(50, 25, 0, .5), 2px 4px 7px rgba(50, 25, 0, .38);
+  /* Type printed twice, the red plate slipping down and to the right */
+  --pp-print: .018em .02em 0 #6d0b02, .036em .04em 0 #ee1c0a, .054em .06em 0 #ee1c0a, .072em .08em 0 #ee1c0a, .09em .1em 0 #ee1c0a, .108em .12em 0 #ee1c0a, .126em .14em 0 #ee1c0a, .144em .16em 0 #d81405;
+}
+
+/* Black cardboard, covers and menus read in cream. */
+
+:root[data-theme="pulp-sonic"] :is(.content-header, .sidebar-brand, .sidebar, .titlebar, .hero, .player-bar,
+    .queue-header, .queue-current-track, .queue-toolbar, .queue-tab-bar, .queue-now-playing-mini,
+    .album-detail-header, .artist-detail-header, .tracks-hero, .np-dash-hero, .np-info-card, .np-dash-toolbar,
+    .psy-viz-panel, .stats-card, .mini-player-shell, .fs-player, .fsp, .fsp2-player,
+    .song-card, .album-card, .artist-card, .resume-card, .because-lead,
+    .live-search-dropdown, .context-menu, .context-submenu, .queue-menu,
+    .player-overflow-menu, .nav-library-dropdown-panel, .genre-menu,
+    .tracklist-col-picker-menu, .player-playback-rate-popover,
+    .player-scrobble-popover, .crossfade-popover, [role="dialog"], [role="tooltip"],
+    .ui-modal) {
+  --accent: #ffe500;
+  --accent-dim: rgba(255, 229, 0, .17);
+  --accent-glow: rgba(255, 229, 0, .3);
+  --accent-2: #ffb400;
+  --highlight: #ffe500;
+  --text-primary: #ffedc8;
+  --text-secondary: #f4e0b8;
+  --text-muted: #d2bf98;
+  --text-on-accent: #17130d;
+  --bg-app: #17171a;
+  --bg-card: #1f1f23;
+  --bg-elevated: #26262a;
+  --bg-hover: rgba(255, 237, 200, .13);
+  --button-hover: rgba(255, 237, 200, .13);
+  --border: #857a61;
+  --border-subtle: #4c473a;
+  --glass-bg: rgba(20, 20, 23, .9);
+  --glass-border: #857a61;
+  --danger: #ff6d52;
+  --positive: #8fe36a;
+  --warning: #ffb400;
+  --row-text: #ffedc8;
+  --row-text-secondary: #f4e0b8;
+  --row-text-muted: #d2bf98;
+  --row-hover: rgba(255, 237, 200, .1);
+  --row-playing-bg: rgba(255, 229, 0, .17);
+  --row-playing-text: #ffe500;
+  --row-divider: rgba(255, 237, 200, .2);
+  --col-header-text: #f4e0b8;
+  --input-bg: #101012;
+  --input-border: #b9a981;
+  --input-focus-border: #ffe500;
+  --slider-track: #59595c;
+  --slider-thumb: #ffedc8;
+  --slider-thumb-hover: #ffe500;
+  --scrollbar-thumb: #b9a981;
+  --scrollbar-thumb-hover: #ffe500;
+  --scrollbar-track: rgba(255, 237, 200, .12);
+  --select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1L6 6L11 1' fill='none' stroke='%23FFEDC8' stroke-width='2'/%3E%3C/svg%3E");
+  color: var(--text-primary);
+}
+
+:root[data-theme="pulp-sonic"] :is(.live-search-dropdown, .context-menu, .context-submenu, .queue-menu,
+    .player-overflow-menu, .nav-library-dropdown-panel, .genre-menu,
+    .tracklist-col-picker-menu, .player-playback-rate-popover,
+    .player-scrobble-popover, .crossfade-popover, [role="dialog"], .ui-modal) {
+  background: var(--pp-board);
+  border: 1.5px solid var(--pp-cream);
+  box-shadow: 0 8px 24px var(--shadow-dropdown);
+}
+
+/* Lettering */
+
+:root[data-theme="pulp-sonic"]:not([data-font="opendyslexic"]) {
+  --font-display: "Pulp Title", "Pulp Sans", "Inter Variable", sans-serif;
+  --font-sans: "Pulp Sans", "Inter Variable", system-ui, sans-serif;
+  --font-body: var(--font-sans);
+  --font-ui: var(--font-sans);
+  --font-type: "Pulp Type", "JetBrains Mono Variable", monospace;
+  font-family: var(--font-sans);
+}
+
+:root[data-theme="pulp-sonic"]:not([data-font="opendyslexic"]) :is(body, button, input, textarea, select, option) {
+  font-family: var(--font-sans);
+}
+
+:root[data-theme="pulp-sonic"]:not([data-font="opendyslexic"]) :is(h1, h2, .page-title, .section-title, .section-title-link,
+    .hero-title, .album-detail-title, .artist-name, .np-dash-hero-title, .np-card-title,
+    .fs-track-title, .fsp-title, .because-lead-label) {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 800;
+  letter-spacing: .005em;
+}
+
+:root[data-theme="pulp-sonic"]:not([data-font="opendyslexic"]) :is(.section-title, .page-title, h1, h2) :is(a, button, span) {
+  font-weight: inherit;
+  letter-spacing: inherit;
+}
+
+:root[data-theme="pulp-sonic"]:not([data-font="opendyslexic"]) .queue-header h2 {
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-weight: 750;
+  letter-spacing: 0;
+}
+
+:root[data-theme="pulp-sonic"] :is(.player-time, .track-duration, .queue-item-duration, .fsp-time, .fsp2-time, .mini-player__progress-time) {
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+:root[data-theme="pulp-sonic"] :focus-visible {
+  outline-color: #b3200c;
+  outline-offset: 3px;
+}
+
+:root[data-theme="pulp-sonic"] :is(.sidebar, .content-header, .player-bar, .queue-panel, .hero, .song-card, .album-card, .artist-card, [role="dialog"]):is(*, :focus-visible) :focus-visible {
+  outline-color: var(--pp-yellow);
+}
+
+/* One big sheet of paper behind every page. It stays put while the page
+ * scrolls, so a fold never shows up twice. */
+
+:root[data-theme="pulp-sonic"] :is(body, .app-shell) {
+  background: var(--pp-black);
+}
+
+:root[data-theme="pulp-sonic"] .main-content {
+  background: var(--pp-paper) center / cover no-repeat, #f0d29a;
+}
+
+:root[data-theme="pulp-sonic"] :is(.app-shell-route-scroll, .content-body) {
+  background: transparent;
+}
+
+/* The sheet is torn off below the featured album. */
+:root[data-theme="pulp-sonic"] .hero + .content-body {
+  position: relative;
+  z-index: 1;
+  margin-top: -9px;
+  padding-top: 33px;
+  background: url("assets/tear.webp") left top / auto 30px repeat-x;
+}
+
+/* Cardboard bars with worn edges */
+
+:root[data-theme="pulp-sonic"] :is(.content-header, .sidebar-brand, .titlebar, .queue-header, .player-bar) {
+  position: relative;
+  background: var(--pp-board);
+  border-color: transparent;
+}
+
+:root[data-theme="pulp-sonic"] :is(.content-header, .sidebar-brand, .queue-header, .queue-current-track, .queue-toolbar, .queue-tab-bar) {
+  border: 0 solid transparent;
+  border-image: url("assets/plate.webp") 40 fill / 14px / 0 stretch;
+}
+
+/* Neighbours share one worn seam. */
+:root[data-theme="pulp-sonic"] .sidebar-brand {
+  border-image-width: 14px 0 14px 14px;
+}
+
+:root[data-theme="pulp-sonic"] .content-header {
+  border-image-width: 14px 0 14px 14px;
+}
+
+:root[data-theme="pulp-sonic"] .queue-header {
+  border-image: none;
+  background: url("assets/queue-top.webp") center / 100% 100% no-repeat;
+}
+
+:root[data-theme="pulp-sonic"] .queue-current-track {
+  border-image: none;
+  background: url("assets/queue-mid.webp") center / 100% 100% no-repeat;
+}
+
+:root[data-theme="pulp-sonic"] .queue-toolbar {
+  border-image: none;
+  background: url("assets/queue-low.webp") center / 100% 100% no-repeat;
+}
+
+:root[data-theme="pulp-sonic"] .queue-tab-bar {
+  border-image-width: 14px 14px 0;
+}
+
+:root[data-theme="pulp-sonic"] .sidebar-brand {
+  --logo-color-start: #ffedc8;
+  --logo-color-end: #ffedc8;
+  --accent: #ffedc8;
+  --accent-2: #ffedc8;
+  filter: none;
+}
+
+:root[data-theme="pulp-sonic"]:not([data-sidebar-collapsed="true"]) .sidebar-brand {
+  border-image: none;
+  background: url("assets/brand.webp") center / 100% 100% no-repeat;
+  padding-left: 40px;
+}
+
+:root[data-theme="pulp-sonic"]:not([data-sidebar-collapsed="true"]) .sidebar-brand svg {
+  transform: scale(1.22);
+  transform-origin: 0 55%;
+}
+
+:root[data-theme="pulp-sonic"] .history-nav-btn:is(*, :disabled) {
+  color: var(--pp-cream);
+  opacity: 1;
+}
+
+:root[data-theme="pulp-sonic"] .history-nav-btn svg {
+  width: 20px;
+  height: 20px;
+  stroke-width: 3;
+}
+
+/* Sidebar: the spine of the book, held by staples */
+
+:root[data-theme="pulp-sonic"] .sidebar {
+  background: var(--pp-board);
+  border: 0;
+}
+
+:root[data-theme="pulp-sonic"] .sidebar-nav {
+  border: 0 solid transparent;
+  border-image: url("assets/spine.webp") 110 60 110 80 fill / 0 18px 30px 26px / 0 stretch;
+}
+
+:root[data-theme="pulp-sonic"]:not([data-sidebar-collapsed="true"]) .sidebar-nav {
+  position: relative;
+  border-image: none;
+  background: url("assets/sidebar.webp") center / 100% 100% no-repeat;
+}
+
+/* Out of the flow, so that no bare strip opens up under the logo */
+:root[data-theme="pulp-sonic"] .sidebar > .collapse-btn.collapse-btn {
+  position: absolute;
+}
+
+:root[data-theme="pulp-sonic"]:not([data-sidebar-collapsed="true"]) .sidebar-nav::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 3px;
+  width: 17px;
+  background:
+    url("assets/staple.webp") center 5% / 16px 72px no-repeat,
+    url("assets/staple.webp") center 35% / 16px 72px no-repeat,
+    url("assets/staple.webp") center 65% / 16px 72px no-repeat,
+    url("assets/staple.webp") center 95% / 16px 72px no-repeat;
+  z-index: 1;
+  pointer-events: none;
+}
+
+:root[data-theme="pulp-sonic"]:not([data-sidebar-collapsed="true"]) .sidebar-nav-scroll .overlay-scroll__viewport.sidebar-nav-viewport {
+  padding: 20px 8px 16px 26px;
+}
+
+:root[data-theme="pulp-sonic"] .nav-link {
+  gap: 13px;
+  padding: 9px 12px;
+  background: none;
+  color: var(--pp-cream);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22px;
+}
+
+:root[data-theme="pulp-sonic"]:not([data-sidebar-collapsed="true"]) .nav-link {
+  padding-right: 2px;
+}
+
+:root[data-theme="pulp-sonic"]:not([data-sidebar-collapsed="true"]) .nav-link > span:not([class]) {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+:root[data-theme="pulp-sonic"] .nav-link:not(.sidebar-playlist-item) svg {
+  width: 20px;
+  height: 20px;
+}
+
+:root[data-theme="pulp-sonic"] .nav-link svg {
+  opacity: 1;
+  stroke-width: 2.3;
+}
+
+:root[data-theme="pulp-sonic"] .nav-link:hover {
+  background: none;
+  color: var(--pp-yellow);
+}
+
+:root[data-theme="pulp-sonic"] .nav-link.active::before {
+  display: none;
+}
+
+:root[data-theme="pulp-sonic"] .nav-link-nowplaying {
+  color: var(--pp-yellow);
+}
+
+:root[data-theme="pulp-sonic"] .nav-section-label {
+  padding: 9px 12px 19px;
+  color: var(--pp-cream);
+  font-size: 19.5px;
+  line-height: 24px;
+  font-weight: 750;
+  letter-spacing: .03em;
+}
+
+/* The current page: its symbol in a yellow frame, its name on a strip of tape */
+:root[data-theme="pulp-sonic"] .nav-link.active {
+  color: var(--pp-yellow);
+}
+
+:root[data-theme="pulp-sonic"] .nav-link.active:not(.sidebar-playlist-item) > :is(svg, .nav-np-icon-wrap) {
+  box-sizing: content-box;
+  margin: -8px -5px -8px -9px;
+  padding: 7px 12px 7px 8px;
+  border: 1.5px solid var(--pp-yellow);
+  border-radius: 8px 0 0 8px;
+  background: #111113;
+}
+
+:root[data-theme="pulp-sonic"]:not([data-sidebar-collapsed="true"]) .nav-link.active:not(.sidebar-playlist-item) > span:not([class]):not([class]) {
+  margin: -14px 0 -7px -9px;
+  padding: 6px 14px 8px 13px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  background: url("assets/tape.webp") center / 100% 100% no-repeat;
+  color: #100e08;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 800;
+  line-height: 27px;
+  letter-spacing: .01em;
+  transform: rotate(-5.5deg);
+  transform-origin: 0 100%;
+}
+
+/* Short names may shout. */
+:root[data-theme="pulp-sonic"]:not([data-sidebar-collapsed="true"]) .nav-link.active[href="/"] > span:not([class]):not([class]) {
+  padding-right: 24px;
+  font-size: 28px;
+  overflow: visible;
+}
+
+:root[data-theme="pulp-sonic"][data-sidebar-collapsed="true"] .nav-link.active:not(.sidebar-playlist-item) > :is(svg, .nav-np-icon-wrap) {
+  border-radius: 8px;
+}
+
+:root[data-theme="pulp-sonic"] .sidebar-playlists-list {
+  margin: 2px 0 8px 10px;
+  border-left: 2px solid #59543f;
+}
+
+:root[data-theme="pulp-sonic"] .sidebar-playlist-item {
+  padding-block: 5px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+:root[data-theme="pulp-sonic"] .sidebar-playlists-toggle svg {
+  width: 21px;
+  height: 21px;
+  color: var(--pp-cream);
+  stroke-width: 3;
+}
+
+:root[data-theme="pulp-sonic"] :is(.nav-library-scope-trigger, .whats-new-banner):is(*, :hover) {
+  border: 1.5px solid var(--pp-cream);
+  border-radius: 9px;
+  background: #151517;
+  box-shadow: none;
+  color: var(--pp-cream);
+}
+
+:root[data-theme="pulp-sonic"]:not([data-sidebar-collapsed="true"]) .nav-library-scope-trigger {
+  width: calc(100% - 46px);
+  margin: 10px 16px 6px 30px;
+}
+
+:root[data-theme="pulp-sonic"] .whats-new-banner:not(.whats-new-banner--collapsed) {
+  width: auto;
+  margin: 8px 0 8px 2px;
+}
+
+:root[data-theme="pulp-sonic"] :is(.whats-new-banner__title, .whats-new-banner__version, .whats-new-banner__icon, .whats-new-banner__dismiss) {
+  color: var(--pp-cream);
+}
+
+:root[data-theme="pulp-sonic"] .whats-new-banner__title {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+:root[data-theme="pulp-sonic"] .whats-new-banner__dismiss svg {
+  width: 18px;
+  height: 18px;
+  stroke-width: 2.8;
+}
+
+:root[data-theme="pulp-sonic"] .whats-new-banner__version {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+:root[data-theme="pulp-sonic"] :is(.collapse-btn, .resizer-queue-handle):is(*, :hover) {
+  color: var(--pp-cream);
+  background: var(--pp-black);
+  border-color: #b9a981;
+}
+
+:root[data-theme="pulp-sonic"] :is(.resizer, .resizer-queue) {
+  background-color: transparent;
+}
+
+:root[data-theme="pulp-sonic"] .resizer:active {
+  background-color: rgba(238, 28, 10, .5);
+}
+
+/* Buttons: black card with a cream line, yellow for the one that matters */
+
+:root[data-theme="pulp-sonic"] :is(.btn-surface, .btn-secondary, .album-icon-btn, .hero-nav-arrow, .nav-btn,
+    .queue-toggle-btn, .mp-filter-btn, .album-detail-back, .np-chip,
+    .np-dash-toolbar-btn, .np-artist-tab, .fs-close, .fsp-close, .fsp2-pill,
+    .connection-indicator, .live-search-field-cluster):is(*, :hover:not(:disabled)) {
+  border: 1.5px solid var(--pp-cream);
+  border-radius: 9px;
+  background: #151517;
+  box-shadow: none;
+  color: var(--pp-cream);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+:root[data-theme="pulp-sonic"] :is(.btn, .btn-surface, .btn-primary, .hero-play-btn) {
+  font-weight: 700;
+}
+
+:root[data-theme="pulp-sonic"] :is(.btn-primary, .hero-play-btn, .album-icon-btn--play, .settings-tab.active,
+    .np-artist-tab.is-active, .btn-sort-active.btn-sort-active.btn-sort-active):is(*, :hover:not(:disabled)) {
+  border: 1.5px solid #17130d;
+  border-radius: 9px;
+  background: linear-gradient(#ffe81a, #ffdf00) !important;
+  box-shadow: none;
+  color: #100e08 !important;
+}
+
+:root[data-theme="pulp-sonic"] .btn-sort-active svg {
+  color: #100e08;
+}
+
+:root[data-theme="pulp-sonic"] :is(.btn-surface, .btn-secondary, .album-icon-btn, .hero-nav-arrow, .nav-btn,
+    .queue-toggle-btn, .mp-filter-btn, .album-detail-back, .np-chip,
+    .np-dash-toolbar-btn, .np-artist-tab, .artist-ext-link, .song-card-album-badge):hover:not(:disabled) {
+  border-color: var(--pp-yellow);
+  color: var(--pp-yellow);
+}
+
+:root[data-theme="pulp-sonic"] :is(.btn-primary, .hero-play-btn, .album-icon-btn--play):hover:not(:disabled) {
+  background: #fff04d !important;
+}
+
+:root[data-theme="pulp-sonic"] .content-header .orbit-start-trigger.btn.btn:is(*, :hover:not(:disabled)) {
+  --accent: #ffe500;
+  --accent-2: #ffe500;
+  border-color: var(--pp-yellow);
+  color: var(--pp-yellow);
+}
+
+:root[data-theme="pulp-sonic"] .content-header .connection-indicator:is(*, :hover:not(:disabled)) {
+  border-color: transparent;
+  background: none;
+}
+
+:root[data-theme="pulp-sonic"] .artist-ext-link:is(*, :hover:not(:disabled)) {
+  padding: 1px 16px 3px;
+  border: 1px solid #0d0d0f;
+  border-radius: 8px;
+  background: #17171a;
+  box-shadow: 0 0 0 1px rgba(255, 237, 200, .5), 0 2px 1px 1px rgba(80, 50, 15, .75);
+  color: var(--pp-cream);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+:root[data-theme="pulp-sonic"] .artist-ext-link:hover:not(:disabled) {
+  color: var(--pp-yellow);
+}
+
+:root[data-theme="pulp-sonic"] .artist-ext-link[style*="opacity"] {
+  opacity: 1 !important;
+}
+
+:root[data-theme="pulp-sonic"] .song-card-album-badge:is(*, :hover) {
+  padding: 0 11px 1px;
+  border: 1.5px solid var(--pp-cream);
+  border-radius: 999px;
+  background: none;
+  color: var(--pp-cream);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+:root[data-theme="pulp-sonic"] :is(.hero-meta .badge, .album-detail-badge, .album-detail-genre-pill, .np-dash-hero-badges .np-badge) {
+  padding: 1px 10px 2px;
+  border: 0;
+  border-radius: 9px;
+  background: var(--pp-yellow);
+  color: #100e08;
+  font-size: 15px;
+  font-weight: 750;
+  letter-spacing: 0;
+}
+
+/* Headings: yellow over red on a scrap of black card */
+
+:root[data-theme="pulp-sonic"] :is(.album-row-header, .song-row-header) {
+  align-items: center;
+}
+
+:root[data-theme="pulp-sonic"]:not([data-font="opendyslexic"]) :is(.section-title, .section-title-link) {
+  font-size: 43.5px;
+}
+
+:root[data-theme="pulp-sonic"] :is(.section-title, .section-title-link, .page-title):is(*, :hover) {
+  color: var(--pp-yellow);
+  text-shadow: var(--pp-print);
+  text-transform: uppercase;
+}
+
+:root[data-theme="pulp-sonic"] :is(.section-title:not(:has(.section-title-link)), .section-title-link, .content-body .page-title) {
+  box-sizing: border-box;
+  width: fit-content;
+  max-width: 100%;
+  margin: -15px 0 2px -11px;
+  padding: 5px 62px 9px 22px;
+  border: 0 solid transparent;
+  border-image: url("assets/strip.webp") 60 190 75 90 fill / 16px 34px 18px 22px / 0 stretch;
+  line-height: 38px;
+}
+
+:root[data-theme="pulp-sonic"] .section-title:has(.section-title-link) {
+  display: flex;
+  margin-bottom: -4px;
+}
+
+:root[data-theme="pulp-sonic"] .song-row-section {
+  margin-bottom: -15px;
+}
+
+:root[data-theme="pulp-sonic"] .album-row-section:has(.artist-ext-link) .section-title:has(.section-title-link) {
+  margin-bottom: -8px;
+}
+
+:root[data-theme="pulp-sonic"] .section-title-link.section-title-link.section-title-link {
+  gap: 9px;
+  margin-bottom: 0;
+  padding-right: 20px;
+  font-size: 41.5px;
+}
+
+:root[data-theme="pulp-sonic"] .section-title-chevron {
+  width: 24px;
+  height: 24px;
+  color: var(--pp-cream);
+  opacity: 1;
+  stroke-width: 3.4;
+}
+
+:root[data-theme="pulp-sonic"] :is(.album-row-nav, .song-row-nav) .nav-btn:is(*, :hover:not(:disabled)) {
+  border-color: #17171a;
+  box-shadow: 0 0 0 1px rgba(255, 237, 200, .45);
+  opacity: 1;
+}
+
+:root[data-theme="pulp-sonic"] :is(.album-row-nav, .song-row-nav) .nav-btn svg {
+  width: 19px;
+  height: 19px;
+  stroke-width: 3.2;
+}
+
+:root[data-theme="pulp-sonic"] :is(.album-row-nav, .song-row-nav) .nav-btn:disabled {
+  color: #8f8468;
+}
+
+/* Cards: little black paperbacks with a red spine */
+
+:root[data-theme="pulp-sonic"] :is(.song-card, .album-card, .artist-card, .resume-card, .stats-card):is(*, :hover) {
+  border: 1px solid transparent;
+  border-image: url("assets/card.webp") 58 fill / 16px 14px 16px 18px / 0 stretch;
+  border-radius: 12px;
+  background: none;
+  box-shadow: none;
+  filter: drop-shadow(1px 3px 3px rgba(50, 25, 0, .5));
+}
+
+:root[data-theme="pulp-sonic"] .song-card:is(*, :hover) {
+  border-image-outset: 0 3px 0 0;
+  padding: 0 1px 0 6px;
+}
+
+:root[data-theme="pulp-sonic"] .song-card-info {
+  padding: 5px 2px 11px;
+}
+
+:root[data-theme="pulp-sonic"] .song-card :is(.song-card-title, .song-card-artist) {
+  font-size: 14.2px;
+  line-height: 21px;
+}
+
+:root[data-theme="pulp-sonic"] :is(.song-card-title, .album-card-title, .artist-card-name) {
+  color: var(--card-title);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+:root[data-theme="pulp-sonic"] :is(.song-card-artist, .album-card-artist, .artist-card-meta) {
+  color: var(--card-subtitle);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+:root[data-theme="pulp-sonic"] :is(.song-card-cover, .song-card-cover img) {
+  border-radius: 50%;
+}
+
+/* Albums: the cover fills the card, the red plate peeks out behind it. */
+:root[data-theme="pulp-sonic"] .album-card.album-card.album-card.album-card:is(*, :hover) {
+  border: 0 solid transparent;
+  border-image: none;
+  border-radius: 12px;
+  background: var(--pp-board);
+  box-shadow: 1px 1px 0 #17130d, 4px 3px 0 #e01808;
+}
+
+:root[data-theme="pulp-sonic"][data-square-corners] :is(.artist-card, .song-card, .resume-card, .stats-card):is(*, :hover, :not(#pp)) {
+  border-image: url("assets/card-square.webp") 58 fill / 16px 14px 16px 18px / 0 stretch;
+}
+
+:root[data-theme="pulp-sonic"] :is(.album-card--now-playing, .artist-card--now-playing) :is(.album-card-cover, .artist-card-avatar) {
+  outline: 0;
+}
+
+:root[data-theme="pulp-sonic"] :is(.album-card--now-playing, .artist-card--now-playing) :is(.album-card-title, .artist-card-name) {
+  color: var(--pp-yellow);
+}
+
+:root[data-theme="pulp-sonic"] .album-card-info {
+  border: 0 solid transparent;
+  border-image: url("assets/plate-worn.webp") 62 fill / 0 14px 14px / 0 stretch;
+}
+
+:root[data-theme="pulp-sonic"]:not([data-square-corners]) .album-card-cover.album-card-cover {
+  border-radius: 12px 12px 0 0;
+}
+
+:root[data-theme="pulp-sonic"][data-square-corners] .album-card-info {
+  border-image: url("assets/plate.webp") 40 fill / 0 10px 10px / 0 stretch;
+}
+
+/* Featured album: the app's own artwork, lettering from the theme */
+
+:root[data-theme="pulp-sonic"] .hero-text {
+  margin-left: -7px;
+}
+
+:root[data-theme="pulp-sonic"] .hero-title {
+  max-width: 620px;
+  margin-left: -7px;
+  color: var(--pp-yellow);
+  line-height: .98;
+  margin-bottom: 4px;
+  word-spacing: -.1em;
+  text-shadow: var(--pp-print);
+}
+
+:root[data-theme="pulp-sonic"]:not([data-font="opendyslexic"]) .hero-title {
+  font-size: clamp(38px, 3.6vw, 76px);
+}
+
+:root[data-theme="pulp-sonic"] .hero-eyebrow {
+  margin-bottom: 0;
+  color: var(--pp-cream);
+  font-size: 15px;
+  font-weight: 750;
+  letter-spacing: .05em;
+}
+
+:root[data-theme="pulp-sonic"] .hero-artist {
+  color: var(--pp-cream);
+  font-size: 18.5px;
+  font-weight: 700;
+}
+
+:root[data-theme="pulp-sonic"] .hero-text .btn-surface {
+  font-size: 19px !important;
+  font-weight: 700 !important;
+}
+
+:root[data-theme="pulp-sonic"] .hero-artist {
+  margin-bottom: 8px;
+}
+
+:root[data-theme="pulp-sonic"] .hero-meta {
+  margin-bottom: 14px;
+}
+
+:root[data-theme="pulp-sonic"] .hero-text :is(.hero-play-btn, .btn, .btn-surface):is(*, :hover:not(:disabled)) {
+  height: 47px;
+  padding-block: 0;
+  font-size: 19px;
+}
+
+:root[data-theme="pulp-sonic"] .hero-nav-arrow svg {
+  stroke-width: 3;
+}
+
+:root[data-theme="pulp-sonic"] .hero-nav {
+  background: transparent !important;
+}
+
+:root[data-theme="pulp-sonic"] .hero-dot-active {
+  background: var(--pp-yellow);
+}
+
+/* Detail pages and Now Playing */
+
+:root[data-theme="pulp-sonic"] :is(.album-detail-title, .np-dash-hero-title, .fs-track-title, .fsp-title) {
+  color: var(--pp-yellow);
+  text-shadow: var(--pp-print);
+}
+
+:root[data-theme="pulp-sonic"] :is(.np-info-card, .psy-viz-panel:not(.fs-visualizer, .fsp-visualizer, .fsp2-visualizer)) {
+  border: 1px solid transparent;
+  border-image: url("assets/card.webp") 58 fill / 16px 14px 16px 18px / 0 stretch;
+  background: none;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+:root[data-theme="pulp-sonic"] :is(.tracks-hero, .np-dash-hero) {
+  border: 1px solid transparent;
+  border-image: url("assets/plate.webp") 40 fill / 16px / 0 stretch;
+  background: none;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+:root[data-theme="pulp-sonic"] .np-card-title {
+  color: var(--pp-yellow);
+}
+
+:root[data-theme="pulp-sonic"]:not([data-font="opendyslexic"]) .np-card-title {
+  font-size: 23px;
+}
+
+:root[data-theme="pulp-sonic"] :is(.artist-bio-card, .album-notes, .settings-card, .help-list) {
+  border: 1.5px solid #4a3820;
+  border-radius: 9px;
+  background: rgba(255, 244, 216, .72);
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+:root[data-theme="pulp-sonic"] .help-item {
+  background: transparent;
+  border-color: var(--row-divider);
+}
+
+:root[data-theme="pulp-sonic"] :is(.np-album-track, .np-dash-top-row).active {
+  background: var(--row-playing-bg);
+  box-shadow: inset 3px 0 var(--pp-yellow);
+}
+
+/* Queue */
+
+:root[data-theme="pulp-sonic"] .queue-panel > .queue-tab-bar {
+  margin-top: auto;
+}
+
+:root[data-theme="pulp-sonic"] .queue-header h2 ~ span {
+  color: var(--pp-cream) !important;
+  font-size: 16px !important;
+  font-weight: 600;
+}
+
+:root[data-theme="pulp-sonic"] .queue-header h2 ~ span[data-tooltip] {
+  color: var(--pp-yellow) !important;
+  font-size: 18px !important;
+  font-weight: 750;
+  opacity: 1 !important;
+}
+
+:root[data-theme="pulp-sonic"] .queue-panel {
+  border: 0;
+  background:
+    url("assets/paper-queue.webp") center bottom / 100% auto no-repeat, #e3bd80;
+}
+
+:root[data-theme="pulp-sonic"] .queue-header > button svg {
+  width: 22px;
+  height: 22px;
+  stroke-width: 2.6;
+}
+
+:root[data-theme="pulp-sonic"] .queue-header h2 {
+  font-size: 18px !important;
+}
+
+:root[data-theme="pulp-sonic"] .queue-header .queue-action-btn:is(*, :hover) {
+  border-color: transparent;
+  background: none;
+  color: var(--pp-cream);
+}
+
+:root[data-theme="pulp-sonic"] :is(.queue-tab-bar, .queue-now-playing-mini) {
+  background: var(--pp-board);
+}
+
+:root[data-theme="pulp-sonic"] .queue-current-tech {
+  height: 25px;
+  background: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border-color: #bfae86;
+  color: var(--pp-yellow);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 700;
+  box-shadow: inset 0 -1px 0 #bfae86;
+}
+
+:root[data-theme="pulp-sonic"] .queue-current-track-body {
+  padding: 5px 16px 11px;
+}
+
+:root[data-theme="pulp-sonic"] .queue-current-info h3 {
+  margin-bottom: 1px;
+  color: var(--pp-cream);
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 23px;
+}
+
+:root[data-theme="pulp-sonic"] .queue-current-sub {
+  margin: 0;
+  color: var(--pp-cream);
+  font-size: 16.5px;
+  font-weight: 600;
+  line-height: 20px;
+  min-height: 0;
+  margin-block: 0;
+}
+
+:root[data-theme="pulp-sonic"] .queue-round-btn.queue-round-btn.queue-round-btn:is(*, :hover:not(:disabled)) {
+  width: 33px;
+  height: 33px;
+  border: 1.5px solid #b9a981;
+  border-radius: 50%;
+  background: #151517;
+  box-shadow: none;
+  color: var(--pp-cream);
+}
+
+:root[data-theme="pulp-sonic"] .queue-round-btn.queue-round-btn.queue-round-btn:is(.active, .active:hover:not(:disabled), :hover:not(:disabled)) {
+  border-color: var(--pp-yellow);
+  color: var(--pp-yellow);
+}
+
+:root[data-theme="pulp-sonic"] .queue-round-btn svg {
+  width: 17px;
+  height: 17px;
+  stroke-width: 2.3;
+}
+
+:root[data-theme="pulp-sonic"] .queue-toolbar {
+  height: 47px;
+  gap: 5px;
+  padding-inline: 8px;
+}
+
+/* The cardboard runs on a little behind the top of the sheet. */
+:root[data-theme="pulp-sonic"] :is(.queue-current-track, .queue-toolbar) {
+  box-shadow: 0 14px 0 #17171a;
+}
+
+:root[data-theme="pulp-sonic"] .queue-toolbar-sep {
+  opacity: 0;
+}
+
+/* The torn-off sheet. It is as long as the list needs and at most as long as
+ * the panel; the torn end is padding, so no track ever runs across it. */
+
+:root[data-theme="pulp-sonic"] .queue-list-wrap.overlay-scroll,
+:root[data-theme="pulp-sonic"] :is(.lyrics-pane-wrap, .lyrics-pane-empty, .np-info, .np-info-empty) {
+  position: relative;
+  margin: 4px 5px 8px 4px;
+  border: 0 solid transparent;
+  border-image: url("assets/note.webp") 60 60 190 70 fill / 26px 22px 84px 30px / 0 stretch;
+  background: none;
+  filter: drop-shadow(2px 5px 4px rgba(50, 25, 0, .8));
+}
+
+:root[data-theme="pulp-sonic"] .queue-list-wrap.overlay-scroll {
+  flex: 0 1 auto;
+  min-height: 150px;
+  padding: 14px 4px 62px 26px;
+}
+
+:root[data-theme="pulp-sonic"] .queue-list-wrap::before {
+  content: "";
+  position: absolute;
+  inset: 2px auto 46px 1px;
+  width: 21px;
+  background: url("assets/holes.webp") left top / 21px auto round;
+  pointer-events: none;
+}
+
+:root[data-theme="pulp-sonic"] :is(.queue-list, .queue-divider) {
+  background: transparent;
+  box-shadow: none;
+  border-color: transparent;
+}
+
+:root[data-theme="pulp-sonic"] .queue-panel > .queue-divider {
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  height: 38px;
+  margin: 14px 16px -52px 38px;
+  padding: 0;
+  border-bottom: 2px solid #17130d;
+}
+
+:root[data-theme="pulp-sonic"] .queue-panel > .queue-divider + .queue-list-wrap {
+  padding-top: 41px;
+}
+
+:root[data-theme="pulp-sonic"] .queue-divider :is(span, div) {
+  color: #17130d !important;
+  font-family: var(--font-type);
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  text-transform: none;
+}
+
+:root[data-theme="pulp-sonic"] .queue-list-wrap .queue-divider :is(span, div) {
+  font-size: 15px !important;
+}
+
+:root[data-theme="pulp-sonic"] .queue-item {
+  padding: 6px 5px 7px 0;
+  border-radius: 0;
+  box-shadow: 0 1px 0 rgba(70, 46, 16, .42);
+}
+
+:root[data-theme="pulp-sonic"] :is(.queue-item-title, .queue-item-artist) {
+  color: #17130d;
+  font-family: var(--font-type);
+  font-size: 15.4px;
+  font-weight: 700;
+  line-height: 1.16;
+}
+
+:root[data-theme="pulp-sonic"] .queue-item-artist {
+  font-size: 14px;
+}
+
+:root[data-theme="pulp-sonic"] .queue-item-duration {
+  color: #17130d;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+:root[data-theme="pulp-sonic"] :is(.queue-divider span, .queue-item-title, .queue-item-artist) {
+  -webkit-text-stroke: .35px currentColor;
+}
+
+:root[data-theme="pulp-sonic"] .queue-item-star {
+  opacity: 1;
+}
+
+:root[data-theme="pulp-sonic"] .queue-item svg {
+  width: 17px;
+  height: 17px;
+  color: #17130d;
+  stroke-width: 2.4;
+}
+
+:root[data-theme="pulp-sonic"] .queue-item.active {
+  background: rgba(255, 221, 0, .6);
+  box-shadow: inset 4px 0 var(--pp-red);
+}
+
+:root[data-theme="pulp-sonic"] .queue-empty {
+  color: #17130d;
+}
+
+:root[data-theme="pulp-sonic"] .lyrics-line {
+  color: #4f3e26;
+}
+
+:root[data-theme="pulp-sonic"] .lyrics-line.active {
+  color: #a3170a;
+}
+
+:root[data-theme="pulp-sonic"] .queue-tab-btn {
+  color: var(--pp-cream);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+:root[data-theme="pulp-sonic"] .queue-tab-btn.active {
+  color: var(--pp-yellow);
+}
+
+/* Player */
+
+:root[data-theme="pulp-sonic"] .player-bar {
+  isolation: isolate;
+  border-top: 0;
+}
+
+:root[data-theme="pulp-sonic"] .player-bar.floating {
+  position: fixed;
+}
+
+:root[data-theme="pulp-sonic"] .player-bar::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: url("assets/player.webp") center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+:root[data-theme="pulp-sonic"] .player-track-name {
+  color: var(--pp-cream);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 22px;
+}
+
+:root[data-theme="pulp-sonic"] .player-track-rating .star {
+  font-size: 16px;
+  line-height: 1;
+}
+
+:root[data-theme="pulp-sonic"] .player-track-rating.player-track-rating {
+  margin-top: 1px;
+}
+
+:root[data-theme="pulp-sonic"] .player-time-toggle__icon {
+  display: none;
+}
+
+:root[data-theme="pulp-sonic"] .player-track-artist:is(*, :hover) {
+  margin-top: 0;
+  line-height: 19px;
+  color: var(--pp-cream);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+:root[data-theme="pulp-sonic"] .player-time {
+  color: var(--pp-cream);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+:root[data-theme="pulp-sonic"] .player-btn:not(.player-btn-primary) svg {
+  width: 20px;
+  height: 20px;
+  stroke-width: 2.4;
+}
+
+:root[data-theme="pulp-sonic"] .player-btn.active {
+  color: var(--pp-yellow);
+}
+
+:root[data-theme="pulp-sonic"] :is(.player-btn-primary, .mini-player__btn--primary, .mp-ctrl-play, .fs-btn-play, .fsp2-btn-play):is(*, :hover, :active) {
+  border-color: transparent;
+  background: url("assets/play.webp") center / 100% 100% no-repeat;
+  box-shadow: none;
+  color: var(--pp-cream);
+}
+
+:root[data-theme="pulp-sonic"] .player-btn-primary.player-btn-primary {
+  width: 56px;
+  height: 56px;
+}
+
+:root[data-theme="pulp-sonic"] .player-btn-primary > svg {
+  width: 30px;
+  height: 30px;
+}
+
+:root[data-theme="pulp-sonic"] :is(.player-btn-primary, .mini-player__btn--primary, .mp-ctrl-play, .fs-btn-play, .fsp2-btn-play):hover {
+  filter: brightness(1.12);
+}
+
+:root[data-theme="pulp-sonic"] .player-btn-schedule-stack {
+  color: var(--pp-cream);
+}
+
+:root[data-theme="pulp-sonic"] :is(.player-volume-slider, .fs-volume-slider, .fsp-volume-slider, .fsp2-volume-slider)[type="range"],
+:root[data-theme="pulp-sonic"] :is(input[type="checkbox"], input[type="radio"], input[type="range"]) {
+  accent-color: var(--accent);
+}
+
+/* Search, inputs, scrollbars */
+
+:root[data-theme="pulp-sonic"] .live-search-input-wrap:is(*, :focus-within) {
+  background: none;
+  border-color: transparent;
+  box-shadow: none;
+}
+
+:root[data-theme="pulp-sonic"] .live-search-field-cluster :is(input, svg, button) {
+  opacity: 1;
+  color: var(--pp-cream);
+  background-color: transparent;
+  font-size: 15.5px;
+  font-weight: 600;
+}
+
+:root[data-theme="pulp-sonic"] .live-search-field-cluster {
+  height: 42px;
+}
+
+:root[data-theme="pulp-sonic"] .live-search-field-cluster input::placeholder {
+  color: var(--pp-cream);
+  opacity: 1;
+}
+
+:root[data-theme="pulp-sonic"] :is(.input, .settings-search-input, .help-search, .album-track-toolbar-filter) {
+  background-color: var(--input-bg);
+  border: 1.5px solid var(--input-border);
+  border-radius: 8px;
+  color: var(--text-primary);
+}
+
+:root[data-theme="pulp-sonic"] :is(.input:focus, .settings-search-input:focus, .help-search:focus-within) {
+  border-color: var(--input-focus-border);
+  box-shadow: 0 0 0 2px var(--accent-dim);
+}
+
+:root[data-theme="pulp-sonic"] :is([role="tooltip"], .player-volume-pct) {
+  color: var(--pp-cream);
+  background: #151517;
+  border-color: var(--pp-cream);
+}
+
+:root[data-theme="pulp-sonic"] .overlay-scroll__thumb {
+  background-color: var(--scrollbar-thumb);
+}
+
+:root[data-theme="pulp-sonic"] * {
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+/* Mini player */
+
+:root[data-theme="pulp-sonic"] .mini-player-shell {
+  background: var(--pp-board);
+}
+
+:root[data-theme="pulp-sonic"] .mini-player {
+  background: transparent;
+}
+
+:root[data-theme="pulp-sonic"] .mini-player__titlebar {
+  background: #0f0f11;
+  border-bottom: 1px solid #4c473a;
+}
+
+:root[data-theme="pulp-sonic"] :is(.mini-player__btn, .mini-player__title, .mini-player__artist, .mini-player__album, .mini-player__progress-time) {
+  color: var(--pp-cream);
+}
+
+:root[data-theme="pulp-sonic"] .mini-player .mini-player__tool.mini-player__tool:is(*, :hover:not(:disabled)) {
+  border: 1.5px solid #b9a981;
+  border-radius: 8px;
+  background: #151517;
+  color: var(--pp-cream);
+}
+
+:root[data-theme="pulp-sonic"] .mini-player .mini-player__tool.mini-player__tool--active:is(*, :hover:not(:disabled)) {
+  border-color: var(--pp-yellow);
+  color: var(--pp-yellow);
+}
+
+:root[data-theme="pulp-sonic"] .mini-queue-wrap.overlay-scroll {
+  --accent: #b3200c;
+  --highlight: #b3200c;
+  --text-primary: #17130d;
+  --text-secondary: #34291a;
+  --text-muted: #3f2f18;
+  --row-hover: rgba(108, 66, 16, .16);
+  --bg-hover: rgba(108, 66, 16, .16);
+  --scrollbar-thumb: #5c4526;
+  border: 0 solid transparent;
+  border-image: url("assets/note.webp") 60 60 190 70 fill / 16px 14px 44px 18px / 0 stretch;
+  background: none;
+  padding: 10px 8px 32px 12px;
+  color: var(--text-primary);
+  font-family: var(--font-type);
+}
+
+:root[data-theme="pulp-sonic"] .mini-queue__item--current {
+  background: rgba(255, 221, 0, .6);
+  box-shadow: inset 4px 0 var(--pp-red);
+}
+
+:root[data-theme="pulp-sonic"] .mini-queue__item--current,
+:root[data-theme="pulp-sonic"] .mini-queue__item--current * {
+  color: #17130d;
+}
+
+:root[data-theme="pulp-sonic"] .mini-player__progress-track {
+  background: #59595c;
+}
+
+:root[data-theme="pulp-sonic"] :is(.mini-player__progress-fill, .mini-player__volume-bar-fill, .mp-scrubber-fill, .fs-seekbar-played, .fsp2-progress-played) {
+  background: var(--pp-yellow);
+}
+
+/* Fullscreen */
+
+:root[data-theme="pulp-sonic"] :is(.fs-player, .fsp, .fsp2-player) {
+  --dynamic-fs-accent: #ffe500;
+  background-color: var(--bg-deep);
+}
+
+:root[data-theme="pulp-sonic"] :is(.fs-artist-name, .fs-artist-name-plain, .fsp-artist, .fsp-stars) {
+  color: var(--pp-cream);
+}
+
+:root[data-theme="pulp-sonic"] :is(.fs-btn, .fsp-btn, .fsp2-btn) {
+  color: var(--pp-cream);
+}
+
+:root[data-theme="pulp-sonic"] :is(.fsp-btn.active, .fsp-stars) {
+  color: var(--pp-yellow);
+}
+
+:root[data-theme="pulp-sonic"] .fsp:not(.fsp--band) .fsp-foot,
+:root[data-theme="pulp-sonic"] .fsp--band :is(.fsp-stage, .fsp-foot),
+:root[data-theme="pulp-sonic"] :is(.fsp2-bar, .fsp2-lyrics-panel, .fsp-lyrics-overlay, .fsq-panel) {
+  border: 0 solid transparent;
+  border-image: url("assets/plate.webp") 40 fill / 16px / 0 stretch;
+  background: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+:root[data-theme="pulp-sonic"] .fsq-backdrop.fsq-backdrop.fsq-backdrop {
+  background: transparent;
+}
+
+:root[data-theme="pulp-sonic"] .now-playing-marker--cover {
+  color: var(--pp-yellow);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-theme="pulp-sonic"] :is(.player-btn-primary, .hero-nav-arrow, .hero-play-btn, .song-card, .album-card, .artist-card, .nav-link) {
+    transition: none;
+  }
+}
+
+:root[data-theme="pulp-sonic"] :is(.mini-queue__title, .mini-queue__artist, .mini-queue__num) {
+  color: var(--text-primary);
+  font-family: var(--font-type);
+  font-weight: 700;
+}
+
+:root[data-theme="pulp-sonic"] .because-lead:is(*, :hover) {
+  border: 0;
+  border-radius: 12px;
+  box-shadow: 1px 1px 0 #17130d, 4px 3px 0 #e01808;
+}
+
+:root[data-theme="pulp-sonic"] .because-lead-label {
+  color: var(--pp-yellow);
+  text-shadow: 2px 2px 0 #e01808;
+}
+
+:root[data-theme="pulp-sonic"] :is(.fsp-info-row, .fsp-controls, .fsp-foot .fsp-seek) {
+  background: transparent;
+}
+
+:root[data-theme="pulp-sonic"] .lyrics-pane-footer {
+  border-top: 1px solid rgba(70, 46, 16, .42);
+  background: transparent;
+}
+
+:root[data-theme="pulp-sonic"] .queue-tab-bar button:is(*, :hover, .active) {
+  background: transparent;
+}
+
+/* Tall windows: the sheet behind the queue grows with the panel. */
+@media (min-height: 1090px) {
+  :root[data-theme="pulp-sonic"] .queue-panel {
+    background-size: cover;
+  }
+}
+
+@media (max-width: 1400px) {
+  :root[data-theme="pulp-sonic"]:not([data-sidebar-collapsed="true"]) .nav-link.active[href="/"] > span:not([class]):not([class]) {
+    padding-right: 14px;
+    font-size: 25px;
+  }
+}
+
+:root[data-theme="pulp-sonic"] .queue-panel:not(:has(.queue-current-track)) {
+  background-size: cover;
+}
+
+:root[data-theme="pulp-sonic"] .content-body .page-title {
+  font-size: 32px;
+  line-height: 1.1;
+}
+
+/* Long lists lie on a lighter patch, so the stains stay out of the text. */
+:root[data-theme="pulp-sonic"] .content-body :is(.track-row, .song-list-row) {
+  background-color: rgba(255, 240, 206, .5);
+  font-weight: 500;
+}
+
+:root[data-theme="pulp-sonic"] .content-body :is(.track-row, .song-list-row):hover {
+  background-color: var(--row-hover);
+}
+
+:root[data-theme="pulp-sonic"] .lyrics-pane-wrap {
+  padding-bottom: 44px;
+}
+
+:root[data-theme="pulp-sonic"]:not([data-sidebar-collapsed="true"]) .nav-link.active:not([href="/"], .sidebar-playlist-item) > span:not([class]):not([class]) {
+  transform: translateY(2px) rotate(-4deg);
+}
+
+@media (max-width: 1400px) {
+  :root[data-theme="pulp-sonic"]:not([data-sidebar-collapsed="true"]) .nav-link.active:not([href="/"], .sidebar-playlist-item) > span:not([class]):not([class]) {
+    padding-inline: 10px 8px;
+    font-size: 19px;
+  }
+}
+
+/* The worn frame shows when the buttons outgrow the bar in small windows. */
+:root[data-theme="pulp-sonic"] .fsp2-bar {
+  min-width: min(752px, 96vw);
+}
+
+/* The library picker lines up with the changelog box and clears the tape below it. */
+:root[data-theme="pulp-sonic"]:not([data-sidebar-collapsed="true"]) .sidebar .nav-library-scope-trigger.nav-library-scope-trigger {
+  width: calc(100% - 7px);
+  margin: 4px 4px 20px 3px;
+}

@@ -1,0 +1,20 @@
+{
+  "id": "pulp-sonic",
+  "name": "Pulp Sonic",
+  "author": "Psychotoxical",
+  "version": "1.0.0",
+  "description": "A dog-eared paperback from a late-night newsstand. Yellowed paper, cracked black covers, loud yellow lettering printed over red, and a queue typed on a torn-off sheet.",
+  "mode": "light",
+  "minAppVersion": "1.51.0",
+  "tags": [
+    "light",
+    "retro",
+    "paper",
+    "textured"
+  ],
+  "changelog": {
+    "1.0.0": [
+      "Initial release"
+    ]
+  }
+}
