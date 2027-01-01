@@ -91,7 +91,7 @@
   --input-bg: #2c2c2c;
   --input-border: #4a4a4a;
   --input-focus-border: #ff6e40;
-  --button-hover: #ff8a65;
+  --button-hover: #454545;
   --slider-track: #4a4a4a;
   --slider-thumb: #ff6e40;
   --slider-thumb-hover: #ff8a65;
@@ -103,4 +103,15 @@
 /* While music plays, the player bar's top edge picks up the orange */
 [data-theme='psyplay-dark'][data-playing='true'] {
   --player-border: #ff6e40;
+}
+
+/* Volume slider: make the unfilled part visible against the player bar. */
+[data-theme='psyplay-dark'] .player-bar .player-volume-slider {
+  --bg-elevated: color-mix(in srgb, var(--text-primary) 34%, transparent);
+}
+
+/* Song lists: on the song that is already playing, the app keeps the play triangle
+   accent-coloured on hover, so it vanishes into the accent circle. */
+[data-theme='psyplay-dark'] .song-list-row.is-current .song-list-row-btn--play:hover {
+  color: var(--text-on-accent);
 }
