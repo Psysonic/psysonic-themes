@@ -1,0 +1,13 @@
+{
+  "id": "psyplay-dark",
+  "name": "PsyPlay Dark",
+  "author": "boktai1000",
+  "version": "1.0.1",
+  "description": "Inspired by Google Play Music (GPM) after dark. Charcoal surfaces, crisp white text and a warm orange accent that stays up late. Not affiliated with Google.",
+  "mode": "dark",
+  "tags": [
+    "dark",
+    "orange",
+    "material"
+  ]
+}
