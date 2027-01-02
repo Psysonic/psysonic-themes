@@ -2,7 +2,7 @@
   "id": "psyplay-robot",
   "name": "PsyPlay Robot",
   "author": "boktai1000",
-  "version": "1.0.15",
+  "version": "1.0.16",
   "description": "Inspired by Google Play Music (GPM) on a certain little green robot's phone: light cards, a zesty orange sidebar and a black player bar like the robot's nav bar. Not affiliated with Google.",
   "mode": "light",
   "tags": [
