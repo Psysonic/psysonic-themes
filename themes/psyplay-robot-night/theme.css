@@ -26,8 +26,8 @@
   /* Text */
   --text-primary: #f3f0ee;
   --text-secondary: #c9c3bf;
-  --text-muted: #afa8a4;
-  --text-on-accent: #ffffff;
+  --text-muted: #b6afab;
+  --text-on-accent: #232120;
 
   /* Status */
   --danger: #f28b82;
@@ -52,7 +52,7 @@
   /* Side panels (the left sidebar overrides these below) */
   --sidebar-item-hover: rgba(255, 255, 255, 0.07);
   --sidebar-item-active-bg: rgba(255, 106, 58, 0.16);
-  --sidebar-item-active-text: #ff6a3a;
+  --sidebar-item-active-text: #ff9270;
   --sidebar-text: #f3f0ee;
   --sidebar-trigger-bg: #43403e;
   --sidebar-border: #3b3836;
@@ -68,11 +68,11 @@
   /* Rows / tracklists */
   --row-hover: rgba(255, 255, 255, 0.06);
   --row-playing-bg: rgba(255, 106, 58, 0.16);
-  --row-playing-text: #ff7a4d;
+  --row-playing-text: #ff9270;
   --row-divider: #3b3836;
   --row-text: #f3f0ee;
   --row-text-secondary: #c9c3bf;
-  --row-text-muted: #afa8a4;
+  --row-text-muted: #b6afab;
   --col-header-text: #b8b1ad;
   --col-resize-active: #ff6a3a;
 
@@ -84,8 +84,8 @@
 
   /* Menus / modals */
   --menu-bg: #3b3836;
-  --menu-item-hover: #4a4644;
-  --menu-item-active-text: #ff7a4d;
+  --menu-item-hover: #45413f;
+  --menu-item-active-text: #ff9270;
   --menu-divider: #4b4745;
   --border-dropdown: #55514e;
   --modal-bg: #383534;
@@ -112,17 +112,17 @@
 /* Left navigation sidebar: orange, with white text. Scoped here because the
    right-hand queue panel shares the same sidebar tokens and stays grey. */
 [data-theme='psyplay-robot-night'] .sidebar {
-  --bg-sidebar: #dc6428;
-  --sidebar-item-hover: rgba(255, 255, 255, 0.14);
-  --sidebar-item-active-bg: rgba(255, 255, 255, 0.16);
+  --bg-sidebar: #c1551f;
+  --sidebar-item-hover: rgba(70, 25, 0, 0.18);
+  --sidebar-item-active-bg: rgba(70, 25, 0, 0.34);
   --sidebar-item-active-text: #ffffff;
   --sidebar-text: #ffffff;
-  --sidebar-trigger-bg: #c25520;
+  --sidebar-trigger-bg: #a34617;
   --sidebar-border: rgba(0, 0, 0, 0.14);
 
   --text-primary: #ffffff;
-  --text-secondary: rgba(255, 255, 255, 0.9);
-  --text-muted: rgba(255, 255, 255, 0.88);
+  --text-secondary: #ffffff;
+  --text-muted: #ffffff;
 
   /* Cards and popups inside the sidebar: deep brown, so white text stays readable */
   --bg-card: rgba(70, 25, 0, 0.55);
@@ -172,20 +172,23 @@
   --bg-elevated: #ffffff;
 }
 
-/* Header "Live" button: same accent styling the app gives its neighbour, "Orbit" */
-[data-theme='psyplay-robot-night'] .now-playing-dropdown__trigger {
-  color: var(--accent);
+/* Header "Live" and "Orbit" buttons: one shared look. The label is a lighter orange than the
+   accent so it stays readable; the outline and glow keep the accent itself. */
+[data-theme='psyplay-robot-night'] .now-playing-dropdown__trigger,
+[data-theme='psyplay-robot-night'] .orbit-start-trigger {
+  color: #ff9270;
   border-color: color-mix(in srgb, var(--accent) 45%, var(--bg-hover));
 }
-[data-theme='psyplay-robot-night'] .now-playing-dropdown__trigger:hover {
-  color: var(--accent);
+[data-theme='psyplay-robot-night'] .now-playing-dropdown__trigger:hover,
+[data-theme='psyplay-robot-night'] .orbit-start-trigger:hover {
+  color: #ff9270;
   border-color: color-mix(in srgb, var(--accent) 70%, transparent);
-  background: color-mix(in srgb, var(--accent) 10%, var(--bg-hover));
+  background: color-mix(in srgb, var(--accent) 10%, var(--bg-card));
   box-shadow: 0 0 12px -3px color-mix(in srgb, var(--accent) 55%, transparent);
 }
 
 /* Song lists: on the song that is already playing, the app keeps the play triangle
-   accent-coloured on hover, so it vanishes into the accent circle. Keep it white. */
+   accent-coloured on hover, so it vanishes into the accent circle. Keep it dark. */
 [data-theme='psyplay-robot-night'] .song-list-row.is-current .song-list-row-btn--play:hover {
   color: var(--text-on-accent);
 }
