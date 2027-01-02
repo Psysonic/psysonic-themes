@@ -27,7 +27,7 @@
   --text-primary: #f5f5f5;
   --text-secondary: #b3b3b3;
   --text-muted: #a3a3a3;
-  --text-on-accent: #212121;
+  --text-on-accent: #ffffff;
 
   /* Status */
   --danger: #f28b82;
@@ -81,7 +81,7 @@
   /* Menus / modals */
   --menu-bg: #333333;
   --menu-item-hover: #404040;
-  --menu-item-active-text: #ff9270;
+  --menu-item-active-text: #ff6e40;
   --menu-divider: #404040;
   --border-dropdown: #4a4a4a;
   --modal-bg: #2c2c2c;
