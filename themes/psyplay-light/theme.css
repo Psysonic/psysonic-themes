@@ -27,7 +27,7 @@
   --text-primary: #212121;
   --text-secondary: #5f5f5f;
   --text-muted: #696969;
-  --text-on-accent: #212121;
+  --text-on-accent: #ffffff;
 
   /* Status */
   --danger: #d93025;
@@ -48,7 +48,7 @@
   /* Sidebar */
   --sidebar-item-hover: rgba(0, 0, 0, 0.05);
   --sidebar-item-active-bg: rgba(255, 87, 34, 0.1);
-  --sidebar-item-active-text: #bf360c;
+  --sidebar-item-active-text: #ff5722;
   --sidebar-text: #424242;
   --sidebar-trigger-bg: #eeeeee;
   --sidebar-border: #e0e0e0;
@@ -64,7 +64,7 @@
   /* Rows / tracklists */
   --row-hover: rgba(0, 0, 0, 0.04);
   --row-playing-bg: rgba(255, 87, 34, 0.08);
-  --row-playing-text: #bf360c;
+  --row-playing-text: #ff5722;
   --row-divider: #eeeeee;
   --row-text: #212121;
   --row-text-secondary: #5f5f5f;
@@ -81,7 +81,7 @@
   /* Menus / modals */
   --menu-bg: #ffffff;
   --menu-item-hover: #f5f5f5;
-  --menu-item-active-text: #bf360c;
+  --menu-item-active-text: #ff5722;
   --menu-divider: #eeeeee;
   --border-dropdown: #e0e0e0;
   --modal-bg: #ffffff;
