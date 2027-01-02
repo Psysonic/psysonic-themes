@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T20:27:13.433Z",
+  "generatedAt": "2027-01-02T08:57:45.068Z",
   "themes": [
     {
       "id": "aero-glass",
@@ -2374,6 +2374,22 @@
       "css": "themes/psylorean/theme.css",
       "thumbnail": "themes/psylorean/thumbnail.webp",
       "updatedAt": "2026-12-31T17:01:44+01:00"
+    },
+    {
+      "id": "psyplay-light",
+      "name": "PsyPlay Light",
+      "author": "boktai1000",
+      "version": "1.0.5",
+      "description": "Inspired by Google Play Music (GPM). Clean white cards, a soft grey canvas and an unmistakable orange glow. Orange you glad it's back? Not affiliated with Google.",
+      "mode": "light",
+      "tags": [
+        "light",
+        "orange",
+        "material"
+      ],
+      "css": "themes/psyplay-light/theme.css",
+      "thumbnail": "themes/psyplay-light/thumbnail.webp",
+      "updatedAt": "2027-01-02T09:57:26+01:00"
     },
     {
       "id": "psysonic-deco",
