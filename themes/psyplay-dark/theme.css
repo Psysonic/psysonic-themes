@@ -1,0 +1,117 @@
+/* PsyPlay Dark — a certain Search Engine's old music player, after dark */
+[data-theme='psyplay-dark'] {
+  color-scheme: dark;
+  font-family: Roboto, 'Product Sans', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+
+  /* Accent */
+  --accent: #ff6e40;
+  --accent-dim: rgba(255, 110, 64, 0.16);
+  --accent-glow: rgba(255, 110, 64, 0.4);
+  --accent-2: #ffab40;
+
+  /* Surfaces */
+  --bg-app: #212121;
+  --bg-sidebar: #1b1b1b;
+  --bg-card: #2c2c2c;
+  --bg-hover: #383838;
+  --bg-elevated: #333333;
+  --bg-player: #2a2a2a;
+  --bg-deep: #171717;
+  --bg-glass: rgba(33, 33, 33, 0.88);
+
+  /* Borders */
+  --border: #3d3d3d;
+  --border-subtle: #303030;
+
+  /* Text */
+  --text-primary: #f5f5f5;
+  --text-secondary: #b3b3b3;
+  --text-muted: #a3a3a3;
+  --text-on-accent: #ffffff;
+
+  /* Status */
+  --danger: #f28b82;
+  --positive: #81c995;
+  --warning: #fdd663;
+  --highlight: #fdd663;
+
+  --select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23b3b3b3' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+
+  /* Optional */
+  --volume-accent: #ff6e40;
+  --waveform-played: #ff6e40;
+  --waveform-unplayed: #4a4a4a;
+  --waveform-buffered: #6b3b2c;
+  --player-title: #f5f5f5;
+  --player-artist: #b3b3b3;
+
+  /* Sidebar */
+  --sidebar-item-hover: rgba(255, 255, 255, 0.07);
+  --sidebar-item-active-bg: rgba(255, 110, 64, 0.14);
+  --sidebar-item-active-text: #ff6e40;
+  --sidebar-text: #d6d6d6;
+  --sidebar-trigger-bg: #2c2c2c;
+  --sidebar-border: #2e2e2e;
+
+  /* Player bar */
+  --player-control: #b3b3b3;
+  --player-control-hover: #ffffff;
+  --player-control-hover-bg: rgba(255, 255, 255, 0.08);
+  --player-time-toggle-hover: #3d3d3d;
+  --player-time-toggle-active: #4a4a4a;
+  --player-border: #3d3d3d;
+
+  /* Rows / tracklists */
+  --row-hover: rgba(255, 255, 255, 0.06);
+  --row-playing-bg: rgba(255, 110, 64, 0.12);
+  --row-playing-text: #ff6e40;
+  --row-divider: #303030;
+  --row-text: #f5f5f5;
+  --row-text-secondary: #b3b3b3;
+  --row-text-muted: #a3a3a3;
+  --col-header-text: #a3a3a3;
+  --col-resize-active: #ff6e40;
+
+  /* Cards */
+  --card-hover-border: #ff6e40;
+  --card-title: #f5f5f5;
+  --card-subtitle: #b3b3b3;
+  --card-placeholder-bg: #3a3a3a;
+
+  /* Menus / modals */
+  --menu-bg: #333333;
+  --menu-item-hover: #404040;
+  --menu-item-active-text: #ff6e40;
+  --menu-divider: #404040;
+  --border-dropdown: #4a4a4a;
+  --modal-bg: #2c2c2c;
+  --modal-scrim: rgba(0, 0, 0, 0.65);
+
+  /* Inputs / controls */
+  --input-bg: #2c2c2c;
+  --input-border: #4a4a4a;
+  --input-focus-border: #ff6e40;
+  --button-hover: #454545;
+  --slider-track: #4a4a4a;
+  --slider-thumb: #ff6e40;
+  --slider-thumb-hover: #ff8a65;
+  --scrollbar-thumb: #5a5a5a;
+  --scrollbar-thumb-hover: #777777;
+  --scrollbar-track: transparent;
+}
+
+/* While music plays, the player bar's top edge picks up the orange */
+[data-theme='psyplay-dark'][data-playing='true'] {
+  --player-border: #ff6e40;
+}
+
+/* Volume slider: make the unfilled part visible against the player bar. */
+[data-theme='psyplay-dark'] .player-bar .player-volume-slider {
+  --bg-elevated: color-mix(in srgb, var(--text-primary) 34%, transparent);
+}
+
+/* Song lists: on the song that is already playing, the app keeps the play triangle
+   accent-coloured on hover, so it vanishes into the accent circle. */
+[data-theme='psyplay-dark'] .song-list-row.is-current .song-list-row-btn--play:hover {
+  color: var(--text-on-accent);
+}
