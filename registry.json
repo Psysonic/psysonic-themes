@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T09:15:37.574Z",
+  "generatedAt": "2027-01-02T09:27:00.352Z",
   "themes": [
     {
       "id": "aero-glass",
@@ -2437,7 +2437,7 @@
       ],
       "css": "themes/psyplay-robot-night/theme.css",
       "thumbnail": "themes/psyplay-robot-night/thumbnail.webp",
-      "updatedAt": "2027-01-02T10:15:17+01:00"
+      "updatedAt": "2027-01-02T09:15:37Z"
     },
     {
       "id": "psysonic-deco",
@@ -2463,7 +2463,7 @@
       "id": "pulp-sonic",
       "name": "Pulp Sonic",
       "author": "Psychotoxical",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "A dog-eared paperback from a late-night newsstand. Yellowed paper, cracked black covers, loud yellow lettering printed over red, and a queue typed on a torn-off sheet.",
       "mode": "light",
       "tags": [
@@ -2474,6 +2474,9 @@
       ],
       "minAppVersion": "1.51.0",
       "changelog": {
+        "1.0.1": [
+          "The format line in the queue now grows when the loudness or ReplayGain values are open, so they are no longer cut off."
+        ],
         "1.0.0": [
           "Initial release"
         ]
@@ -2602,7 +2605,7 @@
       ],
       "css": "themes/pulp-sonic/theme.css",
       "thumbnail": "themes/pulp-sonic/thumbnail.webp",
-      "updatedAt": "2027-01-01T21:26:56+01:00"
+      "updatedAt": "2027-01-02T10:26:44+01:00"
     },
     {
       "id": "readit",
