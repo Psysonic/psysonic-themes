@@ -26,8 +26,8 @@
   /* Text */
   --text-primary: #f5f5f5;
   --text-secondary: #b3b3b3;
-  --text-muted: #808080;
-  --text-on-accent: #ffffff;
+  --text-muted: #a3a3a3;
+  --text-on-accent: #212121;
 
   /* Status */
   --danger: #f28b82;
@@ -57,8 +57,8 @@
   --player-control: #b3b3b3;
   --player-control-hover: #ffffff;
   --player-control-hover-bg: rgba(255, 255, 255, 0.08);
-  --player-time-toggle-hover: #ffffff;
-  --player-time-toggle-active: #ff6e40;
+  --player-time-toggle-hover: #3d3d3d;
+  --player-time-toggle-active: #4a4a4a;
   --player-border: #3d3d3d;
 
   /* Rows / tracklists */
@@ -68,8 +68,8 @@
   --row-divider: #303030;
   --row-text: #f5f5f5;
   --row-text-secondary: #b3b3b3;
-  --row-text-muted: #808080;
-  --col-header-text: #9e9e9e;
+  --row-text-muted: #a3a3a3;
+  --col-header-text: #a3a3a3;
   --col-resize-active: #ff6e40;
 
   /* Cards */
@@ -81,7 +81,7 @@
   /* Menus / modals */
   --menu-bg: #333333;
   --menu-item-hover: #404040;
-  --menu-item-active-text: #ff6e40;
+  --menu-item-active-text: #ff9270;
   --menu-divider: #404040;
   --border-dropdown: #4a4a4a;
   --modal-bg: #2c2c2c;
