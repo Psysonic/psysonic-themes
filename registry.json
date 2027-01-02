@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T09:14:07.632Z",
+  "generatedAt": "2027-01-02T09:15:37.574Z",
   "themes": [
     {
       "id": "aero-glass",
@@ -2421,7 +2421,23 @@
       ],
       "css": "themes/psyplay-robot/theme.css",
       "thumbnail": "themes/psyplay-robot/thumbnail.webp",
-      "updatedAt": "2027-01-02T10:13:32+01:00"
+      "updatedAt": "2027-01-02T09:14:07Z"
+    },
+    {
+      "id": "psyplay-robot-night",
+      "name": "PsyPlay Robot Night",
+      "author": "boktai1000",
+      "version": "1.0.0",
+      "description": "Inspired by Google Play Music (GPM). PsyPlay Robot after lights-out: dark grey, a zesty orange sidebar and a black player bar. Not affiliated with Google.",
+      "mode": "dark",
+      "tags": [
+        "dark",
+        "orange",
+        "material"
+      ],
+      "css": "themes/psyplay-robot-night/theme.css",
+      "thumbnail": "themes/psyplay-robot-night/thumbnail.webp",
+      "updatedAt": "2027-01-02T10:15:17+01:00"
     },
     {
       "id": "psysonic-deco",
