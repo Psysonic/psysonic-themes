@@ -2,7 +2,7 @@
   "id": "psyplay-robot-night",
   "name": "PsyPlay Robot Night",
   "author": "boktai1000",
-  "version": "1.0.1",
+  "version": "1.0.0",
   "description": "Inspired by Google Play Music (GPM). PsyPlay Robot after lights-out: dark grey, a zesty orange sidebar and a black player bar. Not affiliated with Google.",
   "mode": "dark",
   "tags": ["dark", "orange", "material"]
