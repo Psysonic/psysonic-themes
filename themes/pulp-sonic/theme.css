@@ -1014,7 +1014,7 @@
 }
 
 :root[data-theme="pulp-sonic"] .queue-current-tech {
-  height: 25px;
+  min-height: 25px;
   background: none;
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
@@ -1024,6 +1024,12 @@
   font-size: 14px;
   font-weight: 700;
   box-shadow: inset 0 -1px 0 #bfae86;
+}
+
+:root[data-theme="pulp-sonic"] .queue-current-tech-rg {
+  padding-bottom: 2px;
+  font-size: 11.5px;
+  opacity: 1;
 }
 
 :root[data-theme="pulp-sonic"] .queue-current-track-body {
