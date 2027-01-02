@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T08:57:45.068Z",
+  "generatedAt": "2027-01-02T09:03:39.752Z",
   "themes": [
     {
       "id": "aero-glass",
@@ -2376,6 +2376,22 @@
       "updatedAt": "2026-12-31T17:01:44+01:00"
     },
     {
+      "id": "psyplay-dark",
+      "name": "PsyPlay Dark",
+      "author": "boktai1000",
+      "version": "1.0.4",
+      "description": "Inspired by Google Play Music (GPM) after dark. Charcoal surfaces, crisp white text and a warm orange accent that stays up late. Not affiliated with Google.",
+      "mode": "dark",
+      "tags": [
+        "dark",
+        "orange",
+        "material"
+      ],
+      "css": "themes/psyplay-dark/theme.css",
+      "thumbnail": "themes/psyplay-dark/thumbnail.webp",
+      "updatedAt": "2027-01-02T10:03:11+01:00"
+    },
+    {
       "id": "psyplay-light",
       "name": "PsyPlay Light",
       "author": "boktai1000",
@@ -2389,7 +2405,7 @@
       ],
       "css": "themes/psyplay-light/theme.css",
       "thumbnail": "themes/psyplay-light/thumbnail.webp",
-      "updatedAt": "2027-01-02T09:57:26+01:00"
+      "updatedAt": "2027-01-02T08:57:45Z"
     },
     {
       "id": "psysonic-deco",
